@@ -34,9 +34,10 @@ Subscribers can unsubscribe with one click. Users may request access, correction
 
 ## Required before launch
 
+Legal and privacy review of this document and the localized privacy page was completed on 19 December 2026. The items below remain open.
+
 - Complete and publish the DPIA, even though the intended data volume is small.
 - Appoint and publish the privacy/DPO contact and document request handling.
-- Complete legal review of this document and the localized privacy page.
 - Verify provider DPAs, regions, log retention, encryption-key custody, and deletion jobs.
 - Test unsubscribe, deletion, 90-day purging, and breach-alert `markActive()` behavior in production.
 - Record any new processing in this inventory before implementation.

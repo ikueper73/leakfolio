@@ -119,7 +119,7 @@ Email delivery is deliberately disabled by default. The form makes no subscripti
 
 See `.github/CONTRIBUTING.md` for development and review workflows, `docs/GOVERNANCE.md` for roles and decision rules, `docs/RFC/README.md` for criticality/privacy changes, and `ROADMAP.md` for launch status. Community, security, privacy, threat-model, translation, source-curation, issue, and pull-request policies are included.
 
-`ikueper73` is the sole current maintainer, breach curator, security responder, and EN/DE/FR/ES translation reviewer. These assignments do not waive human review: breach-data changes still require a second qualified curator who did not author the change, and translators cannot be sole reviewers of their own work. GitHub requires pull requests and passing `verify (22.23.4)`, `verify (22)`, and `verify (24)` checks on `main`, enforces linear history, and blocks force pushes/deletions. The approval count remains zero because GitHub does not allow the owner to approve their own pull requests. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, additional independent reviewers, team permissions, backup contacts, and PGP remain owner configuration tasks.
+`ikueper73` is the sole current maintainer, breach curator, security responder, and EN/DE/FR/ES translation reviewer. While they are the only maintainer, they may review and merge their own changes; the two-person rules return once a second maintainer or curator is appointed (see `docs/GOVERNANCE.md`). GitHub requires pull requests and passing `verify (22.23.4)`, `verify (22)`, and `verify (24)` checks on `main`, enforces linear history, and blocks force pushes/deletions. The approval count remains zero because GitHub does not allow the owner to approve their own pull requests. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, additional independent reviewers, team permissions, backup contacts, and PGP remain owner configuration tasks.
 
 ## Security
 
@@ -132,10 +132,10 @@ Private GitHub Security Advisory reporting is enabled for maintainers. `security
 ## Remaining Phase 1 work
 
 - Periodically recheck curated breach records and the terms of any additional sources.
-- Complete legal/privacy review.
+- Complete and publish the DPIA, and appoint and publish a monitored privacy contact. Legal/privacy review of the privacy policy was completed on 19 December 2026.
 - Implement scheduled ingestion and the production verification workflow.
 - Verify the production D1/Mailchannels configuration and implement breach-alert dispatch before enabling email.
-- Complete manual WCAG 2.1 AA and interactive cross-browser reviews, then rerun the browser audits against production.
+- Complete the interactive cross-browser review, then rerun the browser audits against production. The manual WCAG 2.1 AA review passed on 19 December 2026.
 - Complete Cloudflare deployment, D1/Mailchannels verification, and response headers. Nothing in this slice deploys the site or sends real email.
 
 ## License

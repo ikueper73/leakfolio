@@ -15,7 +15,7 @@ Run `npm run data:validate` before committing changes.
 
 ## Review, disputes, and retractions
 
-Every published-record pull request requires a second qualified curator who did not author the change. Include direct evidence for the service, timeline, data classes, and affected-account estimate, and describe uncertainty rather than hiding it. Schema validation does not replace source review.
+Every published-record pull request requires a second qualified curator who did not author the change, except during the sole-maintainer period (the sole-maintainer period in `docs/GOVERNANCE.md`). Include direct evidence for the service, timeline, data classes, and affected-account estimate, and describe uncertainty rather than hiding it. Schema validation does not replace source review.
 
 Disputed records are labeled with the dispute and evidence, not silently deleted. To dispute a published record, set `verified_status` to `disputed` and add a `dispute` object with `opened_at` (YYYY-MM-DD) and at least one HTTPS URL in `evidence_urls`. Keep the original verification sources. The record stays in the overview, detail pages, and feeds with a "disputed" label and links to the evidence. When the dispute is resolved, set the status back to `verified` and remove `dispute`, or mark the record `retracted`. Validation fails if a disputed record lacks `dispute` or another status has one. When a source corrects or retracts a report, update the record, preserve the change history, and notify affected subscribers once alert dispatch is implemented. Pending, disputed, and retracted records must not appear as verified.
 

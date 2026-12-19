@@ -8,18 +8,19 @@ Leakfolio has no fixed launch date. Phases ship when their acceptance criteria, 
 
 Implemented and locally verified:
 
+- Manual WCAG 2.1 AA review and legal/privacy review of the privacy policy, both completed 19 December 2026.
 - Static multilingual overview, archive, detail, about, and privacy pages.
 - Verified breach schema, deterministic criticality scoring, and localized explanations.
 - Local preferences, search/filtering, client-side locale navigation, and RSS/Atom feeds.
 - Disabled-by-default encrypted D1 subscriptions, double opt-in, unsubscribe, Mailchannels adapter, abuse controls, and retention.
 - CI for tests, types, data, builds, browser interactions, accessibility, licenses, and dependency audits.
 - DE/FR/ES community translation review recorded with designated reviewer `ikueper73`.
-- `ikueper73` recorded as sole current maintainer, curator, security responder, and EN/DE/FR/ES reviewer; independent-review requirements remain unchanged.
+- `ikueper73` recorded as sole current maintainer, curator, security responder, and EN/DE/FR/ES reviewer; while they are the only maintainer, they may approve their own changes (sole-maintainer period in `docs/GOVERNANCE.md`).
 
 Still required before launch:
 
-- Manual WCAG 2.1 AA and interactive cross-browser review.
-- Legal/privacy review, DPIA, DPO/privacy contact, and published policy approval.
+- Interactive cross-browser review (manual WCAG 2.1 AA review passed on 19 December 2026).
+- DPIA and a published DPO/privacy contact (legal/privacy review of the policy completed on 19 December 2026).
 - Scheduled ingestion and the production verification workflow.
 - Production D1/Mailchannels verification, breach-alert dispatch, and end-to-end double opt-in.
 - Cloudflare deployment, response headers, real-CDN performance checks, and source/fact rechecking.

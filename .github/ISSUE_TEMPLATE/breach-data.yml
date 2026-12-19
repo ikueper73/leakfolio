@@ -43,7 +43,7 @@ body:
       options:
         - label: I did not use paid HIBP endpoints, scraping, or bypass access controls.
           required: true
-        - label: I understand that a second qualified curator must review this proposal.
+        - label: I understand that a curator must review this proposal.
           required: true
         - label: Pending, disputed, and retracted records will not be presented as verified.
           required: true

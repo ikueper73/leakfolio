@@ -338,13 +338,13 @@ Phases are sequential and effort-based; there is no fixed launch date. Phase 1 s
 - [ ] Email double opt-in flow works end-to-end with the production provider
 - [x] All 80 generated RSS/Atom feeds validate against the W3C feed validator (non-fatal timestamp warnings documented in README)
 - [x] Automated WCAG 2.1 A/AA axe-core audit passes (65 light-mode pages and 8 representative dark-mode pages)
-- [ ] Manual WCAG 2.1 AA review completed
+- [x] Manual WCAG 2.1 AA review completed (passed, 19 December 2026)
 - [x] At least 10 verified breaches displayed, each listed in the HIBP catalogue and confirmed by a vendor statement and at least one further independent report (CISA KEV is ingested as pending candidates only; no published record comes from it yet)
 - [x] Criticality score and explanation visible on every overview card and detail page
 - [x] Language switcher works without a document reload and persists across sessions (browser-tested)
-- [ ] Privacy policy reviewed and published
+- [x] Privacy policy reviewed and published (legal/privacy review completed 19 December 2026; goes live with the first deployment)
 
-Automated evidence was collected locally on 19 December 2026. It does not replace manual accessibility review, legal/privacy review, production email verification, or deployment checks. DE/FR/ES community translation review is recorded separately with designated reviewer `ikueper73`.
+Automated evidence was collected locally on 19 December 2026. It does not replace production email verification or deployment checks. The manual WCAG 2.1 AA review and the legal/privacy review of the privacy policy were completed separately on 19 December 2026; the DPIA and a published privacy contact remain open (see `docs/PRIVACY.md`). DE/FR/ES community translation review is recorded separately with designated reviewer `ikueper73`.
 
 ### Phase 2: Additional Sources & Feeds (Effort: Medium)
 
@@ -378,7 +378,7 @@ Automated evidence was collected locally on 19 December 2026. It does not replac
 - [x] At least 2 non-English languages have designated reviewers (DE/FR/ES: `ikueper73`)
 - [ ] Translation guide published
 
-Governance documents, contribution forms, reviewer rosters, and the translation guide are prepared in the repository. Launch DE/FR/ES review is recorded, and `ikueper73` is the sole current maintainer, curator, security responder, and EN/DE/FR/ES reviewer. A second qualified curator for independent breach-data approval, backup responders, future-locale reviewers, enforced path-specific review, and public curation/verification interfaces remain open.
+Governance documents, contribution forms, reviewer rosters, and the translation guide are prepared in the repository. Launch DE/FR/ES review is recorded, and `ikueper73` is the sole current maintainer, curator, security responder, and EN/DE/FR/ES reviewer. During the sole-maintainer period (see `docs/GOVERNANCE.md`), `ikueper73` may approve their own changes. A second qualified curator, backup responders, future-locale reviewers, enforced path-specific review, and public curation/verification interfaces remain open.
 
 ### Phase 4: Enhanced Alerting & Polish (Effort: Small-Medium)
 
@@ -470,7 +470,7 @@ leakfolio/
 
 1. **Code contributions** — standard GitHub PR workflow; CI runs locked installation, license and governance validation, high/critical npm audit, tests, Astro/TypeScript checks, data/build validation, and browser accessibility/interaction/performance audits. Direct dependencies are exactly pinned and Dependabot checks npm and Actions weekly.
 2. **Breach data curation** — community members can propose new breaches or corrections via PRs to `data/breaches/` using the evidence template. Each PR must include direct HTTPS source URLs. Curators verify against Section B.3 before merging.
-3. **Verification quality** — designated curators with security backgrounds review breach-data PRs; `ikueper73` is the sole current curator. A two-person rule applies: no breach is merged without a second qualified curator's approval. A second curator must be appointed before independent breach-data approval, and enforced path-specific review remains an owner action.
+3. **Verification quality** — designated curators with security backgrounds review breach-data PRs; `ikueper73` is the sole current curator. A two-person rule applies once a second curator is appointed: no breach is merged without approval from a curator who did not author it. Until then, the sole-maintainer period in `docs/GOVERNANCE.md` lets `ikueper73` approve their own changes. Enforced path-specific review remains an owner action.
 4. **Translation contributions** — see G.4 below.
 5. **Code of Conduct** — Contributor Covenant v2.1 is included in `.github/CODE_OF_CONDUCT.md`; the owner must still publish a monitored conduct contact before launch.
 
@@ -479,7 +479,7 @@ leakfolio/
 Launch DE/FR/ES locales completed community review by designated reviewer `ikueper73`. New languages and translation updates use the community workflow below; automated key checks do not count as human review.
 
 1. **Adding a new language**: copy `locales/en.json` to `locales/xx.json`, translate the values, open a PR. Publishing the new route also requires a maintainer-reviewed locale-list/routing change.
-2. **Per-language reviewers**: each language has one or more designated reviewers recorded in `locales/reviewers.json`. `ikueper73` is the sole current reviewer for EN/DE/FR/ES; English remains the source locale. Future locales need appointed reviewers, and translators cannot be sole reviewers of their own work.
+2. **Per-language reviewers**: each language has one or more designated reviewers recorded in `locales/reviewers.json`. `ikueper73` is the sole current reviewer for EN/DE/FR/ES; English remains the source locale. Future locales need appointed reviewers, and translators cannot be sole reviewers of their own work (except `ikueper73` during the sole-maintainer period).
 3. **CI checks**: automated checks flag missing keys, empty values, and formatting inconsistencies (e.g., placeholder mismatches like `{{service_name}}`). Governance validation rejects `community-reviewed` status when the locale's reviewer roster is empty.
 4. **Translation status page**: a public completion page remains planned; `locales/status.json` currently records review state.
 5. **No code changes needed for strings**: translators can work entirely through GitHub's web interface — no local development environment required for the contribution itself.
@@ -504,7 +504,7 @@ Implemented locally:
 
 Verified GitHub enforcement: `main` requires pull requests and passing, up-to-date `verify (22.23.4)`, `verify (22)`, and `verify (24)` checks (including administrators), requires linear history, and blocks force pushes/deletions. The approval count is zero because GitHub does not allow the sole owner to approve their own pull requests; this does not waive the human review policy. Dependabot alerts/security updates and private vulnerability reporting are enabled. Workflow defaults are read-only; CI Actions use full commit SHAs and repository-wide SHA pinning is required.
 
-Owner actions still required (tracked in `docs/GOVERNANCE.md`): appoint a second qualified curator for independent breach-data approval, backup security/conduct responders, and future-locale reviewers; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/privacy/conduct contacts and PGP key; and restrict workflow/production permissions before deployment.
+Owner actions still required (tracked in `docs/GOVERNANCE.md`): when available, appoint a second qualified curator (ending the sole-maintainer period), backup security/conduct responders, and future-locale reviewers; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/privacy/conduct contacts and PGP key; and restrict workflow/production permissions before deployment.
 
 ---
 

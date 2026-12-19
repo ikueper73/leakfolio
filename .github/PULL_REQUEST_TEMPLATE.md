@@ -26,7 +26,7 @@ Describe any check not run and why. Do not include secrets, subscriber data, or 
 ## Review requirements
 
 - **Code/CI:** core-maintainer approval and passing CI.
-- **Breach data:** vendor URL, two distinct non-vendor URLs, uncertainty, and a second qualified curator who did not author the change.
+- **Breach data:** vendor URL, two distinct non-vendor URLs, uncertainty, and curator review (a second curator who did not author the change once one is appointed; until then, record the maintainer's self-review here).
 - **Translation:** designated locale reviewer; update `locales/reviewers.json` and `status.json` together after approval.
 - **Criticality/governance:** public RFC link, decision record, tests, and documentation.
 - **Dependencies:** license outcome and `npm audit` result; explain every new policy exception.

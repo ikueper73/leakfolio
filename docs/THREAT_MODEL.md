@@ -6,7 +6,7 @@
 |---|---|---|
 | Subscriber email and preferences | Browser → Worker → encrypted D1 → Mailchannels | Minimization, double opt-in, AES-GCM, separate HMAC indexes, retention |
 | Confirmation/unsubscribe tokens | Email client → Worker → D1 | Random 256-bit tokens, hashes only, atomic consumption, GET preview plus POST |
-| Published breach facts | Sources → curation PR → Git → static build → CDN | Vendor plus independent evidence, two-person review, schema/score validation |
+| Published breach facts | Sources → curation PR → Git → static build → CDN | Vendor plus independent evidence, curator review (two-person once a second curator is appointed), schema/score validation |
 | Criticality model | RFC → maintainer review → source and tests | Public weights, deterministic tests, documented veto |
 | Browser preferences | Same-origin static JS → localStorage | No account, no server profile, no email in local storage |
 | CI and dependencies | Contributors → pull request → Actions → npm registry | Protected `main`, read-only token, SHA-pinned Actions, locked installs, license/audit gates, Dependabot |
