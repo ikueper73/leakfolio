@@ -54,4 +54,4 @@ Scoring, verification, privacy, and governance policy changes require the public
 
 ## Security reports
 
-Follow `.github/SECURITY.md`. Private advisory reporting is not yet enabled and `security@leakfolio.org` is reserved but unmonitored; do not send sensitive reports to that address or open a public issue. Good-faith research is welcome once a private channel is configured; do not test against user data, send unsolicited email, disrupt the service, or bypass source controls.
+Follow `.github/SECURITY.md` and use the enabled private GitHub Security Advisory reporting channel. `security@leakfolio.org` is reserved but unmonitored; do not send sensitive reports to that address or open a public issue. Good-faith research is welcome; do not test against user data, send unsolicited email, disrupt the service, or bypass source controls.

@@ -6,15 +6,15 @@ The `main` branch and the latest tagged release are supported. The current repos
 
 ## Report a vulnerability
 
-**Reporting is not yet operational.** Private GitHub Security Advisory reporting has not been enabled, and **security@leakfolio.org is reserved but unmonitored**. Do not send sensitive reports to that address or open a public issue for an unpatched vulnerability. The repository owner must enable [private advisory reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing/privately-reporting-a-security-vulnerability) or publish a monitored mailbox before launch.
+**Private GitHub Security Advisory reporting is enabled for maintainers.** Use [private advisory reporting](https://github.com/ikueper73/leakfolio/security/advisories/new). **security@leakfolio.org is reserved but unmonitored**; do not send sensitive reports to that address or open a public issue for an unpatched vulnerability.
 
-Once a private channel is available, include the affected component, reproduction steps, impact, and any suggested mitigation. Do not include subscriber data, access tokens, or unnecessary personal information.
+Include the affected component, reproduction steps, impact, and any suggested mitigation. Do not include subscriber data, access tokens, or unnecessary personal information.
 
 **PGP key:** not yet published. The repository owner must add the key or fingerprint here before launch; do not assume that encrypted reporting is currently available.
 
 ## Response targets
 
-These targets take effect only after security responders and a monitored channel are appointed:
+These are response targets, not a guarantee of staffing; the security-responder rota and backup arrangements remain unappointed:
 
 - Acknowledge receipt within **48 hours**.
 - Provide an initial severity and resolution assessment within **7 days** when enough information is available.
@@ -31,7 +31,7 @@ Security fixes use the normal pull-request process with maintainer review and re
 
 ## Owner actions before launch
 
-- Enable private vulnerability reporting and publish a PGP key or fingerprint.
-- Verify the security mailbox and publish monitoring/backup arrangements.
-- Configure Dependabot alerts and security updates.
+- Appoint security responders and publish monitoring/backup arrangements.
+- Publish a PGP key or fingerprint if encrypted email reporting will be offered.
+- Verify the reserved security mailbox before publishing it as a contact.
 - Add Cloudflare HSTS, HTTPS redirects, `frame-ancestors`, and other response headers that meta CSP cannot provide.
