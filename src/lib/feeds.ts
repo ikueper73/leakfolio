@@ -2,6 +2,7 @@ import { criticalityLabel } from './criticality';
 import type { Translator } from './i18n';
 import { localePath } from './i18n';
 import type { BreachEvent, Locale } from './schema';
+import { isDisputed } from './verification';
 import type { FeedCategory } from './routes';
 
 export function breachesForFeed(breaches: BreachEvent[], category: FeedCategory): BreachEvent[] {
@@ -17,7 +18,7 @@ export function feedTitle(translate: Translator, category: FeedCategory): string
 }
 
 export function feedItemTitle(translate: Translator, breach: BreachEvent): string {
-  return translate('feeds.item_title', {
+  return translate(isDisputed(breach) ? 'feeds.item_title_disputed' : 'feeds.item_title', {
     service: breach.service_name,
     label: translate(`criticality.${criticalityLabel(breach.criticality_score)}`),
   });

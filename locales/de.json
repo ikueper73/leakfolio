@@ -105,7 +105,12 @@
     "dismiss": "Ausblenden",
     "dismissed": "Ausgeblendet",
     "follow": "Folgen",
-    "following": "Gefolgt"
+    "following": "Gefolgt",
+    "disputed": "Umstrittene Datenpanne",
+    "disputed_notice": "Einige Angaben zu dieser Datenpanne sind umstritten. Das Kurationsteam prüft die Belege, Details können sich noch ändern.",
+    "disputed_since": "Umstritten seit",
+    "dispute_evidence": "Belege zum Einwand",
+    "dispute_heading": "Zum Einwand"
   },
   "actions": {
     "change_password": "Ändern Sie Ihr Passwort für diesen Dienst und überall dort, wo Sie es wiederverwendet haben.",
@@ -153,7 +158,8 @@
     "all": "Alle bestätigten Datenpannen",
     "category": "{{category}}-Feed",
     "description": "Bestätigte öffentliche Datenpannen von Leakfolio. Die Daten zu Datenpannen umfassen Have I Been Pwned (CC BY 4.0): https://haveibeenpwned.com/.",
-    "item_title": "{{service}} — {{label}}"
+    "item_title": "{{service}} — {{label}}",
+    "item_title_disputed": "{{service}} — {{label}} (umstritten)"
   },
   "about": {
     "title": "Über Leakfolio",

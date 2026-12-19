@@ -86,6 +86,7 @@ All ingested data is transformed into a unified JSON schema:
   "affected_users_estimate": "integer (nullable, 'to verify' if unconfirmed)",
   "verified_status": "enum [pending, verified, disputed, retracted]",
   "verification_sources": "array of { source_name, source_url, confirmed_at }",
+  "dispute": "object { opened_at, evidence_urls } (required when verified_status is disputed, otherwise absent)",
   "source_urls": "array of string (URLs to original reports)",
   "recommended_action": "object with i18n keys: { action_key: string, severity_level: enum }",
   "criticality_score": "integer (0-100, computed per Section C)",
@@ -101,8 +102,8 @@ Only **verified** breaches are published. Verification requires:
 
 1. **Vendor confirmation** — the affected vendor has publicly acknowledged the breach (blog post, press release, regulatory filing, or direct statement).
 2. **Cross-source confirmation** — at least **two independent sources** report the same breach with matching core facts (service name, data classes, approximate timeline).
-3. **No unverified claims** — press reports without vendor confirmation are held in `pending` status and not shown in the public overview.
-4. **Community flagging** — designated curators (see Section G) can flag disputes through the public GitHub workflow; disputed breaches are labeled, not silently removed. No Leakfolio user account is introduced.
+3. **No unverified claims** — press reports without vendor confirmation are held in `pending` status and not shown in the public overview. `retracted` records are not shown either.
+4. **Community flagging** — designated curators (see Section G) can flag disputes through the public GitHub workflow; disputed breaches are labeled, not silently removed. A disputed record keeps its verification evidence, records the dispute date and evidence URLs, and stays on the overview, detail page, and feeds with a visible "disputed" label. No Leakfolio user account is introduced.
 5. **Retraction handling** — if a source retracts or corrects a report, the breach event is updated and subscribers are notified of the change.
 
 ---
@@ -338,7 +339,7 @@ Phases are sequential and effort-based; there is no fixed launch date. Phase 1 s
 - [x] All 80 generated RSS/Atom feeds validate against the W3C feed validator (non-fatal timestamp warnings documented in README)
 - [x] Automated WCAG 2.1 A/AA axe-core audit passes (65 light-mode pages and 8 representative dark-mode pages)
 - [ ] Manual WCAG 2.1 AA review completed
-- [x] At least 10 verified breaches displayed from 2 sources
+- [x] At least 10 verified breaches displayed, each listed in the HIBP catalogue and confirmed by a vendor statement and at least one further independent report (CISA KEV is ingested as pending candidates only; no published record comes from it yet)
 - [x] Criticality score and explanation visible on every overview card and detail page
 - [x] Language switcher works without a document reload and persists across sessions (browser-tested)
 - [ ] Privacy policy reviewed and published
@@ -373,7 +374,7 @@ Automated evidence was collected locally on 19 December 2026. It does not replac
 **Acceptance Criteria:**
 - [ ] Community members can propose breach additions via PR
 - [ ] Verification workflow documented and followed
-- [ ] Disputed breaches are labeled, not hidden
+- [x] Disputed breaches are labeled, not hidden (badge, notice, and evidence links on overview, detail pages, and feeds)
 - [x] At least 2 non-English languages have designated reviewers (DE/FR/ES: `ikueper73`)
 - [ ] Translation guide published
 
