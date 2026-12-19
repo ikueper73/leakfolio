@@ -4,7 +4,7 @@ Thank you for helping improve public breach awareness without compromising priva
 
 ## Development checks
 
-Use Node.js 22.23.4 or newer and npm 9.6.5 or newer. Optional native build bindings are required by Astro; do not use `npm ci --omit=optional`.
+Use Node.js 22.23.4 or newer and npm 9.6.5 or newer. Keep `@types/node` on the oldest supported Node.js major; see the Node.js version policy in `README.md`. Optional native build bindings are required by Astro; do not use `npm ci --omit=optional`.
 
 ```sh
 npm ci

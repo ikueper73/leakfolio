@@ -30,6 +30,13 @@ Ten recent verified records curated on 19 December 2026 populate the current ove
 - Node.js 22.23.4 or newer
 - npm 9.6.5 or newer
 
+### Node.js version policy
+
+- `engines.node` (`>=22.23.4`) is the oldest supported Node.js release. CI tests that exact release, the latest Node 22, and the latest Node 24.
+- `@types/node` is pinned exactly to the oldest supported major (currently 22.x), so type checks cannot accept APIs missing from that runtime. Dependabot ignores major `@types/node` updates.
+- Raising the minimum Node.js major requires one change that updates `engines.node`, the CI matrix, `@types/node`, and this section together.
+- Adding a newer Node.js major to the CI matrix does not change `@types/node`.
+
 ## Local development
 
 ```sh
