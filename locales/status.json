@@ -6,5 +6,5 @@
     "fr": "community-reviewed",
     "es": "community-reviewed"
   },
-  "note": "DE/FR/ES launch translations completed community review by designated reviewer ikueper73. Future translation updates require designated review; automated checks alone are insufficient."
+  "note": "ikueper73 is the sole current reviewer for EN/DE/FR/ES. DE/FR/ES launch translations completed community review; English remains the source locale. Future translation updates and locales require designated review; automated checks alone are insufficient."
 }

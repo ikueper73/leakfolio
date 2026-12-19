@@ -1,9 +1,9 @@
 {
   "reviewers": {
-    "en": [],
+    "en": ["ikueper73"],
     "de": ["ikueper73"],
     "fr": ["ikueper73"],
     "es": ["ikueper73"]
   },
-  "note": "Designated reviewer assignments are recorded here. Empty arrays mean no reviewer is appointed. Launch DE/FR/ES review was completed by ikueper73; future locales and translation updates require designated review, and translators cannot be sole reviewers of their own work."
+  "note": "ikueper73 is the sole current reviewer for EN/DE/FR/ES. Launch DE/FR/ES review was completed by ikueper73; English remains the source locale. Future locales are unassigned until appointed, future translation updates require designated review, and translators cannot be sole reviewers of their own work."
 }

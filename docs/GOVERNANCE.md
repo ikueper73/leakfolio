@@ -4,14 +4,14 @@ Leakfolio is privacy-first and community-scrutinable. Governance must preserve t
 
 ## Roles and appointments
 
-Roles are recorded in `.github/teams.json` and `locales/reviewers.json`. Empty rosters mean **not yet appointed**, not that review may be skipped. Listing a GitHub username does not grant repository permissions; the owner must configure the corresponding teams and branch rules.
+Roles are recorded in `.github/teams.json` and `locales/reviewers.json`. Empty rosters mean **not yet appointed**, not that review may be skipped. Listing a GitHub username does not grant repository permissions; the owner must configure the corresponding teams and branch rules. `ikueper73` is the sole current appointee in every active role; this does not waive the independent-review rules below.
 
 | Role | Responsibility | Current status |
 |---|---|---|
-| Core maintainers | Code review, releases, roadmap, RFC decisions and documented veto | Not yet appointed |
-| Breach curators | Source verification, corrections, disputes, retractions | Not yet appointed |
-| Translation reviewers | Language-quality approval for their designated locales | `ikueper73` appointed for DE/FR/ES; future locales unassigned |
-| Security responders | Private triage, coordinated fixes and advisories | Mailbox and rota not yet configured |
+| Core maintainers | Code review, releases, roadmap, RFC decisions and documented veto | `ikueper73` (sole current maintainer; no backup) |
+| Breach curators | Source verification, corrections, disputes, retractions | `ikueper73` (sole current curator; a second independent curator is still required for breach-data approval) |
+| Translation reviewers | Language-quality approval for their designated locales | `ikueper73` (sole current reviewer for EN/DE/FR/ES; future locales unassigned) |
+| Security responders | Private triage, coordinated fixes and advisories | `ikueper73` (sole current responder; monitored mailbox, backup rota, and PGP key not configured) |
 
 ## Decision rules
 
@@ -27,7 +27,7 @@ Curators must record uncertainty, source discrepancies, and retraction handling 
 
 ### Translations
 
-`locales/en.json` is the source of truth. Each changed locale requires approval from a designated reviewer for that locale, and translators cannot be the sole reviewer of their own work. `locales/status.json` may not mark a locale reviewed while its reviewer roster is empty; CI checks this invariant. Launch DE/FR/ES review is recorded for `ikueper73`; future updates and locales require designated review.
+`locales/en.json` is the source of truth. Each changed locale requires approval from a designated reviewer for that locale, and translators cannot be the sole reviewer of their own work. `locales/status.json` may not mark a locale reviewed while its reviewer roster is empty; CI checks this invariant. Launch DE/FR/ES review is recorded for `ikueper73`, who is the sole current reviewer for EN/DE/FR/ES; English remains the source locale. Future updates and locales require designated review.
 
 ### Criticality and other RFCs
 
@@ -38,14 +38,14 @@ Changes to scoring factors, weights, labels, or explanation semantics require th
 Verified in GitHub:
 
 1. `main` requires pull requests and a passing, up-to-date `verify` check, including for administrators. Linear history is required; force pushes and branch deletion are disabled.
-2. The approval count is currently zero to avoid locking out the sole owner. The human review rules above remain policy requirements, but role-specific technical enforcement is pending appointments.
+2. The approval count is zero because GitHub does not allow the sole owner to approve their own pull requests. The human review rules above remain policy requirements; zero approvals is not a waiver, and role-specific technical enforcement requires additional reviewers.
 3. Dependabot alerts and security updates are enabled, as is private vulnerability reporting.
 4. Workflow defaults are read-only and cannot approve pull requests. CI Actions use full commit SHAs, and repository-wide SHA pinning is required.
 
 ## Owner actions still required
 
-1. Appoint maintainers, curators, security responders, and reviewers for future locales; record their GitHub usernames in the roster files. The launch DE/FR/ES reviewer assignment is already recorded.
-2. Configure CODEOWNERS or rulesets, team permissions, and approval quotas for code, `data/breaches/**`, and locale changes. Require two distinct curator approvals for breach data and designated-reviewer approval for translations.
+1. Appoint a second qualified curator before independent breach-data approvals, backup security and conduct responders, and reviewers for future locales; record their GitHub usernames in the roster files.
+2. Configure CODEOWNERS or rulesets, team permissions, and approval quotas for code, `data/breaches/**`, and locale changes. Require two distinct curator approvals for breach data and designated-reviewer approval for translations when those reviewers are available.
 3. Publish monitored team, security, conduct, and privacy contacts plus the security PGP key before launch.
 4. Restrict production environments and review production workflow permissions before deployment.
 

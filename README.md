@@ -105,13 +105,13 @@ Email delivery is deliberately disabled by default. The form makes no subscripti
 
 ## Translations
 
-`locales/en.json` is the source of truth. German, French, and Spanish launch strings completed community review by designated reviewer `ikueper73`. Validation checks matching leaf keys, required breach strings, and placeholder consistency; future updates still require designated review. See `locales/README.md` before editing translations.
+`locales/en.json` is the source of truth. German, French, and Spanish launch strings completed community review by designated reviewer `ikueper73`, who is the sole current reviewer for EN/DE/FR/ES; English remains the source locale. Validation checks matching leaf keys, required breach strings, and placeholder consistency; future updates still require designated review. See `locales/README.md` before editing translations.
 
 ## Governance and contributing
 
 See `.github/CONTRIBUTING.md` for development and review workflows, `docs/GOVERNANCE.md` for roles and decision rules, `docs/RFC/README.md` for criticality/privacy changes, and `ROADMAP.md` for launch status. Community, security, privacy, threat-model, translation, source-curation, issue, and pull-request policies are included.
 
-Maintainer, curator, and security-responder rosters are intentionally empty until the owner makes appointments; `ikueper73` is the designated DE/FR/ES translation reviewer. Empty rosters do not waive the human review policies. GitHub now requires pull requests and passing `verify` on `main`, enforces linear history, and blocks force pushes/deletions. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, human approval quotas, team permissions, and contacts/PGP remain owner configuration tasks.
+`ikueper73` is the sole current maintainer, breach curator, security responder, and EN/DE/FR/ES translation reviewer. These assignments do not waive human review: breach-data changes still require a second qualified curator who did not author the change, and translators cannot be sole reviewers of their own work. GitHub requires pull requests and passing `verify` on `main`, enforces linear history, and blocks force pushes/deletions. The approval count remains zero because GitHub does not allow the owner to approve their own pull requests. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, additional independent reviewers, team permissions, backup contacts, and PGP remain owner configuration tasks.
 
 ## Security
 

@@ -14,6 +14,7 @@ Implemented and locally verified:
 - Disabled-by-default encrypted D1 subscriptions, double opt-in, unsubscribe, Mailchannels adapter, abuse controls, and retention.
 - CI for tests, types, data, builds, browser interactions, accessibility, licenses, and dependency audits.
 - DE/FR/ES community translation review recorded with designated reviewer `ikueper73`.
+- `ikueper73` recorded as sole current maintainer, curator, security responder, and EN/DE/FR/ES reviewer; independent-review requirements remain unchanged.
 
 Still required before launch:
 
@@ -41,7 +42,7 @@ Still required before launch:
 - Verification-status and dispute/flagging interfaces.
 - Source reputation scoring.
 - Community translation workflow with designated reviewers.
-- Published translation guide and expansion of the reviewer program beyond the launch DE/FR/ES assignments.
+- Published translation guide and expansion beyond the current sole-reviewer assignments, including a second qualified curator for independent breach-data approval and reviewers for future locales.
 
 ## Phase 4 — Enhanced alerting and polish
 
