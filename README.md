@@ -30,6 +30,14 @@ Ten recent verified records curated on 19 December 2026 populate the current ove
 - Node.js 22.23.4 or newer
 - npm 9.6.5 or newer
 
+### Node.js version policy
+
+- `engines.node` (`>=22.23.4`) is the oldest supported Node.js release. CI tests that exact release, the latest Node 22, and the latest Node 24.
+- `@types/node` is pinned exactly to the oldest supported major (currently 22.x), so type checks cannot accept APIs missing from that runtime. Dependabot ignores major `@types/node` updates.
+- Raising the minimum Node.js major requires one change that updates `engines.node`, the CI matrix, `@types/node`, and this section together.
+- Adding a newer Node.js major to the CI matrix does not change `@types/node`.
+- Every CI matrix entry is a required `verify (<version>)` status check on `main`. Update branch protection and the governance docs in the same change as the matrix, or pull requests stay blocked.
+
 ## Local development
 
 ```sh
@@ -111,7 +119,7 @@ Email delivery is deliberately disabled by default. The form makes no subscripti
 
 See `.github/CONTRIBUTING.md` for development and review workflows, `docs/GOVERNANCE.md` for roles and decision rules, `docs/RFC/README.md` for criticality/privacy changes, and `ROADMAP.md` for launch status. Community, security, privacy, threat-model, translation, source-curation, issue, and pull-request policies are included.
 
-`ikueper73` is the sole current maintainer, breach curator, security responder, and EN/DE/FR/ES translation reviewer. These assignments do not waive human review: breach-data changes still require a second qualified curator who did not author the change, and translators cannot be sole reviewers of their own work. GitHub requires pull requests and passing `verify` on `main`, enforces linear history, and blocks force pushes/deletions. The approval count remains zero because GitHub does not allow the owner to approve their own pull requests. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, additional independent reviewers, team permissions, backup contacts, and PGP remain owner configuration tasks.
+`ikueper73` is the sole current maintainer, breach curator, security responder, and EN/DE/FR/ES translation reviewer. These assignments do not waive human review: breach-data changes still require a second qualified curator who did not author the change, and translators cannot be sole reviewers of their own work. GitHub requires pull requests and passing `verify (22.23.4)`, `verify (22)`, and `verify (24)` checks on `main`, enforces linear history, and blocks force pushes/deletions. The approval count remains zero because GitHub does not allow the owner to approve their own pull requests. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, additional independent reviewers, team permissions, backup contacts, and PGP remain owner configuration tasks.
 
 ## Security
 

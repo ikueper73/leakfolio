@@ -37,7 +37,7 @@ Changes to scoring factors, weights, labels, or explanation semantics require th
 
 Verified in GitHub:
 
-1. `main` requires pull requests and a passing, up-to-date `verify` check, including for administrators. Linear history is required; force pushes and branch deletion are disabled.
+1. `main` requires pull requests and passing, up-to-date `verify (22.23.4)`, `verify (22)`, and `verify (24)` checks (one per CI Node.js version), including for administrators. Linear history is required; force pushes and branch deletion are disabled.
 2. The approval count is zero because GitHub does not allow the sole owner to approve their own pull requests. The human review rules above remain policy requirements; zero approvals is not a waiver, and role-specific technical enforcement requires additional reviewers.
 3. Dependabot alerts and security updates are enabled, as is private vulnerability reporting.
 4. Workflow defaults are read-only and cannot approve pull requests. CI Actions use full commit SHAs, and repository-wide SHA pinning is required.
