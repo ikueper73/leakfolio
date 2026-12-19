@@ -30,14 +30,19 @@ The intended providers are Cloudflare for static hosting, Workers and D1, and Ma
 
 ## Rights and contact
 
-Subscribers can unsubscribe with one click. Users may request access, correction, deletion, restriction, objection, or portability where applicable by contacting the project. **The privacy/DPO contact is not yet appointed and must be published before launch.** The repository owner must also verify identity-request handling and response deadlines rather than publishing an unmonitored address.
+Subscribers can unsubscribe with one click. Users may request access, correction, deletion, restriction, objection, or portability where applicable by writing to **privacy@leakfolio.org**. Requests are answered within one month (Art. 12(3) GDPR), and data is only sent to the email address it concerns. A data protection officer is not required, because the core activities are neither large-scale systematic monitoring nor large-scale processing of special-category data (Art. 37). The mailbox must stay monitored, with cover for absences.
 
 ## Required before launch
 
-Legal and privacy review of this document and the localized privacy page was completed on 19 December 2026. The items below remain open.
+Legal and privacy review of this document and the localized privacy page was completed on 19 December 2026. A DPIA is not required (Art. 35): screening against the EDPB criteria (WP248) found at most one criterion, because health-sector subscriptions might allow inferences about health. Reassess before large-scale operation, a new personal-data field, provider, or alert channel such as browser push, and before breach-alert dispatch. The items below remain open.
 
-- Complete and publish the DPIA, even though the intended data volume is small.
-- Appoint and publish the privacy/DPO contact and document request handling.
+- Add the controller's legal name and postal address to the privacy page (Art. 13(1)(a)).
+- Complete the localized privacy page: legal bases, processors (Cloudflare, MailChannels) and transfers, the full list of rights including withdrawal of consent and the right to complain to a supervisory authority, rate-limit and log retention, and that category IDs are stored. Remove the reference to a preferences export until it exists.
+- Add a short consent statement with a privacy-page link at the signup form.
+- Document the rights-request procedure and add owner-only lookup, export, and deletion tooling (by blind index).
+- Add a daily per-address cap on confirmation emails; the hourly limit alone allows up to 72 per day to one address.
+- Enable MFA on Cloudflare, GitHub, the domain registrar, and the privacy@ and security@ mailboxes; use least-privilege API tokens.
+- Create the record of processing activities (Art. 30) from the inventory above, and document a personal-data-breach procedure (Art. 33/34).
 - Verify provider DPAs, regions, log retention, encryption-key custody, and deletion jobs.
 - Test unsubscribe, deletion, 90-day purging, and breach-alert `markActive()` behavior in production.
 - Record any new processing in this inventory before implementation.

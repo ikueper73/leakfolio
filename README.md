@@ -132,7 +132,7 @@ Private GitHub Security Advisory reporting is enabled for maintainers. `security
 ## Remaining Phase 1 work
 
 - Periodically recheck curated breach records and the terms of any additional sources.
-- Complete and publish the DPIA, and appoint and publish a monitored privacy contact. Legal/privacy review of the privacy policy was completed on 19 December 2026.
+- Complete the open items in `docs/PRIVACY.md` (controller identity, full privacy page, provider DPAs, account security, rights-request tooling). No DPIA is required. The privacy contact is privacy@leakfolio.org, and legal/privacy review of the privacy policy was completed on 19 December 2026.
 - Implement scheduled ingestion and the production verification workflow.
 - Verify the production D1/Mailchannels configuration and implement breach-alert dispatch before enabling email.
 - Complete the interactive cross-browser review, then rerun the browser audits against production. The manual WCAG 2.1 AA review passed on 19 December 2026.

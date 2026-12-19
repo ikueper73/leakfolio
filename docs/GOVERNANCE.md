@@ -52,7 +52,7 @@ Verified in GitHub:
 
 1. When available, appoint a second qualified curator (this ends the sole-maintainer period), backup security and conduct responders, and reviewers for future locales; record their GitHub usernames in the roster files.
 2. Configure CODEOWNERS or rulesets, team permissions, and approval quotas for code, `data/breaches/**`, and locale changes. Require two distinct curator approvals for breach data and designated-reviewer approval for translations when those reviewers are available.
-3. Publish monitored team, security, conduct, and privacy contacts plus the security PGP key before launch.
+3. Publish monitored team, security, and conduct contacts plus the security PGP key before launch. The privacy contact is privacy@leakfolio.org.
 4. Restrict production environments and review production workflow permissions before deployment.
 
 ## Meetings and records
