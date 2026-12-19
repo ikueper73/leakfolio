@@ -486,7 +486,7 @@ Launch DE/FR/ES locales are machine-translated and **pending community review**.
 
 ### G.5 Responsible Disclosure
 
-- `.github/SECURITY.md` defines the planned disclosure policy. Private advisory reporting is not yet enabled and `security@leakfolio.org` is reserved but **unmonitored**; do not send sensitive reports there. **The mailbox, monitoring/backup arrangements, and PGP key are not yet configured or published.**
+- `.github/SECURITY.md` defines the disclosure policy. Private advisory reporting is **enabled for maintainers**; `security@leakfolio.org` is reserved but **unmonitored**, so do not send sensitive reports there. **The mailbox, monitoring/backup arrangements, and PGP key are not yet configured or published.**
 - Acknowledgment target is 48 hours; resolution timeline is communicated without guaranteeing an unresolved fix date.
 - Confirmed issues are published via GitHub Security Advisories after coordinated review.
 - Reporters are credited or included in a hall of fame only with permission.
@@ -501,7 +501,9 @@ Implemented locally:
 - `scripts/validate-governance.ts` parses CI YAML and checks required policies/templates, MIT and CC0 license texts, exact CI run steps, read-only permissions, timeout/concurrency, roster structure/unique usernames, and translation-review invariants. Empty locale-reviewer rosters are valid while review is pending; other empty appointment rosters remain explicit owner actions.
 - Issue/PR templates, Dependabot configuration, contribution/code-of-conduct/security policies, governance/RFC/privacy/threat-model/translation guides, source/data curation rules, and `ROADMAP.md` are present.
 
-Owner actions still required (tracked in `docs/GOVERNANCE.md`): appoint maintainers/curators/reviewers/responders; configure branch protection, CODEOWNERS or rulesets and team permissions; enable Dependabot alerts/security updates and private vulnerability reporting; publish monitored security/privacy/conduct contacts and PGP key; restrict workflow/production permissions; and review/pin Actions to commit SHAs. Local files do not prove those repository settings are active.
+Verified GitHub enforcement: `main` requires pull requests and a passing, up-to-date `verify` check (including administrators), requires linear history, and blocks force pushes/deletions. The approval count is zero until reviewers are appointed. Dependabot alerts/security updates and private vulnerability reporting are enabled. Workflow defaults are read-only; CI Actions use full commit SHAs and repository-wide SHA pinning is required.
+
+Owner actions still required (tracked in `docs/GOVERNANCE.md`): appoint maintainers/curators/reviewers/responders; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/privacy/conduct contacts and PGP key; and restrict workflow/production permissions before deployment.
 
 ---
 

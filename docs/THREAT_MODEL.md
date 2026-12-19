@@ -9,7 +9,7 @@
 | Published breach facts | Sources → curation PR → Git → static build → CDN | Vendor plus independent evidence, two-person review, schema/score validation |
 | Criticality model | RFC → maintainer review → source and tests | Public weights, deterministic tests, documented veto |
 | Browser preferences | Same-origin static JS → localStorage | No account, no server profile, no email in local storage |
-| CI and dependencies | Contributors → pull request → Actions → npm registry | Read-only token, locked installs, license gate, audit gate, Dependabot |
+| CI and dependencies | Contributors → pull request → Actions → npm registry | Protected `main`, read-only token, SHA-pinned Actions, locked installs, license/audit gates, Dependabot |
 | Localized pages | Static locale URL → ClientRouter fetch/DOM swap | Same-origin URLs, static text, external scripts, CSP, axe/browser checks |
 
 ## Threats and mitigations
@@ -23,7 +23,7 @@
 | Fake or manipulated breach report | Misinformation and reputational harm | Vendor confirmation, two independent sources, curator review, disputes/retractions | Recheck sources and appoint curators |
 | Malicious locale/data string | XSS or deceptive guidance | Static text rendering, no user HTML, external scripts and CSP | Preserve escaping in ClientRouter swaps |
 | Cross-origin script or inline script | Script execution and data access | `script-src 'self'`, parser-based build checks, local asset validation | Add response headers including `frame-ancestors` |
-| Dependency supply-chain attack | Build or runtime compromise | Lockfile, exact direct versions, license allowlist, audit gate, Dependabot | Review action SHAs and optional native binary provenance |
+| Dependency supply-chain attack | Build or runtime compromise | Lockfile, exact direct versions, license allowlist, audit gate, Dependabot, mandatory Action SHA pinning | Review Action updates and optional native binary provenance |
 | Malicious CI change | Token or source exfiltration | Read-only default token, required review, no deployment secrets in PR CI | Restrict workflows and production environments |
 | Source scraping ban or retraction | Pipeline loss or stale information | Official keyless endpoints, candidates only, source review, archive corrections | Diversify sources and document terms |
 | DDoS or abuse | Unavailability and email cost | CDN, static-first pages, trusted-IP rate limits, disabled delivery by default | Verify Cloudflare limits and alerting |

@@ -111,7 +111,7 @@ Email delivery is deliberately disabled by default. The form makes no subscripti
 
 See `.github/CONTRIBUTING.md` for development and review workflows, `docs/GOVERNANCE.md` for roles and decision rules, `docs/RFC/README.md` for criticality/privacy changes, and `ROADMAP.md` for launch status. Community, security, privacy, threat-model, translation, source-curation, issue, and pull-request policies are included.
 
-Maintainer, curator, security-responder, and locale-reviewer rosters are intentionally empty until the owner makes appointments. Empty rosters do not waive review. Branch protection, CODEOWNERS/rulesets, team permissions, private advisory reporting, contacts/PGP, and reviewed action-SHA pinning remain owner configuration tasks; local CI files cannot prove those controls are enabled.
+Maintainer, curator, security-responder, and locale-reviewer rosters are intentionally empty until the owner makes appointments. Empty rosters do not waive the human review policies. GitHub now requires pull requests and passing `verify` on `main`, enforces linear history, and blocks force pushes/deletions. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, human approval quotas, team permissions, and contacts/PGP remain owner configuration tasks.
 
 ## Security
 
@@ -119,7 +119,7 @@ Production HTML uses external scripts and styles with a strict CSP. Cloudflare r
 
 `npm audit` currently reports four moderate transitive advisories through Astro's SVGO/CSS dependency chain. No non-breaking fix was reported by npm; this needs review before launch rather than an automatic force-downgrade.
 
-Security reporting is not yet operational. `security@leakfolio.org` is reserved but unmonitored; do not send sensitive reports there or open public issues. See `.github/SECURITY.md` for the owner actions required before launch.
+Private GitHub Security Advisory reporting is enabled for maintainers. `security@leakfolio.org` is reserved but unmonitored; do not send sensitive reports there or open public issues. See `.github/SECURITY.md` for the reporting link and remaining owner actions.
 
 ## Remaining Phase 1 work
 

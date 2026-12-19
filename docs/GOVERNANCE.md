@@ -33,20 +33,21 @@ Curators must record uncertainty, source discrepancies, and retraction handling 
 
 Changes to scoring factors, weights, labels, or explanation semantics require the public process in `docs/RFC/README.md`. The RFC must explain user impact, alternatives, privacy/abuse considerations, tests, and documentation. Core maintainers review the result and may veto a change with a written rationale to prevent opaque or manipulated ratings.
 
-## Repository settings required from the owner
+## Repository enforcement status
 
-The following cannot be created or verified by local files alone:
+Verified in GitHub:
+
+1. `main` requires pull requests and a passing, up-to-date `verify` check, including for administrators. Linear history is required; force pushes and branch deletion are disabled.
+2. The approval count is currently zero to avoid locking out the sole owner. The human review rules above remain policy requirements, but role-specific technical enforcement is pending appointments.
+3. Dependabot alerts and security updates are enabled, as is private vulnerability reporting.
+4. Workflow defaults are read-only and cannot approve pull requests. CI Actions use full commit SHAs, and repository-wide SHA pinning is required.
+
+## Owner actions still required
 
 1. Appoint maintainers, curators, security responders, and locale reviewers; record their GitHub usernames in the roster files.
-2. Require pull requests and passing CI before merging; dismiss stale approvals after new commits.
-3. Require core-maintainer review for code and path-specific curator review for `data/breaches/**`.
-4. Require two distinct approvals for breach-data changes and designated-reviewer approval for locale changes, using CODEOWNERS or repository rulesets.
-5. Restrict force pushes and deletion of the default branch; require linear history where practical.
-6. Enable Dependabot alerts/security updates and private vulnerability reporting.
-7. Protect workflow permissions, review action updates, and consider pinning actions to reviewed commit SHAs.
-8. Publish team contacts, the security PGP key, and the conduct/privacy contacts before launch.
-
-Until these settings are applied, the repository contains development governance documents, not proof of production enforcement.
+2. Configure CODEOWNERS or rulesets, team permissions, and approval quotas for code, `data/breaches/**`, and locale changes. Require two distinct curator approvals for breach data and designated-reviewer approval for translations.
+3. Publish monitored team, security, conduct, and privacy contacts plus the security PGP key before launch.
+4. Restrict production environments and review production workflow permissions before deployment.
 
 ## Meetings and records
 
