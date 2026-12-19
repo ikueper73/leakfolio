@@ -300,7 +300,7 @@ Hashed confirmation/unsubscribe tokens and keyed rate-limit identifiers are also
 | **XSS via breach data** | Script injection through service names or descriptions | Low | All breach data rendered as static text; CSP headers; no user-generated content rendered as HTML |
 | **Dependency supply chain attack** | Malicious code in npm packages | Low | Dependency scanning in CI (Dependabot, Snyk); lock files; minimal dependencies; regular audits |
 | **DDoS / abuse** | Service unavailability | Medium | CDN-level protection (Cloudflare); rate limiting; static-first architecture absorbs traffic spikes |
-| **GDPR complaint about email storage** | Legal risk | Low | Clear privacy policy; double opt-in records consent; one-click deletion; DPO/privacy contact appointed before launch; data processing agreement with email provider |
+| **GDPR complaint about email storage** | Legal risk | Low | Clear privacy policy; double opt-in records consent; one-click deletion; privacy contact privacy@leakfolio.org (a DPO is not required, see `docs/PRIVACY.md`); data processing agreement with email provider |
 
 ### E.3 GDPR Data-Protection-by-Design
 
@@ -308,9 +308,9 @@ Hashed confirmation/unsubscribe tokens and keyed rate-limit identifiers are also
 2. **Purpose limitation (Art. 5(1)(b))** — data is used exclusively for sending breach alerts. No secondary use, ever.
 3. **Storage limitation (Art. 5(1)(e))** — email data auto-purged after 90 days of inactivity.
 4. **Integrity and confidentiality (Art. 5(1)(f))** — encryption at rest, access logging, HTTPS only.
-5. **Accountability (Art. 5(2))** — public privacy policy, open-source codebase for audit, and a DPO/privacy contact appointed before launch.
+5. **Accountability (Art. 5(2))** — public privacy policy, open-source codebase for audit, and the privacy contact privacy@leakfolio.org.
 6. **Privacy by default (Art. 25(2))** — no account required; alerts are opt-in only; no pre-ticked boxes.
-7. **DPIA** — a Data Protection Impact Assessment will be published before launch, even though the risk is low due to minimal data collection.
+7. **DPIA** — not required and not published (owner decision, 19 December 2026). Screening against the EDPB criteria found at most one criterion; `docs/PRIVACY.md` records the reasoning and when to reassess.
 
 ---
 
@@ -344,7 +344,7 @@ Phases are sequential and effort-based; there is no fixed launch date. Phase 1 s
 - [x] Language switcher works without a document reload and persists across sessions (browser-tested)
 - [x] Privacy policy reviewed and published (legal/privacy review completed 19 December 2026; goes live with the first deployment)
 
-Automated evidence was collected locally on 19 December 2026. It does not replace production email verification or deployment checks. The manual WCAG 2.1 AA review and the legal/privacy review of the privacy policy were completed separately on 19 December 2026; the DPIA and a published privacy contact remain open (see `docs/PRIVACY.md`). DE/FR/ES community translation review is recorded separately with designated reviewer `ikueper73`.
+Automated evidence was collected locally on 19 December 2026. It does not replace production email verification or deployment checks. The manual WCAG 2.1 AA review and the legal/privacy review of the privacy policy were completed separately on 19 December 2026; the privacy contact is privacy@leakfolio.org, a DPIA is not required, and the remaining privacy items are listed in `docs/PRIVACY.md`. DE/FR/ES community translation review is recorded separately with designated reviewer `ikueper73`.
 
 ### Phase 2: Additional Sources & Feeds (Effort: Medium)
 
@@ -504,7 +504,7 @@ Implemented locally:
 
 Verified GitHub enforcement: `main` requires pull requests and passing, up-to-date `verify (22.23.4)`, `verify (22)`, and `verify (24)` checks (including administrators), requires linear history, and blocks force pushes/deletions. The approval count is zero because GitHub does not allow the sole owner to approve their own pull requests; this does not waive the human review policy. Dependabot alerts/security updates and private vulnerability reporting are enabled. Workflow defaults are read-only; CI Actions use full commit SHAs and repository-wide SHA pinning is required.
 
-Owner actions still required (tracked in `docs/GOVERNANCE.md`): when available, appoint a second qualified curator (ending the sole-maintainer period), backup security/conduct responders, and future-locale reviewers; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/privacy/conduct contacts and PGP key; and restrict workflow/production permissions before deployment.
+Owner actions still required (tracked in `docs/GOVERNANCE.md`): when available, appoint a second qualified curator (ending the sole-maintainer period), backup security/conduct responders, and future-locale reviewers; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/conduct contacts and PGP key (privacy contact: privacy@leakfolio.org); and restrict workflow/production permissions before deployment.
 
 ---
 

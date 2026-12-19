@@ -20,7 +20,7 @@ Implemented and locally verified:
 Still required before launch:
 
 - Interactive cross-browser review (manual WCAG 2.1 AA review passed on 19 December 2026).
-- DPIA and a published DPO/privacy contact (legal/privacy review of the policy completed on 19 December 2026).
+- The open privacy items in `docs/PRIVACY.md` (no DPIA is required). The privacy contact is privacy@leakfolio.org, and legal/privacy review of the policy was completed on 19 December 2026.
 - Scheduled ingestion and the production verification workflow.
 - Production D1/Mailchannels verification, breach-alert dispatch, and end-to-end double opt-in.
 - Cloudflare deployment, response headers, real-CDN performance checks, and source/fact rechecking.
