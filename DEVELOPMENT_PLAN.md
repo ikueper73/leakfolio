@@ -333,7 +333,7 @@ Phases are sequential and effort-based; there is no fixed launch date. Phase 1 s
 **Acceptance Criteria:**
 - [x] Overview page loads in < 2s on 3G (local Lighthouse audit: 1510 ms LCP and interactive with explicit 3G throttling)
 - [x] All UI strings available in EN/DE/FR/ES; CI fails on missing keys
-- [ ] Community translation review completed
+- [x] Community translation review completed for DE/FR/ES by designated reviewer `ikueper73`
 - [ ] Email double opt-in flow works end-to-end with the production provider
 - [x] All 80 generated RSS/Atom feeds validate against the W3C feed validator (non-fatal timestamp warnings documented in README)
 - [x] Automated WCAG 2.1 A/AA axe-core audit passes (65 light-mode pages and 8 representative dark-mode pages)
@@ -343,7 +343,7 @@ Phases are sequential and effort-based; there is no fixed launch date. Phase 1 s
 - [x] Language switcher works without a document reload and persists across sessions (browser-tested)
 - [ ] Privacy policy reviewed and published
 
-Automated evidence was collected locally on 19 December 2026. It does not replace community translation review, manual accessibility review, legal/privacy review, production email verification, or deployment checks.
+Automated evidence was collected locally on 19 December 2026. It does not replace manual accessibility review, legal/privacy review, production email verification, or deployment checks. DE/FR/ES community translation review is recorded separately with designated reviewer `ikueper73`.
 
 ### Phase 2: Additional Sources & Feeds (Effort: Medium)
 
@@ -374,10 +374,10 @@ Automated evidence was collected locally on 19 December 2026. It does not replac
 - [ ] Community members can propose breach additions via PR
 - [ ] Verification workflow documented and followed
 - [ ] Disputed breaches are labeled, not hidden
-- [ ] At least 2 non-English languages have designated reviewers
+- [x] At least 2 non-English languages have designated reviewers (DE/FR/ES: `ikueper73`)
 - [ ] Translation guide published
 
-Governance documents, contribution forms, reviewer rosters, and the translation guide are now prepared in the repository. Appointments, enforced review, public curation/verification interfaces, and operation of the reviewer program remain open.
+Governance documents, contribution forms, reviewer rosters, and the translation guide are prepared in the repository. Launch DE/FR/ES review and reviewer assignment are recorded. Other appointments, enforced review, public curation/verification interfaces, and expansion of the reviewer program remain open.
 
 ### Phase 4: Enhanced Alerting & Polish (Effort: Small-Medium)
 
@@ -438,7 +438,7 @@ leakfolio/
 │   ├── de.json
 │   ├── fr.json
 │   ├── es.json
-│   ├── reviewers.json     # Empty until locale reviewers are appointed
+│   ├── reviewers.json     # Designated assignments; launch DE/FR/ES: ikueper73
 │   ├── status.json        # Machine-translated/pending/reviewed state
 │   └── README.md          # Short translation checklist
 ├── workers/
@@ -475,10 +475,10 @@ leakfolio/
 
 ### G.4 Translation Contribution Workflow
 
-Launch DE/FR/ES locales are machine-translated and **pending community review**. New languages and translation updates use the community workflow below; automated key checks do not count as human review.
+Launch DE/FR/ES locales completed community review by designated reviewer `ikueper73`. New languages and translation updates use the community workflow below; automated key checks do not count as human review.
 
 1. **Adding a new language**: copy `locales/en.json` to `locales/xx.json`, translate the values, open a PR. Publishing the new route also requires a maintainer-reviewed locale-list/routing change.
-2. **Per-language reviewers**: each language has one or more designated reviewers recorded in `locales/reviewers.json`. Rosters are empty until the owner appoints reviewers; translators cannot be sole reviewers of their own work.
+2. **Per-language reviewers**: each language has one or more designated reviewers recorded in `locales/reviewers.json`. Launch DE/FR/ES assignments name `ikueper73`; future locales need appointed reviewers, and translators cannot be sole reviewers of their own work.
 3. **CI checks**: automated checks flag missing keys, empty values, and formatting inconsistencies (e.g., placeholder mismatches like `{{service_name}}`). Governance validation rejects `community-reviewed` status when the locale's reviewer roster is empty.
 4. **Translation status page**: a public completion page remains planned; `locales/status.json` currently records review state.
 5. **No code changes needed for strings**: translators can work entirely through GitHub's web interface — no local development environment required for the contribution itself.
@@ -501,9 +501,9 @@ Implemented locally:
 - `scripts/validate-governance.ts` parses CI YAML and checks required policies/templates, MIT and CC0 license texts, exact CI run steps, read-only permissions, timeout/concurrency, roster structure/unique usernames, and translation-review invariants. Empty locale-reviewer rosters are valid while review is pending; other empty appointment rosters remain explicit owner actions.
 - Issue/PR templates, Dependabot configuration, contribution/code-of-conduct/security policies, governance/RFC/privacy/threat-model/translation guides, source/data curation rules, and `ROADMAP.md` are present.
 
-Verified GitHub enforcement: `main` requires pull requests and a passing, up-to-date `verify` check (including administrators), requires linear history, and blocks force pushes/deletions. The approval count is zero until reviewers are appointed. Dependabot alerts/security updates and private vulnerability reporting are enabled. Workflow defaults are read-only; CI Actions use full commit SHAs and repository-wide SHA pinning is required.
+Verified GitHub enforcement: `main` requires pull requests and a passing, up-to-date `verify` check (including administrators), requires linear history, and blocks force pushes/deletions. The approval count is zero until core reviewers are appointed. Dependabot alerts/security updates and private vulnerability reporting are enabled. Workflow defaults are read-only; CI Actions use full commit SHAs and repository-wide SHA pinning is required.
 
-Owner actions still required (tracked in `docs/GOVERNANCE.md`): appoint maintainers/curators/reviewers/responders; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/privacy/conduct contacts and PGP key; and restrict workflow/production permissions before deployment.
+Owner actions still required (tracked in `docs/GOVERNANCE.md`): appoint maintainers/curators/responders and future-locale reviewers; configure CODEOWNERS or rulesets, team permissions, and role-specific approval quotas; publish monitored security/privacy/conduct contacts and PGP key; and restrict workflow/production permissions before deployment.
 
 ---
 
@@ -519,7 +519,7 @@ Owner actions still required (tracked in `docs/GOVERNANCE.md`): appoint maintain
 |---|----------|-----------------|---------------------|
 | 1 | Email delivery provider | **b) Mailchannels** | Cloudflare Workers with Mailchannels (Sections D.1-D.3) |
 | 2 | Hosting provider | **a) Cloudflare** | Astro on Cloudflare Pages with Cloudflare Workers (Sections D.1-D.2) |
-| 3 | Initial language quality | **d) Machine translation + community review** for launch; move to **c) community translation** later | Machine translations prepared; community review remains pending in Phase 1; community workflow for later languages and updates from Phase 3 |
+| 3 | Initial language quality | **d) Machine translation + community review** for launch; move to **c) community translation** later | DE/FR/ES machine translations reviewed by designated reviewer `ikueper73`; community workflow for later languages and updates from Phase 3 |
 | 4 | Breach data retention | **a) 12 months** | Rolling 12-month overview; older verified breaches remain in the archive |
 | 5 | Monetization/sustainability | **b) Grants** | Prototype Fund and NLnet as candidate programs; no freemium, advertising, tracking, or data sales |
 | 6 | Geographic scope | **a) Global from day one** | Global service with EN/DE/FR/ES launch locales |

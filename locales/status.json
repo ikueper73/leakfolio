@@ -1,10 +1,10 @@
 {
-  "review_status": "machine-translated-pending-community-review",
+  "review_status": "community-reviewed",
   "locales": {
     "en": "source",
-    "de": "machine-translated-pending-community-review",
-    "fr": "machine-translated-pending-community-review",
-    "es": "machine-translated-pending-community-review"
+    "de": "community-reviewed",
+    "fr": "community-reviewed",
+    "es": "community-reviewed"
   },
-  "note": "Launch translations must complete community review before the Phase 1 acceptance criterion is marked complete."
+  "note": "DE/FR/ES launch translations completed community review by designated reviewer ikueper73. Future translation updates require designated review; automated checks alone are insufficient."
 }

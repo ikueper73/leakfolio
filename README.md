@@ -105,13 +105,13 @@ Email delivery is deliberately disabled by default. The form makes no subscripti
 
 ## Translations
 
-`locales/en.json` is the source of truth. German, French, and Spanish launch strings are machine-translated and remain pending community review. Validation checks matching leaf keys, required breach strings, and placeholder consistency. See `locales/README.md` before editing translations.
+`locales/en.json` is the source of truth. German, French, and Spanish launch strings completed community review by designated reviewer `ikueper73`. Validation checks matching leaf keys, required breach strings, and placeholder consistency; future updates still require designated review. See `locales/README.md` before editing translations.
 
 ## Governance and contributing
 
 See `.github/CONTRIBUTING.md` for development and review workflows, `docs/GOVERNANCE.md` for roles and decision rules, `docs/RFC/README.md` for criticality/privacy changes, and `ROADMAP.md` for launch status. Community, security, privacy, threat-model, translation, source-curation, issue, and pull-request policies are included.
 
-Maintainer, curator, security-responder, and locale-reviewer rosters are intentionally empty until the owner makes appointments. Empty rosters do not waive the human review policies. GitHub now requires pull requests and passing `verify` on `main`, enforces linear history, and blocks force pushes/deletions. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, human approval quotas, team permissions, and contacts/PGP remain owner configuration tasks.
+Maintainer, curator, and security-responder rosters are intentionally empty until the owner makes appointments; `ikueper73` is the designated DE/FR/ES translation reviewer. Empty rosters do not waive the human review policies. GitHub now requires pull requests and passing `verify` on `main`, enforces linear history, and blocks force pushes/deletions. Dependabot alerts/security updates and private advisory reporting are enabled. Workflow defaults are read-only, and CI Actions are pinned to full commit SHAs with repository-wide SHA pinning required. CODEOWNERS/rulesets, human approval quotas, team permissions, and contacts/PGP remain owner configuration tasks.
 
 ## Security
 
@@ -124,7 +124,7 @@ Private GitHub Security Advisory reporting is enabled for maintainers. `security
 ## Remaining Phase 1 work
 
 - Periodically recheck curated breach records and the terms of any additional sources.
-- Complete community translation review and legal/privacy review.
+- Complete legal/privacy review.
 - Implement scheduled ingestion and the production verification workflow.
 - Verify the production D1/Mailchannels configuration and implement breach-alert dispatch before enabling email.
 - Complete manual WCAG 2.1 AA and interactive cross-browser reviews, then rerun the browser audits against production.

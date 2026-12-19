@@ -13,10 +13,10 @@ Implemented and locally verified:
 - Local preferences, search/filtering, client-side locale navigation, and RSS/Atom feeds.
 - Disabled-by-default encrypted D1 subscriptions, double opt-in, unsubscribe, Mailchannels adapter, abuse controls, and retention.
 - CI for tests, types, data, builds, browser interactions, accessibility, licenses, and dependency audits.
+- DE/FR/ES community translation review recorded with designated reviewer `ikueper73`.
 
 Still required before launch:
 
-- Community review of DE/FR/ES translations and appointment of reviewers.
 - Manual WCAG 2.1 AA and interactive cross-browser review.
 - Legal/privacy review, DPIA, DPO/privacy contact, and published policy approval.
 - Scheduled ingestion and the production verification workflow.
@@ -41,7 +41,7 @@ Still required before launch:
 - Verification-status and dispute/flagging interfaces.
 - Source reputation scoring.
 - Community translation workflow with designated reviewers.
-- Published translation guide and at least two non-English reviewer assignments.
+- Published translation guide and expansion of the reviewer program beyond the launch DE/FR/ES assignments.
 
 ## Phase 4 — Enhanced alerting and polish
 

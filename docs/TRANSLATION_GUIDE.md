@@ -28,6 +28,6 @@ No application code change is required to add a language’s strings. Routing an
 
 ## Review records
 
-Reviewer usernames and current assignments live in `locales/reviewers.json`. Empty arrays mean the locale is not yet assigned. Launch German, French, and Spanish strings are machine-translated and pending community review; do not mark them reviewed merely because automated key checks pass.
+Reviewer usernames and current assignments live in `locales/reviewers.json`. Empty arrays mean the locale is not yet assigned. Launch German, French, and Spanish strings completed community review by designated reviewer `ikueper73`. Future updates require designated review; do not mark them reviewed merely because automated key checks pass.
 
 See `locales/README.md` for the short contributor checklist and `docs/GOVERNANCE.md` for appointment and approval rules.
