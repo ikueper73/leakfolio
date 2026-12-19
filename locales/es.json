@@ -105,7 +105,12 @@
     "dismiss": "Descartar",
     "dismissed": "Descartada",
     "follow": "Seguir",
-    "following": "Siguiendo"
+    "following": "Siguiendo",
+    "disputed": "Brecha cuestionada",
+    "disputed_notice": "Algunos datos de este informe están cuestionados. Los curadores están revisando las pruebas y los detalles pueden cambiar.",
+    "disputed_since": "Cuestionada desde",
+    "dispute_evidence": "Pruebas del cuestionamiento",
+    "dispute_heading": "Sobre el cuestionamiento"
   },
   "actions": {
     "change_password": "Cambie su contraseña en este servicio y en cualquier otro donde la haya reutilizado.",
@@ -153,7 +158,8 @@
     "all": "Todas las brechas verificadas",
     "category": "Canal de {{category}}",
     "description": "Brechas públicas verificadas de Leakfolio. Los datos de brechas incluyen Have I Been Pwned (CC BY 4.0): https://haveibeenpwned.com/.",
-    "item_title": "{{service}} — {{label}}"
+    "item_title": "{{service}} — {{label}}",
+    "item_title_disputed": "{{service}} — {{label}} (cuestionada)"
   },
   "about": {
     "title": "Acerca de Leakfolio",

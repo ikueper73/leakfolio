@@ -46,6 +46,11 @@ export const verificationSourceSchema = z.object({
   confirmed_at: isoDate,
 }).strict();
 
+export const disputeSchema = z.object({
+  opened_at: isoDate,
+  evidence_urls: z.array(httpsUrl).min(1),
+}).strict();
+
 export const breachEventSchema = z.object({
   id: uuid,
   slug,
@@ -59,6 +64,7 @@ export const breachEventSchema = z.object({
   affected_users_estimate: z.number().int().nonnegative().nullable(),
   verified_status: z.enum(verificationStatuses),
   verification_sources: z.array(verificationSourceSchema).min(1),
+  dispute: disputeSchema.optional(),
   source_urls: z.array(httpsUrl).min(1),
   recommended_action: z.object({
     action_key: z.string().min(1),
@@ -81,6 +87,7 @@ export type Category = (typeof categories)[number];
 export type DataClass = (typeof dataClasses)[number];
 export type VerificationSource = z.infer<typeof verificationSourceSchema>;
 export type BreachEvent = z.infer<typeof breachEventSchema>;
+export type Dispute = z.infer<typeof disputeSchema>;
 
 export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);

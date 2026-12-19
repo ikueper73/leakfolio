@@ -299,6 +299,23 @@ h3 {
   background: #fdebec;
 }
 
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.status-disputed {
+  color: #3d3a73;
+  background: #efeefb;
+}
+
+.dispute-notice {
+  padding-block: 0.5rem;
+  padding-inline: 1rem;
+  border-inline-start: 0.3rem solid var(--muted);
+}
+
 .meta {
   display: flex;
   flex-wrap: wrap;

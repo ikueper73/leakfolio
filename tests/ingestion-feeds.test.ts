@@ -625,6 +625,12 @@ describe('feed titles', () => {
     expect(feedItemTitle(translateEn, makeBreach({ service_name: 'Canva', criticality_score: 85 }))).toBe('Canva — Critical');
     expect(feedItemTitle(translateDe, makeBreach({ service_name: 'Canva', criticality_score: 71 }))).toBe('Canva — Hoch');
   });
+
+  it('marks disputed breaches in item titles', () => {
+    const disputed = makeBreach({ service_name: 'Canva', criticality_score: 71, verified_status: 'disputed' });
+    expect(feedItemTitle(translateEn, disputed)).toBe('Canva — High (disputed)');
+    expect(feedItemTitle(translateDe, disputed)).toBe('Canva — Hoch (umstritten)');
+  });
 });
 
 // ---------------------------------------------------------------------------

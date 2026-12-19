@@ -7,6 +7,7 @@ import { loadPublishedBreaches, partitionByRetention } from '../../lib/data';
 import { formatDate, formatNumber } from '../../lib/format';
 import { getTranslator, type Locale } from '../../lib/i18n';
 import { categories } from '../../lib/schema';
+import { isDisputed } from '../../lib/verification';
 
 interface Props {
   locale: Locale;
@@ -88,6 +89,7 @@ const lastUpdated = breaches.reduce(
       {breaches.map((breach) => {
         const label = criticalityLabel(breach.criticality_score);
         const localizedLabel = translate(`criticality.${label}`);
+        const disputed = isDisputed(breach);
         return (
           <li
             data-breach-card
@@ -105,8 +107,12 @@ const lastUpdated = breaches.reduce(
                   </h2>
                   <p class="muted">{breach.vendor}</p>
                 </div>
-                <span class={`badge criticality-${label}`}>{localizedLabel}</span>
+                <div class="badges">
+                  <span class={`badge criticality-${label}`}>{localizedLabel}</span>
+                  {disputed && <span class="badge status-disputed">{translate('breach.disputed')}</span>}
+                </div>
               </div>
+              {disputed && <p class="dispute-notice">{translate('breach.disputed_notice')}</p>}
               <p>{translate(breach.summary_key)}</p>
               <div class="meta">
                 <span>{translate('criticality.label')}: {translate('criticality.score', { score: breach.criticality_score })}</span>

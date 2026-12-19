@@ -105,7 +105,12 @@
     "dismiss": "Dismiss",
     "dismissed": "Dismissed",
     "follow": "Follow",
-    "following": "Following"
+    "following": "Following",
+    "disputed": "Disputed breach",
+    "disputed_notice": "Some facts in this report are disputed. Curators are reviewing the evidence, and details may change.",
+    "disputed_since": "Disputed since",
+    "dispute_evidence": "Dispute evidence",
+    "dispute_heading": "About the dispute"
   },
   "actions": {
     "change_password": "Change your password on this service and anywhere else you reused it.",
@@ -153,7 +158,8 @@
     "all": "All verified breaches",
     "category": "{{category}} feed",
     "description": "Verified public breaches from Leakfolio. Breach data includes Have I Been Pwned (CC BY 4.0): https://haveibeenpwned.com/.",
-    "item_title": "{{service}} — {{label}}"
+    "item_title": "{{service}} — {{label}}",
+    "item_title_disputed": "{{service}} — {{label}} (disputed)"
   },
   "about": {
     "title": "About Leakfolio",

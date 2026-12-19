@@ -6,6 +6,7 @@ import { criticalityLabel } from '../../lib/criticality';
 import { formatDate, formatNumber } from '../../lib/format';
 import { getTranslator, type Locale } from '../../lib/i18n';
 import type { BreachEvent } from '../../lib/schema';
+import { isDisputed } from '../../lib/verification';
 
 interface Props {
   locale: Locale;
@@ -16,6 +17,7 @@ const { locale, breach } = Astro.props;
 const translate = await getTranslator(locale);
 const label = criticalityLabel(breach.criticality_score);
 const localizedLabel = translate(`criticality.${label}`);
+const dispute = isDisputed(breach) ? breach.dispute : undefined;
 ---
 
 <BaseLayout
@@ -26,7 +28,7 @@ const localizedLabel = translate(`criticality.${label}`);
 >
   <article class="prose">
     <p><a href={getRelativeLocaleUrl(locale, '/')}>{translate('breach.back')}</a></p>
-    <p class="eyebrow">{translate('breach.verified')}</p>
+    <p class="eyebrow">{translate(dispute ? 'breach.disputed' : 'breach.verified')}</p>
     <div class="card-header">
       <div>
         <h1>{breach.service_name}</h1>
@@ -34,6 +36,20 @@ const localizedLabel = translate(`criticality.${label}`);
       </div>
       <span class={`badge criticality-${label}`}>{localizedLabel}</span>
     </div>
+
+    {dispute && (
+      <section class="dispute-notice" aria-labelledby="dispute-heading">
+        <h2 id="dispute-heading">{translate('breach.dispute_heading')}</h2>
+        <p>{translate('breach.disputed_notice')}</p>
+        <p>{translate('breach.disputed_since')}: {formatDate(dispute.opened_at, locale)}</p>
+        <h3>{translate('breach.dispute_evidence')}</h3>
+        <ul class="source-list">
+          {dispute.evidence_urls.map((url) => (
+            <li><a href={url} rel="noopener noreferrer">{url}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     <p>{translate(breach.summary_key)}</p>
 

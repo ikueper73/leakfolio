@@ -2,7 +2,7 @@
 
 Files in this directory are the published dataset. Ingestion output belongs in `data/candidates/` and must not be copied here until curation is complete.
 
-A record marked `verified` must contain:
+A record marked `verified` or `disputed` must contain:
 
 1. At least one `vendor` verification source.
 2. At least two distinct non-vendor sources (`independent` or `regulator`).
@@ -17,6 +17,6 @@ Run `npm run data:validate` before committing changes.
 
 Every published-record pull request requires a second qualified curator who did not author the change. Include direct evidence for the service, timeline, data classes, and affected-account estimate, and describe uncertainty rather than hiding it. Schema validation does not replace source review.
 
-Disputed records are labeled with the dispute and evidence, not silently deleted. When a source corrects or retracts a report, update the record, preserve the change history, and notify affected subscribers once alert dispatch is implemented. Pending, disputed, and retracted records must not appear as verified.
+Disputed records are labeled with the dispute and evidence, not silently deleted. To dispute a published record, set `verified_status` to `disputed` and add a `dispute` object with `opened_at` (YYYY-MM-DD) and at least one HTTPS URL in `evidence_urls`. Keep the original verification sources. The record stays in the overview, detail pages, and feeds with a "disputed" label and links to the evidence. When the dispute is resolved, set the status back to `verified` and remove `dispute`, or mark the record `retracted`. Validation fails if a disputed record lacks `dispute` or another status has one. When a source corrects or retracts a report, update the record, preserve the change history, and notify affected subscribers once alert dispatch is implemented. Pending, disputed, and retracted records must not appear as verified.
 
 The original curated dataset is dedicated under CC0 1.0; see `data/LICENSE.md`. Third-party source material retains its own terms.

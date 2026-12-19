@@ -15,7 +15,7 @@ import {
   type Locale,
   type VerificationSource,
 } from '../src/lib/schema';
-import { isPublishable, verificationIssues } from '../src/lib/verification';
+import { isDisputed, isPublishable, verificationIssues } from '../src/lib/verification';
 import breachFixture from './fixtures/breach.json';
 
 const baseBreach = breachEventSchema.parse(breachFixture);
@@ -282,8 +282,12 @@ describe('criticality explanations', () => {
 });
 
 describe('verification policy', () => {
-  const vendorIssue = 'Verified breaches require a vendor confirmation source.';
-  const independentIssue = 'Verified breaches require two distinct independent sources.';
+  const vendorIssue = 'Published breaches require a vendor confirmation source.';
+  const independentIssue = 'Published breaches require two distinct independent sources.';
+  const missingDisputeIssue = 'Disputed breaches require dispute details with evidence URLs.';
+  const unexpectedDisputeIssue = 'Only disputed breaches may include dispute details.';
+  const dispute = { opened_at: '2024-02-01', evidence_urls: ['https://vendor.example/correction'] };
+  const fullSources = () => [vendorSource, firstIndependentSource, secondIndependentSource];
 
   it('publishes a verified breach with a vendor and two distinct independent sources', () => {
     expect(verificationIssues(baseBreach)).toEqual([]);
@@ -331,15 +335,50 @@ describe('verification policy', () => {
     expect(isPublishable(breach)).toBe(false);
   });
 
-  it('does not publish pending, disputed, or retracted breaches', () => {
-    for (const status of ['pending', 'disputed', 'retracted'] as const) {
-      const breach = withSources(
-        [vendorSource, firstIndependentSource, secondIndependentSource],
-        status,
-      );
+  it('does not publish pending or retracted breaches', () => {
+    for (const status of ['pending', 'retracted'] as const) {
+      const breach = withSources(fullSources(), status);
       expect(verificationIssues(breach)).toEqual([]);
       expect(isPublishable(breach)).toBe(false);
     }
+  });
+
+  it('keeps publishing a disputed breach so it is labeled instead of removed', () => {
+    const breach = { ...withSources(fullSources(), 'disputed'), dispute };
+
+    expect(verificationIssues(breach)).toEqual([]);
+    expect(isPublishable(breach)).toBe(true);
+    expect(isDisputed(breach)).toBe(true);
+    expect(isDisputed(baseBreach)).toBe(false);
+  });
+
+  it('rejects a disputed breach without dispute details', () => {
+    const breach = withSources(fullSources(), 'disputed');
+
+    expect(verificationIssues(breach)).toEqual([missingDisputeIssue]);
+    expect(isPublishable(breach)).toBe(false);
+  });
+
+  it('still requires the full verification evidence for a disputed breach', () => {
+    const breach = { ...withSources([vendorSource], 'disputed'), dispute };
+
+    expect(verificationIssues(breach)).toEqual([independentIssue]);
+    expect(isPublishable(breach)).toBe(false);
+  });
+
+  it('rejects dispute details on a breach that is not disputed', () => {
+    for (const status of ['verified', 'pending'] as const) {
+      const breach = { ...withSources(fullSources(), status), dispute };
+      expect(verificationIssues(breach)).toEqual([unexpectedDisputeIssue]);
+      expect(isPublishable(breach)).toBe(false);
+    }
+  });
+
+  it('rejects dispute details without HTTPS evidence', () => {
+    const base = { ...withSources(fullSources(), 'disputed') };
+    expect(breachEventSchema.safeParse({ ...base, dispute: { opened_at: '2024-02-01', evidence_urls: [] } }).success).toBe(false);
+    expect(breachEventSchema.safeParse({ ...base, dispute: { opened_at: '2024-02-01', evidence_urls: ['http://insecure.example'] } }).success).toBe(false);
+    expect(breachEventSchema.safeParse({ ...base, dispute }).success).toBe(true);
   });
 });
 
