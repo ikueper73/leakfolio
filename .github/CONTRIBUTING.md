@@ -44,7 +44,7 @@ Disputed records are labeled rather than silently removed. Corrections and retra
 
 ## Translation contributions
 
-Launch DE/FR/ES strings are machine-translated and pending community review. Follow `docs/TRANSLATION_GUIDE.md` and `locales/README.md`. Preserve every key and `{{placeholder}}`, keep service/vendor names untranslated, and use a calm non-alarmist tone.
+Launch DE/FR/ES strings completed community review by designated reviewer `ikueper73`. Follow `docs/TRANSLATION_GUIDE.md` and `locales/README.md` for future updates. Preserve every key and `{{placeholder}}`, keep service/vendor names untranslated, and use a calm non-alarmist tone.
 
 A designated locale reviewer must approve the change; translators cannot be sole reviewers of their own work. Update `locales/reviewers.json` and `locales/status.json` together after approval. CI rejects reviewed status with an empty reviewer roster.
 

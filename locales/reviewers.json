@@ -1,9 +1,9 @@
 {
   "reviewers": {
     "en": [],
-    "de": [],
-    "fr": [],
-    "es": []
+    "de": ["ikueper73"],
+    "fr": ["ikueper73"],
+    "es": ["ikueper73"]
   },
-  "note": "Empty arrays mean no reviewer is appointed. Add GitHub usernames before marking a locale community-reviewed; translators cannot be sole reviewers of their own work."
+  "note": "Designated reviewer assignments are recorded here. Empty arrays mean no reviewer is appointed. Launch DE/FR/ES review was completed by ikueper73; future locales and translation updates require designated review, and translators cannot be sole reviewers of their own work."
 }

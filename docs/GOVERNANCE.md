@@ -10,7 +10,7 @@ Roles are recorded in `.github/teams.json` and `locales/reviewers.json`. Empty r
 |---|---|---|
 | Core maintainers | Code review, releases, roadmap, RFC decisions and documented veto | Not yet appointed |
 | Breach curators | Source verification, corrections, disputes, retractions | Not yet appointed |
-| Translation reviewers | Language-quality approval for their designated locales | Not yet appointed |
+| Translation reviewers | Language-quality approval for their designated locales | `ikueper73` appointed for DE/FR/ES; future locales unassigned |
 | Security responders | Private triage, coordinated fixes and advisories | Mailbox and rota not yet configured |
 
 ## Decision rules
@@ -27,7 +27,7 @@ Curators must record uncertainty, source discrepancies, and retraction handling 
 
 ### Translations
 
-`locales/en.json` is the source of truth. Each changed locale requires approval from a designated reviewer for that locale, and translators cannot be the sole reviewer of their own work. `locales/status.json` may not mark a locale reviewed while its reviewer roster is empty; CI checks this invariant. Launch DE/FR/ES strings remain pending until that review occurs.
+`locales/en.json` is the source of truth. Each changed locale requires approval from a designated reviewer for that locale, and translators cannot be the sole reviewer of their own work. `locales/status.json` may not mark a locale reviewed while its reviewer roster is empty; CI checks this invariant. Launch DE/FR/ES review is recorded for `ikueper73`; future updates and locales require designated review.
 
 ### Criticality and other RFCs
 
@@ -44,7 +44,7 @@ Verified in GitHub:
 
 ## Owner actions still required
 
-1. Appoint maintainers, curators, security responders, and locale reviewers; record their GitHub usernames in the roster files.
+1. Appoint maintainers, curators, security responders, and reviewers for future locales; record their GitHub usernames in the roster files. The launch DE/FR/ES reviewer assignment is already recorded.
 2. Configure CODEOWNERS or rulesets, team permissions, and approval quotas for code, `data/breaches/**`, and locale changes. Require two distinct curator approvals for breach data and designated-reviewer approval for translations.
 3. Publish monitored team, security, conduct, and privacy contacts plus the security PGP key before launch.
 4. Restrict production environments and review production workflow permissions before deployment.
