@@ -1,0 +1,62 @@
+{
+  "id": "c807d25d-281f-4541-ab3b-018d7eff14f5",
+  "slug": "myfitnesspal-2018",
+  "service_name": "MyFitnessPal",
+  "vendor": "Under Armour, Inc.",
+  "category": "health",
+  "date_discovered": "2018-03-25",
+  "date_occurred": null,
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "password_hash",
+    "other"
+  ],
+  "affected_users_estimate": 143606147,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Under Armour MyFitnessPal Security Notice",
+      "source_url": "https://investor.underarmour.com/news-releases/news-release-details/under-armour-notifies-myfitnesspal-users-data-security-issue",
+      "source_type": "vendor",
+      "confirmed_at": "2018-03-29"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/MyFitnessPal",
+      "source_type": "independent",
+      "confirmed_at": "2019-02-21"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/under-armour-announces-data-breach-of-150-million-user-accounts/",
+      "source_type": "independent",
+      "confirmed_at": "2018-03-29"
+    }
+  ],
+  "source_urls": [
+    "https://investor.underarmour.com/news-releases/news-release-details/under-armour-notifies-myfitnesspal-users-data-security-issue",
+    "https://haveibeenpwned.com/Breach/MyFitnessPal",
+    "https://www.bleepingcomputer.com/news/security/under-armour-announces-data-breach-of-150-million-user-accounts/"
+  ],
+  "recommended_action": {
+    "action_key": "change_password",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "password_change",
+  "summary_key": "breaches.myfitnesspal-2018.summary",
+  "details_key": "breaches.myfitnesspal-2018.details",
+  "criticality_score": 71,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.credentials",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.large_exposure",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00Z",
+  "last_updated": "2026-12-19T00:00:00Z"
+}

@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "Leakfolio — Alertes de fuites de données vérifiées",
+    "description": "Une vue d'ensemble calme et respectueuse de la vie privée des fuites de données publiques vérifiées, avec des actions claires et des alertes facultatives.",
+    "overview_title": "Fuites vérifiées — Leakfolio",
+    "archive_title": "Archive des fuites — Leakfolio",
+    "breach_title": "Fuite {{service}} — Leakfolio"
+  },
+  "nav": {
+    "brand": "Leakfolio",
+    "overview": "Vue d'ensemble",
+    "archive": "Archive",
+    "about": "À propos",
+    "privacy": "Confidentialité",
+    "skip": "Aller au contenu principal",
+    "language": "Langue",
+    "open_menu": "Ouvrir la navigation"
+  },
+  "home": {
+    "eyebrow": "Fuites publiques vérifiées",
+    "title": "Savoir ce qui mérite votre attention",
+    "intro": "Des informations claires et vérifiées sur les fuites touchant les services que vous utilisez. Sans compte, sans suivi et sans alarmisme.",
+    "archive_eyebrow": "Fuites vérifiées plus anciennes",
+    "archive_title": "Archive des fuites",
+    "archive_intro": "Les fuites vérifiées découvertes il y a plus de 12 mois restent disponibles ici sous forme d'archives historiques sourcées.",
+    "archive_empty": "Aucune fuite archivée n'est actuellement publiée.",
+    "count": "{{count}} fuites vérifiées",
+    "updated": "Mis à jour le {{date}}",
+    "empty": "Aucune fuite vérifiée n'est actuellement publiée. De nouveaux éléments apparaissent après confirmation du fournisseur et recoupement indépendant.",
+    "filters_title": "Filtrer les fuites",
+    "result_count": "{{count}} affichés"
+  },
+  "filters": {
+    "search": "Rechercher",
+    "search_placeholder": "Service ou fournisseur",
+    "category": "Catégorie",
+    "all_categories": "Toutes les catégories",
+    "criticality": "Criticité",
+    "all_criticalities": "Toutes les criticités",
+    "mine_only": "Uniquement les services que je suis",
+    "dismissed": "Afficher les éléments masqués"
+  },
+  "criticality": {
+    "label": "Criticité",
+    "score": "{{score}}/100",
+    "low": "Faible",
+    "moderate": "Modérée",
+    "high": "Élevée",
+    "critical": "Critique",
+    "explanation": "Notée {{label}} ({{score}}/100).",
+    "reason": {
+      "sensitive_data": "Des données sensibles ont été exposées.",
+      "credentials": "Des identifiants de connexion étaient concernés.",
+      "vendor_confirmed": "Le fournisseur a confirmé l'incident.",
+      "regulator_confirmed": "Une autorité de régulation a confirmé l'incident.",
+      "large_exposure": "Un grand nombre de comptes ont été affectés.",
+      "recent": "L'incident a été découvert récemment.",
+      "action_available": "Vous pouvez agir pour réduire votre risque.",
+      "limited_impact": "Les informations disponibles suggèrent un impact immédiat limité."
+    }
+  },
+  "categories": {
+    "software": "Logiciels",
+    "hardware": "Matériel",
+    "iot": "IoT et appareils connectés",
+    "financial": "Services financiers",
+    "health": "Santé et bien-être",
+    "social": "Réseaux sociaux",
+    "gaming": "Jeux vidéo",
+    "retail": "Commerce et achats en ligne",
+    "other": "Autres services"
+  },
+  "data_classes": {
+    "email": "Adresses e-mail",
+    "password_hash": "Mots de passe hachés",
+    "password_plaintext": "Mots de passe en clair",
+    "name": "Noms",
+    "address": "Adresses",
+    "phone": "Numéros de téléphone",
+    "financial": "Informations financières",
+    "health": "Informations de santé",
+    "government_id": "Pièces d'identité officielles",
+    "other": "Autres données personnelles"
+  },
+  "breach": {
+    "verified": "Fuite vérifiée",
+    "affected": "Comptes affectés (estimation)",
+    "affected_unknown": "Nombre de personnes affectées non confirmé",
+    "discovered": "Découverte",
+    "occurred": "Survenue",
+    "occurred_unknown": "Date non confirmée",
+    "vendor": "Fournisseur",
+    "category": "Catégorie",
+    "data_exposed": "Données exposées",
+    "summary": "Résumé",
+    "details": "Ce qui s'est passé",
+    "action": "Action recommandée",
+    "reasons": "Pourquoi cette note",
+    "sources": "Sources",
+    "source_type_vendor": "Déclaration du fournisseur",
+    "source_type_regulator": "Autorité de régulation",
+    "source_type_independent": "Rapport indépendant",
+    "back": "Retour à la vue d'ensemble",
+    "details_link": "Voir les détails",
+    "dismiss": "Masquer",
+    "dismissed": "Masquée",
+    "follow": "Suivre",
+    "following": "Suivi"
+  },
+  "actions": {
+    "change_password": "Changez votre mot de passe sur ce service et partout où vous l'avez réutilisé.",
+    "check_affected": "Consultez les recommandations du fournisseur pour savoir si vous êtes concerné.",
+    "review_vendor_guidance": "Consultez les consignes de sécurité du fournisseur et installez toute mise à jour disponible.",
+    "be_alert_phishing": "Soyez prudent avec les e-mails, appels ou SMS inattendus qui utilisent vos vraies données personnelles ou de commande. Ouvrez le service via son application ou son site officiel plutôt que de suivre les liens des messages.",
+    "protect_health_identity": "Lisez l'avis du fournisseur et suivez ses étapes de protection de l'identité. Si des informations d'assurance santé ou de pièce d'identité officielle ont été exposées, contactez l'assureur ou l'autorité concernée si vous suspectez une utilisation abusive.",
+    "monitor_financial_identity": "Suivez les recommandations du fournisseur, surveillez vos comptes bancaires et en ligne, et contactez votre banque ou l'autorité d'identité concernée en cas d'activité suspecte. Restez vigilant face à l'hameçonnage."
+  },
+  "subscribe": {
+    "title": "Suivre des services sans compte",
+    "intro": "Vos choix de services et de catégories restent dans ce navigateur.",
+    "email_label": "Adresse e-mail",
+    "email_placeholder": "vous@exemple.com",
+    "email_button": "M'alerter par e-mail",
+    "local_note": "L'envoi d'e-mails n'est pas configuré dans cette version de développement. Rien n'a été envoyé ni enregistré sur un serveur.",
+    "invalid_email": "Saisissez une adresse e-mail valide.",
+    "pending": "Consultez votre e-mail pour confirmer votre inscription.",
+    "confirmed": "Inscription confirmée.",
+    "error": "La demande d'inscription n'a pas pu aboutir."
+  },
+  "email": {
+    "confirmation_subject": "Confirmez vos alertes de fuites Leakfolio",
+    "confirmation_text": "Bonjour,\n\nConfirmez vos alertes de fuites Leakfolio dans les 24 heures :\n{{confirmation_url}}\n\nVous pouvez supprimer cette inscription à tout moment :\n{{unsubscribe_url}}\n\nSi vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer ce message.\n\nLeakfolio"
+  },
+  "subscription_result": {
+    "confirm_title": "Confirmer votre inscription",
+    "confirm_body": "Sélectionnez le bouton ci-dessous pour confirmer votre adresse e-mail et vos préférences d'alerte.",
+    "confirm_button": "Confirmer l'inscription",
+    "confirmed_title": "Inscription confirmée",
+    "confirmed_body": "Vos préférences d'alerte sont enregistrées. Vous pouvez vous désabonner en utilisant le lien dans votre e-mail de confirmation.",
+    "invalid_title": "Ce lien est invalide ou a expiré",
+    "invalid_body": "Retournez à la vue d'ensemble et demandez un nouveau lien de confirmation.",
+    "unsubscribe_title": "Supprimer votre inscription",
+    "unsubscribe_body": "Sélectionnez le bouton ci-dessous pour supprimer votre adresse e-mail et vos préférences d'alerte.",
+    "unsubscribe_button": "Supprimer l'inscription",
+    "unsubscribed_title": "Inscription supprimée",
+    "unsubscribed_body": "Votre adresse e-mail et vos préférences d'alerte ont été supprimées.",
+    "back_overview": "Retour à la vue d'ensemble"
+  },
+  "feeds": {
+    "title": "Flux",
+    "rss": "RSS",
+    "atom": "Atom",
+    "all": "Toutes les fuites vérifiées",
+    "category": "Flux {{category}}",
+    "description": "Fuites publiques vérifiées de Leakfolio. Les données sur les fuites incluent Have I Been Pwned (CC BY 4.0) : https://haveibeenpwned.com/.",
+    "item_title": "{{service}} — {{label}}"
+  },
+  "about": {
+    "title": "À propos de Leakfolio",
+    "heading": "L'information sécurité sans le bruit",
+    "body1": "Leakfolio recueille des informations publiques vérifiées sur les fuites de données touchant des produits et services grand public. Le site explique ce qui s'est passé, à quel point c'est sérieux et ce que vous pouvez faire ensuite, dans un langage simple.",
+    "body2": "Le service est open source et conçu pour un public international. Il ne surveille pas le dark web, n'analyse pas vos appareils et ne vend pas de services de correction.",
+    "principles_title": "Nos principes",
+    "principle1": "Minimisation des données : aucun compte n'est requis et les préférences restent dans votre navigateur par défaut.",
+    "principle2": "Limitation des finalités : le projet existe uniquement pour améliorer la sécurité des utilisateurs finaux.",
+    "principle3": "Vérification : la confirmation du fournisseur et le recoupement indépendant précèdent toute publication.",
+    "attribution": "Les données sur les fuites incluent Have I Been Pwned, sous licence CC BY 4.0. Les données CISA KEV sont dédiées au domaine public sous CC0 1.0 ; les sources tierces conservent leurs propres conditions."
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "heading": "La confidentialité dès la conception",
+    "intro": "Leakfolio est conçu pour collecter aussi peu de données personnelles que possible.",
+    "data_title": "Données que nous traitons",
+    "data1": "Les préférences de services, catégories, langue et fuites masquées sont stockées uniquement dans votre navigateur, sauf si vous choisissez de les exporter.",
+    "data2": "Si vous vous abonnez par e-mail, nous traitons votre adresse e-mail, les identifiants de services choisis et la langue uniquement pour envoyer et gérer les alertes.",
+    "data3": "Nous n'utilisons ni publicité, ni mesure d'audience, ni pixels de suivi, ni courtiers en données.",
+    "retention_title": "Conservation",
+    "retention": "Les données d'abonnement par e-mail sont supprimées lorsque vous vous désabonnez et après 90 jours d'inactivité. Les enregistrements publics de fuites demeurent comme archives historiques étayées par leurs sources.",
+    "contact_title": "Contact",
+    "contact": "Contact confidentialité : pas encore désigné. N’envoyez aucune demande avant la publication d’un contact suivi.",
+    "review_note": "Cette politique initiale doit faire l'objet d'une révision juridique avant le lancement."
+  },
+  "footer": {
+    "purpose": "Pas de publicité. Pas de suivi. Aucun compte requis.",
+    "attribution": "Données : Have I Been Pwned (CC BY 4.0).",
+    "feed_label": "S'abonner via un flux"
+  },
+  "root": {
+    "loading": "Choix de votre langue…",
+    "noscript": "Continuer vers la vue d'ensemble en anglais"
+  },
+  "breaches": {
+    "canva-2019": {
+      "summary": "Canva a confirmé un incident de sécurité impliquant des noms d'utilisateur, adresses e-mail, noms, localisations et mots de passe hachés avec bcrypt.",
+      "details": "Canva a pris connaissance de l'incident le 24 mai 2019. Des rapports indépendants et le catalogue HIBP documentent les catégories de données exposées et le grand nombre de comptes affectés. Canva a conseillé aux utilisateurs concernés de changer leur mot de passe."
+    },
+    "myfitnesspal-2018": {
+      "summary": "Under Armour a confirmé un accès non autorisé aux données des comptes MyFitnessPal, incluant des noms d'utilisateur, adresses e-mail et mots de passe hachés.",
+      "details": "L'équipe MyFitnessPal a pris connaissance de l'incident le 25 mars 2018 après que des données associées à des comptes utilisateurs ont été acquises fin février. Under Armour a demandé aux utilisateurs de changer leur mot de passe et a mis en garde contre d'éventuelles tentatives d'hameçonnage."
+    },
+    "vimeo": {
+      "summary": "Vimeo a confirmé qu'une fuite chez son fournisseur d'analytique Anodot a exposé certaines adresses e-mail de clients et, dans certains cas, des noms.",
+      "details": "Vimeo a indiqué que l'incident n'a pas exposé de contenu vidéo, d'identifiants de connexion valides ni d'informations de cartes de paiement. HIBP a ajouté l'incident le 5 mai 2026 et recense 119 167 adresses e-mail uniques ; ce chiffre n'est pas un nombre de personnes affectées confirmé par le fournisseur. La date de survenue affichée est la date de fuite du 28 avril 2026 de HIBP."
+    },
+    "manchester-airports-group": {
+      "summary": "Manchester Airports Group a confirmé un accès non autorisé aux données de contact et de réservation de clients liées aux aéroports de Manchester, Stansted et East Midlands.",
+      "details": "MAG a indiqué que les données de paiement n'étaient pas concernées et que la sécurité des passagers et la sûreté aérienne n'avaient pas été compromises. HIBP a ajouté l'incident le 2 septembre 2026 et recense 8 849 657 adresses e-mail uniques ; il ne s'agit pas d'un total de victimes confirmé par le fournisseur. La date de survenue affichée est la date de fuite du 27 août 2026 de HIBP. Des rapports décrivent également des données de réservation de stationnement, Fast Track et salons ; le libellé large « autres données personnelles » couvre ces champs supplémentaires."
+    },
+    "mc-kesson": {
+      "summary": "McKesson a confirmé un accès non autorisé à des applications tierces et une exfiltration de données affectant des sous-ensembles de ses activités Oncology & Multispecialty et Medical-Surgical.",
+      "details": "Le dépôt SEC de McKesson indique que l'incident a été découvert le 25 août 2026 et que le rapport a été déposé le 28 août ; HIBP utilise le 21 août comme date de fuite et a ajouté l'incident le 10 septembre. HIBP recense 6 404 340 adresses e-mail uniques et des données liées à la santé, ce qui n'est pas un total de victimes confirmé par le fournisseur. L'allégation beaucoup plus élevée d'un attaquant n'a pas été vérifiée et n'est pas utilisée ici."
+    },
+    "denta-quest": {
+      "summary": "DentaQuest a confirmé un incident de cybersécurité impliquant des données de membres de régimes de santé, incluant des coordonnées et, pour certaines personnes, des pièces d'identité officielles et des informations d'assurance santé.",
+      "details": "L'avis du fournisseur déposé auprès du procureur général du Massachusetts décrit un accès non autorisé du 17 au 20 mai 2026 et une découverte le 20 mai ; HIBP enregistre plutôt le 23 mai comme date de fuite et a ajouté l'incident le 3 juin. HIBP compte 2 553 599 adresses e-mail uniques, tandis que les avis du fournisseur couvrent au moins 15 millions de personnes ; ces mesures portent sur des choses différentes et ne sont pas directement comparables. Le chiffre affiché est le nombre d'e-mails uniques de HIBP, et non un total confirmé par le fournisseur."
+    },
+    "exact-sciences": {
+      "summary": "Abbott a confirmé un cyberincident dans l'activité de diagnostic du cancer d'Exact Sciences et a indiqué que certains fichiers affectés contenaient des informations personnelles ou de santé.",
+      "details": "Abbott indique que l'intrusion s'est produite autour du 19 juin 2026 et a été découverte le 8 juillet ; HIBP utilise le 15 juillet comme date de fuite et a ajouté l'incident le 7 août. HIBP recense 10 869 543 adresses e-mail uniques, tandis que des rapports réglementaires décrivent environ 14,46 millions de personnes ; il s'agit de mesures différentes. Le chiffre affiché est le nombre d'e-mails uniques de HIBP, et non un total de victimes confirmé par le fournisseur."
+    },
+    "carnival": {
+      "summary": "Carnival Corporation a confirmé qu'une ingénierie sociale impliquant un compte employé a exposé des informations personnelles, incluant des coordonnées, des dates de naissance et des numéros de pièces d'identité délivrées par des autorités.",
+      "details": "Carnival indique avoir identifié une activité non autorisée le 14 avril 2026 et avoir commencé les notifications le 27 mai, en offrant deux ans de surveillance de crédit. HIBP utilise le 18 avril comme date de fuite, a ajouté l'incident le 24 avril et compte 7 531 359 adresses e-mail uniques. Les notifications du fournisseur font état de 5 995 277 personnes affectées ; ces chiffres mesurent des choses différentes, et le nombre affiché est le nombre d'e-mails uniques de HIBP. Les champs du programme de fidélité de HIBP et les champs adresse, téléphone et pièce d'identité officielle du fournisseur sont combinés dans la liste des catégories de données."
+    },
+    "odido": {
+      "summary": "Odido a confirmé une fuite exposant les coordonnées de clients et, pour certains clients, des numéros de compte bancaire, des dates de naissance et des numéros de documents d'identité.",
+      "details": "Odido indique que les mots de passe Mijn Odido et les scans de pièces d'identité n'ont pas été exposés. L'entreprise signale environ 6,39 millions de personnes affectées ; HIBP a ajouté l'incident le 26 février 2026 et compte 6 077 025 adresses e-mail uniques. Ces chiffres mesurent des choses différentes, et le nombre affiché est le nombre d'e-mails uniques de HIBP plutôt que le total de personnes d'Odido. La date de fuite du 12 février de HIBP est affichée comme date de survenue."
+    },
+    "arte": {
+      "summary": "ARTE a confirmé une cyberattaque qui a divulgué des prénoms, noms de famille et adresses e-mail provenant de plusieurs services de vidéo à la demande, de distribution et d'éducation.",
+      "details": "ARTE indique que la plateforme principale arte.tv n'a pas été affectée et qu'aucun mot de passe n'a été identifié dans les données divulguées. Elle a été informée de l'incident le 12 novembre 2026 ; HIBP utilise le 11 novembre comme date de fuite et a ajouté l'enregistrement le 2 décembre. HIBP compte 576 724 adresses e-mail uniques, tandis que d'autres totaux rapportés décrivent des enregistrements ou des allégations d'attaquants plutôt que des e-mails dédupliqués. Le chiffre affiché est le nombre d'e-mails uniques de HIBP, et non un total de personnes affectées confirmé par le fournisseur."
+    },
+    "bromcom": {
+      "summary": "Bromcom a confirmé qu'un composant d'enregistrement d'authentification unique hérité a exposé des adresses e-mail de personnel scolaire et d'élèves ainsi que des numéros de référence d'enregistrement.",
+      "details": "Bromcom indique qu'aucun mot de passe ni jeton d'authentification n'a été exposé et que l'incident n'a pas permis d'accéder aux comptes Microsoft ou Google ni à son système de gestion scolaire. L'incident a été identifié pour la première fois le 6 septembre 2026 ; HIBP utilise cette date et a ajouté l'enregistrement le 23 novembre. HIBP compte 355 051 adresses e-mail uniques, ce qui n'est pas un total de personnes affectées confirmé par le fournisseur. Bromcom a retiré le composant hérité et ajouté des contrôles d'autorisation et de la journalisation."
+    },
+    "betterment": {
+      "summary": "Betterment a confirmé qu'une ingénierie sociale contre des plateformes tierces a exposé les coordonnées de clients et, pour un sous-ensemble, des dates de naissance.",
+      "details": "Betterment indique que les comptes clients, mots de passe et informations de connexion n'ont pas été compromis. Sa chronologie distingue un message crypto frauduleux du 9 janvier 2026 d'un accès par ingénierie sociale le 12 janvier ; HIBP utilise le 9 janvier comme date de fuite et a ajouté l'incident le 5 février. HIBP compte 1 435 174 adresses e-mail uniques, tandis que Betterment n'a pas publié de total de victimes. HIBP liste également des données d'appareil, d'employeur, de localisation et de fonction au-delà du sous-ensemble confirmé par le fournisseur ; le chiffre affiché est le nombre d'e-mails uniques de HIBP."
+    }
+  }
+}

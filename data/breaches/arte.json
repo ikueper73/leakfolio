@@ -1,0 +1,66 @@
+{
+  "id": "d402209e-f3d8-54aa-acfe-00af712f1c8a",
+  "slug": "arte",
+  "service_name": "ARTE",
+  "vendor": "ARTE France",
+  "category": "other",
+  "date_discovered": "2026-12-02",
+  "date_occurred": "2026-11-11",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name"
+  ],
+  "affected_users_estimate": 576724,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "ARTE — Cyberattack information and recommendations",
+      "source_url": "https://faq.arte.tv/hc/en-gb/articles/31899590576924-Cyberattack-information-as-of-17-November-2026-and-recommendations",
+      "source_type": "vendor",
+      "confirmed_at": "2026-11-17"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/ARTE",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-02"
+    },
+    {
+      "source_name": "Cyberattaque.org",
+      "source_url": "https://www.cyberattaque.org/arte-643-760-fiches-diffusees-avec-des-donnees-deleves-et-denseignants-apres-une-cyberattaque/",
+      "source_type": "independent",
+      "confirmed_at": "2026-11-12"
+    },
+    {
+      "source_name": "IT-Connect",
+      "source_url": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://faq.arte.tv/hc/en-gb/articles/31899590576924-Cyberattack-information-as-of-17-November-2026-and-recommendations",
+    "https://haveibeenpwned.com/Breach/ARTE",
+    "https://www.cyberattaque.org/arte-643-760-fiches-diffusees-avec-des-donnees-deleves-et-denseignants-apres-une-cyberattaque/",
+    "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/"
+  ],
+  "recommended_action": {
+    "action_key": "be_alert_phishing",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.arte.summary",
+  "details_key": "breaches.arte.details",
+  "criticality_score": 42,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.recent",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

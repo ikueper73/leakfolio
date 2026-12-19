@@ -1,0 +1,157 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import Subscribe from '../Subscribe.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { criticalityLabel, criticalityLabels } from '../../lib/criticality';
+import { loadPublishedBreaches, partitionByRetention } from '../../lib/data';
+import { formatDate, formatNumber } from '../../lib/format';
+import { getTranslator, type Locale } from '../../lib/i18n';
+import { categories } from '../../lib/schema';
+
+interface Props {
+  locale: Locale;
+  archive?: boolean;
+}
+
+const { locale, archive = false } = Astro.props;
+const translate = await getTranslator(locale);
+const retention = partitionByRetention(loadPublishedBreaches(), new Date());
+const breaches = archive ? retention.archived : retention.current;
+const lastUpdated = breaches.reduce(
+  (latest, breach) => breach.last_updated > latest ? breach.last_updated : latest,
+  '1970-01-01T00:00:00Z',
+);
+---
+
+<BaseLayout
+  locale={locale}
+  title={translate(archive ? 'meta.archive_title' : 'meta.overview_title')}
+  description={translate(archive ? 'home.archive_intro' : 'meta.description')}
+  routeKey={archive ? '/archive/' : '/'}
+>
+  <section class="hero">
+    <p class="eyebrow">{translate(archive ? 'home.archive_eyebrow' : 'home.eyebrow')}</p>
+    <h1>{translate(archive ? 'home.archive_title' : 'home.title')}</h1>
+    <p>{translate(archive ? 'home.archive_intro' : 'home.intro')}</p>
+    <p class="meta">
+      <span>{translate('home.count', { count: formatNumber(breaches.length, locale) })}</span>
+      {breaches.length > 0 && <span>{translate('home.updated', { date: formatDate(lastUpdated, locale) })}</span>}
+    </p>
+  </section>
+
+  <form class="filters" data-filter-form aria-label={translate('home.filters_title')}>
+    <label>
+      {translate('filters.search')}
+      <input type="search" data-filter-search placeholder={translate('filters.search_placeholder')} />
+    </label>
+    <label>
+      {translate('filters.category')}
+      <select data-filter-category>
+        <option value="all">{translate('filters.all_categories')}</option>
+        {categories.map((category) => (
+          <option value={category}>{translate(`categories.${category}`)}</option>
+        ))}
+      </select>
+    </label>
+    <label>
+      {translate('filters.criticality')}
+      <select data-filter-criticality>
+        <option value="all">{translate('filters.all_criticalities')}</option>
+        {criticalityLabels.map((label) => (
+          <option value={label}>{translate(`criticality.${label}`)}</option>
+        ))}
+      </select>
+    </label>
+    <label class="checkbox-label">
+      <input type="checkbox" data-filter-mine />
+      <span>{translate('filters.mine_only')}</span>
+    </label>
+    <label class="checkbox-label">
+      <input type="checkbox" data-filter-dismissed />
+      <span>{translate('filters.dismissed')}</span>
+    </label>
+  </form>
+
+  <p
+    class="result-count"
+    role="status"
+    data-result-count
+    data-template={translate('home.result_count', { count: '__COUNT__' })}
+  >
+    {translate('home.result_count', { count: formatNumber(breaches.length, locale) })}
+  </p>
+
+  {breaches.length === 0 ? (
+    <p class="prose">{translate(archive ? 'home.archive_empty' : 'home.empty')}</p>
+  ) : (
+    <ul class="breach-list" data-breach-list>
+      {breaches.map((breach) => {
+        const label = criticalityLabel(breach.criticality_score);
+        const localizedLabel = translate(`criticality.${label}`);
+        return (
+          <li
+            data-breach-card
+            data-slug={breach.slug}
+            data-search={`${breach.service_name} ${breach.vendor}`.toLowerCase()}
+            data-category={breach.category}
+            data-criticality={label}
+          >
+            <article class="card" aria-labelledby={`breach-${breach.slug}`}>
+              <div class="card-header">
+                <div>
+                  <p class="eyebrow">{translate(`categories.${breach.category}`)}</p>
+                  <h2 id={`breach-${breach.slug}`}>
+                    <a href={getRelativeLocaleUrl(locale, `/breaches/${breach.slug}/`)}>{breach.service_name}</a>
+                  </h2>
+                  <p class="muted">{breach.vendor}</p>
+                </div>
+                <span class={`badge criticality-${label}`}>{localizedLabel}</span>
+              </div>
+              <p>{translate(breach.summary_key)}</p>
+              <div class="meta">
+                <span>{translate('criticality.label')}: {translate('criticality.score', { score: breach.criticality_score })}</span>
+                <span>{translate('breach.discovered')}: {formatDate(breach.date_discovered, locale)}</span>
+              </div>
+              <div data-criticality-explanation>
+                <p>{translate(breach.criticality_explanation.template_key, { label: localizedLabel, score: breach.criticality_score })}</p>
+                <ul>
+                  {breach.criticality_explanation.reason_keys.map((key) => <li>{translate(key)}</li>)}
+                </ul>
+              </div>
+              <p><strong>{translate('breach.action')}:</strong> {translate(`actions.${breach.recommended_action.action_key}`)}</p>
+              <div class="card-actions">
+                <a class="button" href={getRelativeLocaleUrl(locale, `/breaches/${breach.slug}/`)}>{translate('breach.details_link')}</a>
+                <button
+                  class="button"
+                  type="button"
+                  data-follow-service={breach.slug}
+                  data-label-follow={translate('breach.follow')}
+                  data-label-following={translate('breach.following')}
+                  aria-pressed="false"
+                >
+                  {translate('breach.follow')}
+                </button>
+                <button
+                  class="button"
+                  type="button"
+                  data-dismiss-breach={breach.slug}
+                  data-label-dismiss={translate('breach.dismiss')}
+                  data-label-dismissed={translate('breach.dismissed')}
+                  aria-pressed="false"
+                >
+                  {translate('breach.dismiss')}
+                </button>
+              </div>
+            </article>
+          </li>
+        );
+      })}
+    </ul>
+  )}
+
+  {!archive && <Subscribe locale={locale} />}
+  <Fragment slot="scripts">
+    <script src="../../scripts/preferences.ts"></script>
+    <script src="../../scripts/overview-filter.ts"></script>
+  </Fragment>
+</BaseLayout>

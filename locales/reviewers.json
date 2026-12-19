@@ -1,0 +1,9 @@
+{
+  "reviewers": {
+    "en": [],
+    "de": [],
+    "fr": [],
+    "es": []
+  },
+  "note": "Empty arrays mean no reviewer is appointed. Add GitHub usernames before marking a locale community-reviewed; translators cannot be sole reviewers of their own work."
+}

@@ -1,0 +1,11 @@
+---
+import BreachDetailPage from '../../../components/pages/BreachDetailPage.astro';
+import { breachStaticPaths } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return breachStaticPaths('es');
+}
+
+const { breach } = Astro.props;
+---
+<BreachDetailPage locale="es" breach={breach} />

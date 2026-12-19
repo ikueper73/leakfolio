@@ -1,0 +1,66 @@
+{
+  "id": "72b6b07a-4466-51b5-adc6-783cec7b668f",
+  "slug": "bromcom",
+  "service_name": "Bromcom",
+  "vendor": "Bromcom",
+  "category": "software",
+  "date_discovered": "2026-11-23",
+  "date_occurred": "2026-09-06",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "other"
+  ],
+  "affected_users_estimate": 355051,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Bromcom SSO Personal Data Breach FAQs",
+      "source_url": "https://docs.bromcom.com/knowledge-base/sso-personal-data-breach-faqs/",
+      "source_type": "vendor",
+      "confirmed_at": "2026-10-27"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/Bromcom",
+      "source_type": "independent",
+      "confirmed_at": "2026-11-23"
+    },
+    {
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156",
+      "source_type": "independent",
+      "confirmed_at": "2026-10-06"
+    },
+    {
+      "source_name": "Computing",
+      "source_url": "https://www.computing.co.uk/news/2026/security/bromcom-cyberattack",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://docs.bromcom.com/knowledge-base/sso-personal-data-breach-faqs/",
+    "https://haveibeenpwned.com/Breach/Bromcom",
+    "https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156",
+    "https://www.computing.co.uk/news/2026/security/bromcom-cyberattack"
+  ],
+  "recommended_action": {
+    "action_key": "be_alert_phishing",
+    "severity_level": "information"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.bromcom.summary",
+  "details_key": "breaches.bromcom.details",
+  "criticality_score": 37,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.recent",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local Worker development. Generate independent keys with:
+# openssl rand -hex 32
+SUBSCRIPTION_ENCRYPTION_KEY=
+SUBSCRIPTION_INDEX_KEY=
+SUBSCRIPTIONS_ENABLED=false
+EMAIL_SEND_ENABLED=false
+SITE_URL=http://localhost:8787
+MAIL_FROM=alerts@example.test

@@ -1,0 +1,71 @@
+{
+  "id": "fc6f62b8-0f97-54cb-ab5c-a41452cc01eb",
+  "slug": "odido",
+  "service_name": "Odido",
+  "vendor": "Odido",
+  "category": "other",
+  "date_discovered": "2026-02-26",
+  "date_occurred": "2026-02-12",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "address",
+    "phone",
+    "financial",
+    "government_id",
+    "other"
+  ],
+  "affected_users_estimate": 6077025,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Odido security notice and FAQ",
+      "source_url": "https://www.odido.nl/veiligheid-eng",
+      "source_type": "vendor",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/Odido",
+      "source_type": "independent",
+      "confirmed_at": "2026-02-26"
+    },
+    {
+      "source_name": "NL Times",
+      "source_url": "https://nltimes.nl/2026/02/26/hackers-publish-680000-odido-customer-records-demand-ransom-threaten-releases",
+      "source_type": "independent",
+      "confirmed_at": "2026-02-26"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/shinyhunters-extortion-gang-claims-odido-breach-affecting-millions/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://www.odido.nl/veiligheid-eng",
+    "https://haveibeenpwned.com/Breach/Odido",
+    "https://nltimes.nl/2026/02/26/hackers-publish-680000-odido-customer-records-demand-ransom-threaten-releases",
+    "https://www.bleepingcomputer.com/news/security/shinyhunters-extortion-gang-claims-odido-breach-affecting-millions/"
+  ],
+  "recommended_action": {
+    "action_key": "monitor_financial_identity",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.odido.summary",
+  "details_key": "breaches.odido.details",
+  "criticality_score": 54,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

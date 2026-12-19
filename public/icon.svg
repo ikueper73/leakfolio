@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Canary wearing a miner's helmet with a lit lamp">
+<path d="M414 98L490 56Q502 50 502 63V175Q502 188 490 182L414 140Z" fill="#FFE27A"/>
+<path d="M160 318L44 404Q32 414 44 422L82 444Q92 450 104 444L226 396Z" fill="#E08E00"/>
+<path d="M240 410V464M222 468H258M306 406V464M288 468H324" fill="none" stroke="#E8702A" stroke-width="13" stroke-linecap="round"/>
+<path d="M362 196L424 222Q434 228 424 234L364 256Z" fill="#E8702A"/>
+<path d="M172 200C172 140 216 104 274 104C334 104 374 146 374 206C374 238 388 262 388 306C388 376 340 424 268 424C196 424 138 384 138 318C138 270 172 250 172 200Z" fill="#FFC928"/>
+<path d="M304 322C304 286 268 270 234 278C194 288 176 326 126 358Q116 366 128 371C196 396 304 392 304 322Z" fill="#F2A900"/>
+<circle cx="322" cy="216" r="15" fill="#17324D"/><circle cx="327" cy="211" r="5" fill="#fff"/>
+<path d="M164 168C164 94 210 52 272 52C334 52 380 94 380 168Z" fill="#1F6F8B"/>
+<path d="M246 54C258 40 286 40 298 54V168H246Z" fill="#3A9CBD"/>
+<rect x="142" y="156" width="266" height="26" rx="13" fill="#17536A"/>
+<rect x="350" y="94" width="46" height="50" rx="10" fill="#B8741A"/>
+<rect x="390" y="84" width="26" height="70" rx="10" fill="#E0A03A"/><rect x="399" y="93" width="17" height="52" rx="7" fill="#FFF6D6"/>
+</svg>

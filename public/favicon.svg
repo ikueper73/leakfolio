@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Canary wearing a miner's helmet with a lit lamp">
+<rect width="512" height="512" rx="112" fill="#12304A"/>
+<path d="M400 168L512 128V276L400 216Z" fill="#FFE27A"/>
+<path d="M360 290L456 326Q468 333 456 340L350 376Z" fill="#E8702A"/>
+<path d="M62 236H378V300C378 392 312 452 220 452C128 452 62 392 62 300Z" fill="#FFC928"/>
+<circle cx="296" cy="314" r="29" fill="#12304A"/>
+<path d="M66 240C66 132 130 68 220 68C310 68 374 132 374 240Z" fill="#3A9CBD"/>
+<rect x="30" y="222" width="380" height="42" rx="21" fill="#1F6F8B"/>
+<rect x="332" y="140" width="80" height="104" rx="20" fill="#E0A03A"/><rect x="369" y="157" width="43" height="70" rx="12" fill="#FFF6D6"/>
+</svg>

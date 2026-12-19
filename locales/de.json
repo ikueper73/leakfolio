@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "Leakfolio — Hinweise auf bestätigte Datenpannen",
+    "description": "Eine ruhige, datenschutzfreundliche Übersicht über bestätigte öffentliche Datenpannen – mit klaren Handlungsempfehlungen und optionalen Benachrichtigungen.",
+    "overview_title": "Bestätigte Datenpannen — Leakfolio",
+    "archive_title": "Datenpannen-Archiv — Leakfolio",
+    "breach_title": "Datenpanne bei {{service}} — Leakfolio"
+  },
+  "nav": {
+    "brand": "Leakfolio",
+    "overview": "Übersicht",
+    "archive": "Archiv",
+    "about": "Über Leakfolio",
+    "privacy": "Datenschutz",
+    "skip": "Zum Hauptinhalt springen",
+    "language": "Sprache",
+    "open_menu": "Navigation öffnen"
+  },
+  "home": {
+    "eyebrow": "Bestätigte öffentliche Datenpannen",
+    "title": "Sehen Sie auf einen Blick, was Ihre Aufmerksamkeit braucht",
+    "intro": "Klare, bestätigte Informationen zu Datenpannen bei Diensten, die Sie nutzen. Kein Konto, kein Tracking und keine Panikmache.",
+    "archive_eyebrow": "Ältere bestätigte Datenpannen",
+    "archive_title": "Datenpannen-Archiv",
+    "archive_intro": "Bestätigte Datenpannen, die vor mehr als 12 Monaten entdeckt wurden, bleiben hier als quellenbelegte historische Einträge verfügbar.",
+    "archive_empty": "Derzeit sind keine archivierten Datenpannen veröffentlicht.",
+    "count": "{{count}} bestätigte Datenpannen",
+    "updated": "Aktualisiert am {{date}}",
+    "empty": "Derzeit sind keine bestätigten Datenpannen veröffentlicht. Neue Einträge erscheinen nach der Bestätigung durch den Anbieter und einer unabhängigen Gegenprüfung.",
+    "filters_title": "Datenpannen filtern",
+    "result_count": "{{count}} angezeigt"
+  },
+  "filters": {
+    "search": "Suche",
+    "search_placeholder": "Dienst oder Anbieter",
+    "category": "Kategorie",
+    "all_categories": "Alle Kategorien",
+    "criticality": "Einstufung",
+    "all_criticalities": "Alle Einstufungen",
+    "mine_only": "Nur Dienste, denen ich folge",
+    "dismissed": "Ausgeblendete anzeigen"
+  },
+  "criticality": {
+    "label": "Einstufung",
+    "score": "{{score}}/100",
+    "low": "Niedrig",
+    "moderate": "Mittel",
+    "high": "Hoch",
+    "critical": "Kritisch",
+    "explanation": "Eingestuft als {{label}} ({{score}}/100).",
+    "reason": {
+      "sensitive_data": "Sensible Daten wurden offengelegt.",
+      "credentials": "Zugangsdaten waren betroffen.",
+      "vendor_confirmed": "Der Anbieter hat den Vorfall bestätigt.",
+      "regulator_confirmed": "Eine Aufsichtsbehörde hat den Vorfall bestätigt.",
+      "large_exposure": "Eine große Zahl von Konten war betroffen.",
+      "recent": "Der Vorfall wurde kürzlich entdeckt.",
+      "action_available": "Sie können selbst etwas tun, um Ihr Risiko zu verringern.",
+      "limited_impact": "Die vorhandenen Informationen deuten auf geringe unmittelbare Auswirkungen hin."
+    }
+  },
+  "categories": {
+    "software": "Software",
+    "hardware": "Hardware",
+    "iot": "IoT und vernetzte Geräte",
+    "financial": "Finanzdienstleistungen",
+    "health": "Gesundheit und Fitness",
+    "social": "Soziale Medien",
+    "gaming": "Gaming",
+    "retail": "Einzelhandel und Shopping",
+    "other": "Andere Dienste"
+  },
+  "data_classes": {
+    "email": "E-Mail-Adressen",
+    "password_hash": "Gehashte Passwörter",
+    "password_plaintext": "Passwörter in Klartext",
+    "name": "Namen",
+    "address": "Adressen",
+    "phone": "Telefonnummern",
+    "financial": "Finanzinformationen",
+    "health": "Gesundheitsinformationen",
+    "government_id": "Behördliche Ausweise",
+    "other": "Andere personenbezogene Daten"
+  },
+  "breach": {
+    "verified": "Bestätigte Datenpanne",
+    "affected": "Geschätzte Zahl betroffener Konten",
+    "affected_unknown": "Zahl der Betroffenen nicht bestätigt",
+    "discovered": "Entdeckung",
+    "occurred": "Vorfall",
+    "occurred_unknown": "Datum nicht bestätigt",
+    "vendor": "Anbieter",
+    "category": "Kategorie",
+    "data_exposed": "Offengelegte Daten",
+    "summary": "Zusammenfassung",
+    "details": "Was passiert ist",
+    "action": "Was Sie tun können",
+    "reasons": "Warum diese Einstufung",
+    "sources": "Quellen",
+    "source_type_vendor": "Stellungnahme des Anbieters",
+    "source_type_regulator": "Aufsichtsbehörde",
+    "source_type_independent": "Unabhängiger Bericht",
+    "back": "Zurück zur Übersicht",
+    "details_link": "Details ansehen",
+    "dismiss": "Ausblenden",
+    "dismissed": "Ausgeblendet",
+    "follow": "Folgen",
+    "following": "Gefolgt"
+  },
+  "actions": {
+    "change_password": "Ändern Sie Ihr Passwort für diesen Dienst und überall dort, wo Sie es wiederverwendet haben.",
+    "check_affected": "Prüfen Sie die Hinweise des Anbieters, ob Sie betroffen sind.",
+    "review_vendor_guidance": "Lesen Sie die Sicherheitshinweise des Anbieters und installieren Sie verfügbare Updates.",
+    "be_alert_phishing": "Seien Sie vorsichtig bei unerwarteten E-Mails, Anrufen oder SMS, die Ihre echten persönlichen Daten oder Bestelldetails verwenden. Öffnen Sie den Dienst über seine offizielle App oder Website, anstatt Links in Nachrichten zu folgen.",
+    "protect_health_identity": "Lesen Sie die Mitteilung des Anbieters und befolgen Sie seine Schritte zum Schutz Ihrer Identität. Wenn Daten zu Krankenversicherung oder behördlichen Ausweisen offengelegt wurden, wenden Sie sich bei Verdacht auf Missbrauch an die zuständige Versicherung oder Behörde.",
+    "monitor_financial_identity": "Befolgen Sie die Hinweise des Anbieters, überwachen Sie Ihre Bank- und Online-Konten und wenden Sie sich bei verdächtigen Aktivitäten an Ihre Bank oder die zuständige Behörde für Identitätsschutz. Seien Sie wachsam gegenüber Phishing."
+  },
+  "subscribe": {
+    "title": "Diensten folgen – ganz ohne Konto",
+    "intro": "Ihre Auswahl an Diensten und Kategorien bleibt in diesem Browser.",
+    "email_label": "E-Mail-Adresse",
+    "email_placeholder": "name@example.com",
+    "email_button": "Benachrichtigungen per E-Mail",
+    "local_note": "Der E-Mail-Versand ist in dieser Entwicklungsversion nicht eingerichtet. Es wurde nichts versendet und nichts auf einem Server gespeichert.",
+    "invalid_email": "Geben Sie eine gültige E-Mail-Adresse ein.",
+    "pending": "Prüfen Sie Ihr Postfach, um Ihr Abonnement zu bestätigen.",
+    "confirmed": "Abonnement bestätigt.",
+    "error": "Die Anmeldung konnte nicht abgeschlossen werden."
+  },
+  "email": {
+    "confirmation_subject": "Bestätigen Sie Ihre Leakfolio-Benachrichtigungen zu Datenpannen",
+    "confirmation_text": "Guten Tag,\n\nBestätigen Sie Ihre Leakfolio-Benachrichtigungen zu Datenpannen innerhalb von 24 Stunden:\n{{confirmation_url}}\n\nSie können dieses Abonnement jederzeit löschen:\n{{unsubscribe_url}}\n\nWenn Sie diese Anfrage nicht gestellt haben, können Sie diese Nachricht ignorieren.\n\nLeakfolio"
+  },
+  "subscription_result": {
+    "confirm_title": "Bestätigen Sie Ihr Abonnement",
+    "confirm_body": "Wählen Sie die Schaltfläche unten, um Ihre E-Mail-Adresse und Benachrichtigungseinstellungen zu bestätigen.",
+    "confirm_button": "Abonnement bestätigen",
+    "confirmed_title": "Abonnement bestätigt",
+    "confirmed_body": "Ihre Benachrichtigungseinstellungen sind gespeichert. Sie können sich über den Link in Ihrer Bestätigungs-E-Mail abmelden.",
+    "invalid_title": "Dieser Link ist ungültig oder abgelaufen",
+    "invalid_body": "Kehren Sie zur Übersicht zurück und fordern Sie einen neuen Bestätigungslink an.",
+    "unsubscribe_title": "Ihr Abonnement löschen",
+    "unsubscribe_body": "Wählen Sie die Schaltfläche unten, um Ihre E-Mail-Adresse und Benachrichtigungseinstellungen zu löschen.",
+    "unsubscribe_button": "Abonnement löschen",
+    "unsubscribed_title": "Abonnement gelöscht",
+    "unsubscribed_body": "Ihre E-Mail-Adresse und Benachrichtigungseinstellungen wurden gelöscht.",
+    "back_overview": "Zurück zur Übersicht"
+  },
+  "feeds": {
+    "title": "Feeds",
+    "rss": "RSS",
+    "atom": "Atom",
+    "all": "Alle bestätigten Datenpannen",
+    "category": "{{category}}-Feed",
+    "description": "Bestätigte öffentliche Datenpannen von Leakfolio. Die Daten zu Datenpannen umfassen Have I Been Pwned (CC BY 4.0): https://haveibeenpwned.com/.",
+    "item_title": "{{service}} — {{label}}"
+  },
+  "about": {
+    "title": "Über Leakfolio",
+    "heading": "Sicherheitsinformationen ohne Lärm",
+    "body1": "Leakfolio sammelt bestätigte öffentliche Informationen zu Datenpannen bei Produkten und Diensten für Privatpersonen. Verständlich erklärt wird, was passiert ist, wie schwerwiegend der Vorfall ist und was Sie danach tun können.",
+    "body2": "Der Dienst ist quelloffen (Open Source) und für ein weltweites Publikum entwickelt. Er überwacht das Darknet nicht, durchsucht Ihre Geräte nicht und verkauft keine Dienste zur Schadensbehebung.",
+    "principles_title": "Unsere Grundsätze",
+    "principle1": "Datensparsamkeit: Es ist kein Konto erforderlich, und Ihre Einstellungen bleiben standardmäßig in Ihrem Browser.",
+    "principle2": "Zweckbindung: Das Projekt existiert ausschließlich dazu, die Sicherheit der Nutzenden zu verbessern.",
+    "principle3": "Überprüfung: Vor der Veröffentlichung stehen die Bestätigung durch den Anbieter und eine unabhängige Gegenprüfung.",
+    "attribution": "Die Daten zu Datenpannen umfassen Have I Been Pwned, lizenziert unter CC BY 4.0. CISA KEV-Daten sind unter CC0 1.0 gemeinfrei (Public Domain); Quellen Dritter behalten ihre eigenen Bedingungen."
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "heading": "Datenschutz von Grund auf",
+    "intro": "Leakfolio ist so gestaltet, dass so wenig personenbezogene Daten wie möglich erhoben werden.",
+    "data_title": "Daten, die wir verarbeiten",
+    "data1": "Ihre Auswahl zu Diensten, Kategorien, Sprache und ausgeblendeten Datenpannen wird nur in Ihrem Browser gespeichert – es sei denn, Sie exportieren sie bewusst.",
+    "data2": "Wenn Sie Benachrichtigungen per E-Mail abonnieren, verarbeiten wir Ihre E-Mail-Adresse, die ausgewählten Dienst-IDs und Ihre Sprache ausschließlich, um die Benachrichtigungen zuzustellen und zu verwalten.",
+    "data3": "Wir verwenden keine Werbung, keine Analysewerkzeuge, keine Tracking-Pixel und keine Datenhändler.",
+    "retention_title": "Speicherdauer",
+    "retention": "Daten zum E-Mail-Abonnement werden bei einer Abmeldung und nach 90 Tagen Inaktivität gelöscht. Öffentliche Einträge zu Datenpannen bleiben als quellenbelegte historische Nachweise erhalten.",
+    "contact_title": "Kontakt",
+    "contact": "Datenschutzkontakt: noch nicht benannt. Bis zur Veröffentlichung eines betreuten Kontakts keine Anfragen senden.",
+    "review_note": "Diese erste Fassung der Datenschutzerklärung muss vor dem Start noch rechtlich geprüft werden."
+  },
+  "footer": {
+    "purpose": "Keine Werbung. Kein Tracking. Kein Konto erforderlich.",
+    "attribution": "Daten: Have I Been Pwned (CC BY 4.0).",
+    "feed_label": "Per Feed abonnieren"
+  },
+  "root": {
+    "loading": "Ihre Sprache wird ausgewählt …",
+    "noscript": "Weiter zur englischen Übersicht"
+  },
+  "breaches": {
+    "canva-2019": {
+      "summary": "Canva hat einen Sicherheitsvorfall bestätigt, bei dem Nutzernamen, E-Mail-Adressen, Namen, Standorte und mit bcrypt gehashte Passwörter betroffen waren.",
+      "details": "Canva wurde am 24. Mai 2019 auf den Vorfall aufmerksam. Unabhängige Berichte und der HIBP-Katalog dokumentieren die offengelegten Datenkategorien und die große Zahl betroffener Konten. Canva empfahl betroffenen Nutzenden, ihre Passwörter zu ändern."
+    },
+    "myfitnesspal-2018": {
+      "summary": "Under Armour hat einen unbefugten Zugriff auf Kontodaten von MyFitnessPal bestätigt, darunter Nutzernamen, E-Mail-Adressen und gehashte Passwörter.",
+      "details": "Das Team von MyFitnessPal wurde am 25. März 2018 auf den Vorfall aufmerksam, nachdem Ende Februar Daten zu Nutzerkonten erlangt worden waren. Under Armour bat die Nutzenden, ihre Passwörter zu ändern, und warnte vor möglichen Phishing-Versuchen."
+    },
+    "vimeo": {
+      "summary": "Vimeo hat bestätigt, dass eine Datenpanne beim Analysedienstleister Anodot einige Kunden-E-Mail-Adressen und in manchen Fällen Namen offengelegt hat.",
+      "details": "Vimeo erklärte, dass bei dem Vorfall keine Videoinhalte, gültigen Zugangsdaten oder Zahlungskarteninformationen offengelegt wurden. HIBP hat den Vorfall am 5. Mai 2026 hinzugefügt und verzeichnet 119.167 eindeutige E-Mail-Adressen; diese Zahl ist keine vom Anbieter bestätigte Zahl betroffener Personen. Das angezeigte Datum des Vorfalls ist das Datum der Datenpanne von HIBP, der 28. April 2026."
+    },
+    "manchester-airports-group": {
+      "summary": "Manchester Airports Group hat einen unbefugten Zugriff auf Kundenkontakt- und Buchungsdaten im Zusammenhang mit den Flughäfen Manchester, Stansted und East Midlands bestätigt.",
+      "details": "MAG erklärte, dass keine Zahlungsdaten beteiligt waren und dass die Sicherheit der Passagiere und die Luftverkehrssicherheit nicht beeinträchtigt wurden. HIBP hat den Vorfall am 2. September 2026 hinzugefügt und verzeichnet 8.849.657 eindeutige E-Mail-Adressen; dies ist keine vom Anbieter bestätigte Gesamtzahl betroffener Personen. Das angezeigte Datum des Vorfalls ist das Datum der Datenpanne von HIBP, der 27. August 2026. Berichte beschreiben außerdem Buchungsdaten zu Parkplätzen, Fast Track und Lounges; die breite Kennzeichnung „Andere personenbezogene Daten“ deckt diese zusätzlichen Felder ab."
+    },
+    "mc-kesson": {
+      "summary": "McKesson hat einen unbefugten Zugriff auf Anwendungen Dritter und einen Datenabfluss bestätigt, der Teilbereiche der Geschäftsbereiche Oncology & Multispecialty und Medical-Surgical betraf.",
+      "details": "Die SEC-Meldung von McKesson besagt, dass das Unternehmen den Vorfall am 25. August 2026 entdeckte und seinen Bericht am 28. August einreichte; HIBP verwendet den 21. August als Datum der Datenpanne und hat den Vorfall am 10. September hinzugefügt. HIBP verzeichnet 6.404.340 eindeutige E-Mail-Adressen und gesundheitsbezogene Daten; dies ist keine vom Anbieter bestätigte Gesamtzahl betroffener Personen. Die deutlich höhere Angabe eines Angreifers wurde nicht überprüft und wird hier nicht verwendet."
+    },
+    "denta-quest": {
+      "summary": "DentaQuest hat einen Cybersicherheitsvorfall bestätigt, bei dem Daten von Mitgliedern von Gesundheitsplänen betroffen waren, darunter Kontaktdaten und bei einigen Personen behördliche Ausweise und Krankenversicherungsinformationen.",
+      "details": "Die beim Massachusetts Attorney General eingereichte Mitteilung des Anbieters beschreibt einen unbefugten Zugriff vom 17. bis 20. Mai 2026 und eine Entdeckung am 20. Mai; HIBP verzeichnet stattdessen den 23. Mai als Datum der Datenpanne und hat den Vorfall am 3. Juni hinzugefügt. HIBP zählt 2.553.599 eindeutige E-Mail-Adressen, während die Mitteilungen des Anbieters mindestens 15 Millionen Menschen erfassen; diese Angaben messen Unterschiedliches und sind nicht direkt vergleichbar. Die angezeigte Zahl ist die Zahl eindeutiger E-Mail-Adressen von HIBP, keine vom Anbieter bestätigte Gesamtzahl."
+    },
+    "exact-sciences": {
+      "summary": "Abbott hat einen Cybervorfall im Krebsdiagnostik-Geschäftsbereich von Exact Sciences bestätigt und erklärt, dass einige betroffene Dateien personenbezogene Daten oder Gesundheitsinformationen enthielten.",
+      "details": "Abbott zufolge erfolgte der unbefugte Zugriff um den 19. Juni 2026 herum und wurde am 8. Juli entdeckt; HIBP verwendet den 15. Juli als Datum der Datenpanne und hat den Vorfall am 7. August hinzugefügt. HIBP verzeichnet 10.869.543 eindeutige E-Mail-Adressen, während Berichte von Aufsichtsbehörden von etwa 14,46 Millionen Menschen sprechen; dies sind unterschiedliche Messgrößen. Die angezeigte Zahl ist die Zahl eindeutiger E-Mail-Adressen von HIBP, keine vom Anbieter bestätigte Gesamtzahl betroffener Personen."
+    },
+    "carnival": {
+      "summary": "Carnival Corporation hat bestätigt, dass Social Engineering über ein Mitarbeiterkonto persönliche Informationen offengelegt hat, darunter Kontaktdaten, Geburtsdaten und Nummern behördlich ausgestellter Ausweise.",
+      "details": "Carnival erklärt, dass das Unternehmen unbefugte Aktivitäten am 14. April 2026 feststellte und am 27. Mai mit Benachrichtigungen begann, verbunden mit dem Angebot einer zweijährigen Kreditüberwachung. HIBP verwendet den 18. April als Datum der Datenpanne, hat den Vorfall am 24. April hinzugefügt und zählt 7.531.359 eindeutige E-Mail-Adressen. Die Benachrichtigungen des Anbieters melden 5.995.277 betroffene Personen; diese Zahlen messen Unterschiedliches, und die angezeigte Zahl ist die Zahl eindeutiger E-Mail-Adressen von HIBP. Die Felder zum Kundenbindungsprogramm von HIBP und die Adress-, Telefon- und Ausweisfelder des Anbieters sind in der Liste der Datenkategorien zusammengefasst."
+    },
+    "odido": {
+      "summary": "Odido hat eine Datenpanne bestätigt, bei der Kundenkontaktdaten und bei einigen Kunden Bankkontonummern, Geburtsdaten und Nummern von Ausweisdokumenten offengelegt wurden.",
+      "details": "Odido erklärt, dass Passwörter für Mijn Odido und Ausweisscans nicht offengelegt wurden. Das Unternehmen meldet etwa 6,39 Millionen betroffene Menschen; HIBP hat den Vorfall am 26. Februar 2026 hinzugefügt und zählt 6.077.025 eindeutige E-Mail-Adressen. Diese Zahlen messen Unterschiedliches, und die angezeigte Zahl ist die Zahl eindeutiger E-Mail-Adressen von HIBP und nicht die Gesamtzahl betroffener Personen von Odido. Das Datum der Datenpanne von HIBP, der 12. Februar, wird als Datum des Vorfalls angezeigt."
+    },
+    "arte": {
+      "summary": "ARTE hat einen Cyberangriff bestätigt, bei dem Vornamen, Nachnamen und E-Mail-Adressen aus mehreren Video-on-Demand-, Vertriebs- und Bildungsdiensten offengelegt wurden.",
+      "details": "ARTE erklärt, dass die Hauptplattform arte.tv nicht betroffen war und dass in den offengelegten Daten keine Passwörter identifiziert wurden. ARTE wurde am 12. November 2026 über den Vorfall informiert; HIBP verwendet den 11. November als Datum der Datenpanne und hat den Eintrag am 2. Dezember hinzugefügt. HIBP zählt 576.724 eindeutige E-Mail-Adressen, während andere gemeldete Gesamtzahlen Datensätze oder Angreiferangaben statt deduplizierter E-Mail-Adressen beschreiben. Die angezeigte Zahl ist die Zahl eindeutiger E-Mail-Adressen von HIBP, keine vom Anbieter bestätigte Gesamtzahl betroffener Personen."
+    },
+    "bromcom": {
+      "summary": "Bromcom hat bestätigt, dass eine alte Komponente für die Single-Sign-on-Registrierung E-Mail-Adressen von Schulpersonal und Schülern sowie Registrierungs-Referenznummern offengelegt hat.",
+      "details": "Bromcom erklärt, dass keine Passwörter oder Authentifizierungstoken offengelegt wurden und dass der Vorfall keinen Zugriff auf Microsoft- oder Google-Konten oder das Schulverwaltungssystem des Unternehmens ermöglichte. Der Vorfall wurde zuerst am 6. September 2026 festgestellt; HIBP verwendet dieses Datum und hat den Eintrag am 23. November hinzugefügt. HIBP zählt 355.051 eindeutige E-Mail-Adressen; dies ist keine vom Anbieter bestätigte Gesamtzahl betroffener Personen. Bromcom hat die alte Komponente entfernt und Autorisierungsprüfungen sowie Protokollierung hinzugefügt."
+    },
+    "betterment": {
+      "summary": "Betterment hat bestätigt, dass Social Engineering gegen Plattformen Dritter Kundenkontaktinformationen und bei einer Teilmenge Geburtsdaten offengelegt hat.",
+      "details": "Betterment erklärt, dass Kundenkonten, Passwörter und Login-Informationen nicht kompromittiert wurden. Die Zeitlinie des Unternehmens unterscheidet eine betrügerische Krypto-Nachricht am 9. Januar 2026 von einem Social-Engineering-Zugriff am 12. Januar; HIBP verwendet den 9. Januar als Datum der Datenpanne und hat den Vorfall am 5. Februar hinzugefügt. HIBP zählt 1.435.174 eindeutige E-Mail-Adressen, während Betterment keine Gesamtzahl betroffener Personen veröffentlicht hat. HIBP führt außerdem Geräte-, Arbeitgeber-, Standort- und Berufsbezeichnungsdaten über die vom Anbieter bestätigte Teilmenge hinaus auf; die angezeigte Zahl ist die Zahl eindeutiger E-Mail-Adressen von HIBP."
+    }
+  }
+}

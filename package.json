@@ -1,0 +1,53 @@
+{
+  "name": "leakfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.23.4",
+    "npm": ">=9.6.5"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run data:validate && astro build && tsx scripts/validate-build.ts",
+    "preview": "astro preview",
+    "check": "astro check",
+    "license:validate": "tsx scripts/validate-licenses.ts",
+    "governance:validate": "tsx scripts/validate-governance.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "audit:frontend": "tsx scripts/audit-frontend.ts",
+    "validate:feeds:w3c": "tsx scripts/validate-w3c-feeds.ts",
+    "data:validate": "tsx scripts/validate.ts",
+    "data:ingest": "tsx scripts/ingest.ts",
+    "data:schema": "tsx scripts/generate-schema.ts",
+    "data:score": "tsx scripts/score.ts",
+    "worker:dev": "wrangler dev --config wrangler.jsonc",
+    "worker:deploy": "wrangler deploy --config wrangler.jsonc",
+    "worker:d1:local": "wrangler d1 migrations apply leakfolio-subscriptions --local --config wrangler.jsonc"
+  },
+  "dependencies": {
+    "@astrojs/rss": "4.0.20",
+    "astro": "7.5.2",
+    "i18next": "27.2.15",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "24.19.5",
+    "chrome-launcher": "1.2.3",
+    "fast-xml-parser": "5.12.1",
+    "fast-xml-validator": "1.4.4",
+    "lighthouse": "13.9.1",
+    "miniflare": "5.20261216.0",
+    "parse5": "8.1.1",
+    "playwright": "1.66.1",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "wrangler": "4.176.0",
+    "yaml": "2.9.1"
+  }
+}

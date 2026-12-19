@@ -1,0 +1,63 @@
+{
+  "id": "85c93800-abae-5973-a6b7-f8495fa71731",
+  "slug": "mc-kesson",
+  "service_name": "McKesson",
+  "vendor": "McKesson Corporation",
+  "category": "health",
+  "date_discovered": "2026-09-10",
+  "date_occurred": "2026-08-21",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "address",
+    "phone",
+    "health",
+    "other"
+  ],
+  "affected_users_estimate": 6404340,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "McKesson SEC Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000247/mck-20260825.htm",
+      "source_type": "vendor",
+      "confirmed_at": "2026-08-28"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/McKesson",
+      "source_type": "independent",
+      "confirmed_at": "2026-09-10"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mckesson-discloses-breach-after-shinyhunters-claims-patient-data-theft/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/927653/000092765326000247/mck-20260825.htm",
+    "https://haveibeenpwned.com/Breach/McKesson",
+    "https://www.bleepingcomputer.com/news/security/mckesson-discloses-breach-after-shinyhunters-claims-patient-data-theft/"
+  ],
+  "recommended_action": {
+    "action_key": "protect_health_identity",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.mc-kesson.summary",
+  "details_key": "breaches.mc-kesson.details",
+  "criticality_score": 54,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

@@ -1,0 +1,42 @@
+{
+  "permissiveLicenses": [
+    "0BSD",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BlueOak-1.0.0",
+    "CC0-1.0",
+    "ISC",
+    "MIT",
+    "MIT OR Apache-2.0",
+    "(MIT OR CC0-1.0)"
+  ],
+  "buildOnlyPackages": {
+    "@axe-core/playwright": "MPL-2.0",
+    "axe-core": "MPL-2.0"
+  },
+  "productionBuildPackages": {
+    "lightningcss": "MPL-2.0",
+    "lightningcss-*": "MPL-2.0"
+  },
+  "optionalBuildPackages": {
+    "@img/*": [
+      "LGPL-3.0-or-later",
+      "Apache-2.0 AND LGPL-3.0-or-later",
+      "Apache-2.0 AND LGPL-3.0-or-later AND MIT"
+    ]
+  },
+  "publishedOutputForbiddenMarkers": [
+    "MPL-2.0",
+    "LGPL-3.0",
+    "axe-core",
+    "lightningcss",
+    "@img/",
+    "sharp-libvips"
+  ],
+  "notes": {
+    "buildOnly": "Development-only tooling. The package must carry npm's dev flag and have no production-graph path. Covered source files are unmodified and must not be included in published output.",
+    "productionBuild": "Explicit Astro production build-chain exception for CSS transformation. The production-graph path is allowed only for this reviewed build purpose; static dist output is scanned for covered package and license markers.",
+    "buildOnlyOptional": "Optional native build dependency required on some platforms. Static dist output is scanned; Worker bundles and binary redistribution require separate review. Legal review is required before redistributing binaries or enabling image redistribution."
+  }
+}

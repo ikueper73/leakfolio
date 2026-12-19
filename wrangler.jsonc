@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "leakfolio-subscriptions",
+  "main": "workers/email/index.ts",
+  "compatibility_date": "2026-12-16",
+  "workers_dev": false,
+  "routes": [
+    "leakfolio.org/api/subscriptions*"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "leakfolio-subscriptions",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "workers/email/migrations"
+    }
+  ],
+  "triggers": {
+    "crons": ["17 3 * * *"]
+  },
+  "vars": {
+    "SITE_URL": "https://leakfolio.org",
+    "MAIL_FROM": "alerts@leakfolio.org",
+    "SUBSCRIPTIONS_ENABLED": "false",
+    "EMAIL_SEND_ENABLED": "false"
+  }
+}

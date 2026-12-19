@@ -1,0 +1,53 @@
+# Project governance
+
+Leakfolio is privacy-first and community-scrutinable. Governance must preserve that purpose: no advertising, tracking, engagement dark patterns, sale of breach data, or secondary use of subscription data.
+
+## Roles and appointments
+
+Roles are recorded in `.github/teams.json` and `locales/reviewers.json`. Empty rosters mean **not yet appointed**, not that review may be skipped. Listing a GitHub username does not grant repository permissions; the owner must configure the corresponding teams and branch rules.
+
+| Role | Responsibility | Current status |
+|---|---|---|
+| Core maintainers | Code review, releases, roadmap, RFC decisions and documented veto | Not yet appointed |
+| Breach curators | Source verification, corrections, disputes, retractions | Not yet appointed |
+| Translation reviewers | Language-quality approval for their designated locales | Not yet appointed |
+| Security responders | Private triage, coordinated fixes and advisories | Mailbox and rota not yet configured |
+
+## Decision rules
+
+### Code and CI
+
+Code, workflow, and dependency changes use pull requests with at least one core-maintainer approval and passing CI. Dependency license exceptions require a documented reason in `scripts/license-policy.json`; unknown licenses fail closed. High or critical `npm audit` findings block merging.
+
+### Breach data
+
+Every change under `data/breaches/` requires direct HTTPS evidence and approval by a second qualified curator who did not author the change. Verified records require vendor confirmation and two distinct non-vendor sources. Pending, disputed, and retracted records are not presented as verified. Disputes are labeled rather than silently erased, and retractions update the record and notify affected subscribers when alerts are implemented.
+
+Curators must record uncertainty, source discrepancies, and retraction handling in the pull request. Automated schema validation never replaces human source review.
+
+### Translations
+
+`locales/en.json` is the source of truth. Each changed locale requires approval from a designated reviewer for that locale, and translators cannot be the sole reviewer of their own work. `locales/status.json` may not mark a locale reviewed while its reviewer roster is empty; CI checks this invariant. Launch DE/FR/ES strings remain pending until that review occurs.
+
+### Criticality and other RFCs
+
+Changes to scoring factors, weights, labels, or explanation semantics require the public process in `docs/RFC/README.md`. The RFC must explain user impact, alternatives, privacy/abuse considerations, tests, and documentation. Core maintainers review the result and may veto a change with a written rationale to prevent opaque or manipulated ratings.
+
+## Repository settings required from the owner
+
+The following cannot be created or verified by local files alone:
+
+1. Appoint maintainers, curators, security responders, and locale reviewers; record their GitHub usernames in the roster files.
+2. Require pull requests and passing CI before merging; dismiss stale approvals after new commits.
+3. Require core-maintainer review for code and path-specific curator review for `data/breaches/**`.
+4. Require two distinct approvals for breach-data changes and designated-reviewer approval for locale changes, using CODEOWNERS or repository rulesets.
+5. Restrict force pushes and deletion of the default branch; require linear history where practical.
+6. Enable Dependabot alerts/security updates and private vulnerability reporting.
+7. Protect workflow permissions, review action updates, and consider pinning actions to reviewed commit SHAs.
+8. Publish team contacts, the security PGP key, and the conduct/privacy contacts before launch.
+
+Until these settings are applied, the repository contains development governance documents, not proof of production enforcement.
+
+## Meetings and records
+
+Material decisions are recorded in pull requests, RFCs, or `ROADMAP.md`, not only in private chat. Conflict-of-interest disclosures and moderation actions are handled privately with only the necessary outcome published. The code of conduct applies to every project space.

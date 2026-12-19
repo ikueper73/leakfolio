@@ -1,0 +1,65 @@
+{
+  "id": "3162b54b-2c52-5312-ac96-edbe461d0f1f",
+  "slug": "vimeo",
+  "service_name": "Vimeo",
+  "vendor": "Vimeo",
+  "category": "software",
+  "date_discovered": "2026-05-05",
+  "date_occurred": "2026-04-28",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name"
+  ],
+  "affected_users_estimate": 119167,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Vimeo — Anodot third-party security incident",
+      "source_url": "https://vimeo.com/blog/post/anodot-third-party-security-incident",
+      "source_type": "vendor",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/Vimeo",
+      "source_type": "independent",
+      "confirmed_at": "2026-05-05"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/video-service-vimeo-confirms-anodot-breach-exposed-user-data/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/vimeo-blames-security-incident-on-anodot-breach",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://vimeo.com/blog/post/anodot-third-party-security-incident",
+    "https://haveibeenpwned.com/Breach/Vimeo",
+    "https://www.bleepingcomputer.com/news/security/video-service-vimeo-confirms-anodot-breach-exposed-user-data/",
+    "https://therecord.media/vimeo-blames-security-incident-on-anodot-breach"
+  ],
+  "recommended_action": {
+    "action_key": "check_affected",
+    "severity_level": "information"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.vimeo.summary",
+  "details_key": "breaches.vimeo.details",
+  "criticality_score": 36,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

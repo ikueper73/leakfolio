@@ -1,0 +1,71 @@
+{
+  "id": "a5ecd67e-f444-5788-a3ef-2fc14be7fa81",
+  "slug": "denta-quest",
+  "service_name": "DentaQuest",
+  "vendor": "DentaQuest LLC",
+  "category": "health",
+  "date_discovered": "2026-06-03",
+  "date_occurred": "2026-05-23",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "address",
+    "phone",
+    "government_id",
+    "health",
+    "other"
+  ],
+  "affected_users_estimate": 2553599,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "DentaQuest notice filed with the Massachusetts Attorney General",
+      "source_url": "https://www.mass.gov/doc/2026-1155-dentaquest-llc/download",
+      "source_type": "vendor",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/DentaQuest",
+      "source_type": "independent",
+      "confirmed_at": "2026-06-03"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/dentaquest-data-breach-exposed-info-of-26-million-accounts/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "HIPAA Journal",
+      "source_url": "https://www.hipaajournal.com/dentaquest-data-breach/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://www.mass.gov/doc/2026-1155-dentaquest-llc/download",
+    "https://haveibeenpwned.com/Breach/DentaQuest",
+    "https://www.bleepingcomputer.com/news/security/dentaquest-data-breach-exposed-info-of-26-million-accounts/",
+    "https://www.hipaajournal.com/dentaquest-data-breach/"
+  ],
+  "recommended_action": {
+    "action_key": "protect_health_identity",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.denta-quest.summary",
+  "details_key": "breaches.denta-quest.details",
+  "criticality_score": 54,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

@@ -1,0 +1,51 @@
+name: Criticality / governance RFC
+description: Propose a scoring, verification, privacy, or governance policy change
+title: "[RFC]: "
+labels: [rfc, needs-maintainer]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Exact proposal and versioned effect
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: User, accessibility, and privacy impact
+    validations:
+      required: true
+  - type: textarea
+    id: abuse
+    attributes:
+      label: Abuse and security considerations
+      description: Explain how the change could be gamed or used to hide or exaggerate a breach.
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation, tests, documentation, and rollback
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Process
+      options:
+        - label: I will publish the RFC and comments using docs/RFC/TEMPLATE.md.
+          required: true
+        - label: I understand that core maintainers may veto with a documented user-protection rationale.
+          required: true

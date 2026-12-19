@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem without sharing personal data
+title: "[Bug]: "
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include expected and actual behavior. Do not paste subscriber data, tokens, or other personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      placeholder: "1. Open ...\n2. Select ...\n3. Observe ..."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system, and locale
+      placeholder: "Firefox 162, Linux, /de/"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: Redact personal data and secrets. Console errors are useful when relevant.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and removed personal data and secrets.
+          required: true
+        - label: I can reproduce this on the current main branch or latest release.
+          required: true

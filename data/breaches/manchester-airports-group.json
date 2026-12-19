@@ -1,0 +1,60 @@
+{
+  "id": "a22ec304-5cd4-5e51-a3e0-be0d5e8a2474",
+  "slug": "manchester-airports-group",
+  "service_name": "Manchester Airports Group",
+  "vendor": "Manchester Airports Group",
+  "category": "other",
+  "date_discovered": "2026-09-02",
+  "date_occurred": "2026-08-27",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "phone",
+    "other"
+  ],
+  "affected_users_estimate": 8849657,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Manchester Airports Group — statement on cyber security incident",
+      "source_url": "https://mediacentre.magairports.com/mag-statement-on-cyber-security-incident/",
+      "source_type": "vendor",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/ManchesterAirportsGroup",
+      "source_type": "independent",
+      "confirmed_at": "2026-09-02"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/manchester-airports-group-says-hackers-stole-travelers-data/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://mediacentre.magairports.com/mag-statement-on-cyber-security-incident/",
+    "https://haveibeenpwned.com/Breach/ManchesterAirportsGroup",
+    "https://www.bleepingcomputer.com/news/security/manchester-airports-group-says-hackers-stole-travelers-data/"
+  ],
+  "recommended_action": {
+    "action_key": "be_alert_phishing",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.manchester-airports-group.summary",
+  "details_key": "breaches.manchester-airports-group.details",
+  "criticality_score": 39,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

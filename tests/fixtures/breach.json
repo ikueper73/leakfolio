@@ -1,0 +1,61 @@
+{
+  "id": "123e4567-e89b-42d3-a456-426614174000",
+  "slug": "example-2024",
+  "service_name": "Example Service",
+  "vendor": "Example Vendor",
+  "category": "software",
+  "date_discovered": "2024-01-15",
+  "date_occurred": null,
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "password_hash"
+  ],
+  "affected_users_estimate": 1000000,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Example Vendor Advisory",
+      "source_url": "https://vendor.example/advisory",
+      "source_type": "vendor",
+      "confirmed_at": "2024-01-15"
+    },
+    {
+      "source_name": "Independent Report",
+      "source_url": "https://news.example/report",
+      "source_type": "independent",
+      "confirmed_at": "2024-01-16"
+    },
+    {
+      "source_name": "Second Report",
+      "source_url": "https://news.example/second",
+      "source_type": "independent",
+      "confirmed_at": "2024-01-16"
+    }
+  ],
+  "source_urls": [
+    "https://vendor.example/advisory",
+    "https://news.example/report",
+    "https://news.example/second"
+  ],
+  "recommended_action": {
+    "action_key": "change_password",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "password_change",
+  "summary_key": "breaches.example-2024.summary",
+  "details_key": "breaches.example-2024.details",
+  "criticality_score": 70,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.credentials",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.recent",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2024-02-01T00:00:00Z",
+  "last_updated": "2024-02-01T00:00:00Z"
+}

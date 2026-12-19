@@ -1,0 +1,68 @@
+{
+  "id": "473caafb-b843-5667-a900-61e6cea36fba",
+  "slug": "betterment",
+  "service_name": "Betterment",
+  "vendor": "Betterment",
+  "category": "financial",
+  "date_discovered": "2026-02-05",
+  "date_occurred": "2026-01-09",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "address",
+    "phone",
+    "other"
+  ],
+  "affected_users_estimate": 1435174,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Betterment — January 2026 security incident update",
+      "source_url": "https://www.betterment.com/customer-update",
+      "source_type": "vendor",
+      "confirmed_at": "2026-03-30"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/Betterment",
+      "source_type": "independent",
+      "confirmed_at": "2026-02-05"
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/01/12/fintech-firm-betterment-confirms-data-breach-after-hackers-send-fake-crypto-scam-notification-to-users/",
+      "source_type": "independent",
+      "confirmed_at": "2026-01-12"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/data-breach-at-fintech-firm-betterment-exposes-14-million-accounts/",
+      "source_type": "independent",
+      "confirmed_at": "2026-02-05"
+    }
+  ],
+  "source_urls": [
+    "https://www.betterment.com/customer-update",
+    "https://haveibeenpwned.com/Breach/Betterment",
+    "https://techcrunch.com/2026/01/12/fintech-firm-betterment-confirms-data-breach-after-hackers-send-fake-crypto-scam-notification-to-users/",
+    "https://www.bleepingcomputer.com/news/security/data-breach-at-fintech-firm-betterment-exposes-14-million-accounts/"
+  ],
+  "recommended_action": {
+    "action_key": "be_alert_phishing",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.betterment.summary",
+  "details_key": "breaches.betterment.details",
+  "criticality_score": 39,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

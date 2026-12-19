@@ -1,0 +1,77 @@
+{
+  "id": "a4b776f7-223e-5848-a67a-8507b49da73f",
+  "slug": "carnival",
+  "service_name": "Carnival",
+  "vendor": "Carnival Corporation",
+  "category": "other",
+  "date_discovered": "2026-04-24",
+  "date_occurred": "2026-04-18",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "address",
+    "phone",
+    "government_id",
+    "other"
+  ],
+  "affected_users_estimate": 7531359,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Carnival Corporation — Notice of Data Breach",
+      "source_url": "https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html",
+      "source_type": "vendor",
+      "confirmed_at": "2026-05-27"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/Carnival",
+      "source_type": "independent",
+      "confirmed_at": "2026-04-24"
+    },
+    {
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/04/24/shinyhunters-claim-they-have-cruise-giant-carnivals-booty/5224615",
+      "source_type": "independent",
+      "confirmed_at": "2026-04-24"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/carnival-cruise-confirms-data-breach-affecting-nearly-6-million-people/",
+      "source_type": "independent",
+      "confirmed_at": "2026-05-28"
+    },
+    {
+      "source_name": "Texas Attorney General",
+      "source_url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-announces-ongoing-investigation-carnival-cruise-line-over-data-breach",
+      "source_type": "regulator",
+      "confirmed_at": "2026-06-22"
+    }
+  ],
+  "source_urls": [
+    "https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html",
+    "https://haveibeenpwned.com/Breach/Carnival",
+    "https://www.theregister.com/security/2026/04/24/shinyhunters-claim-they-have-cruise-giant-carnivals-booty/5224615",
+    "https://www.bleepingcomputer.com/news/security/carnival-cruise-confirms-data-breach-affecting-nearly-6-million-people/",
+    "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-announces-ongoing-investigation-carnival-cruise-line-over-data-breach"
+  ],
+  "recommended_action": {
+    "action_key": "monitor_financial_identity",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.carnival.summary",
+  "details_key": "breaches.carnival.details",
+  "criticality_score": 49,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

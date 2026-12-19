@@ -1,0 +1,54 @@
+---
+import { getTranslator, type Locale } from '../lib/i18n';
+import { categories } from '../lib/schema';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const translate = await getTranslator(locale);
+const configured = import.meta.env.PUBLIC_SUBSCRIPTIONS_ENABLED === 'true';
+---
+
+<section class="subscribe-panel" aria-labelledby="subscribe-title">
+  <h2 id="subscribe-title">{translate('subscribe.title')}</h2>
+  <p>{translate('subscribe.intro')}</p>
+  <fieldset class="category-choices">
+    <legend>{translate('filters.category')}</legend>
+    {categories.map((category) => (
+      <label class="checkbox-label">
+        <input type="checkbox" value={category} data-follow-category={category} />
+        <span>{translate(`categories.${category}`)}</span>
+      </label>
+    ))}
+  </fieldset>
+  <form
+    class="subscribe-form"
+    action="/api/subscriptions"
+    method="post"
+    data-subscription-form
+    data-configured={configured ? 'true' : 'false'}
+    data-message-local={translate('subscribe.local_note')}
+    data-message-invalid={translate('subscribe.invalid_email')}
+    data-message-pending={translate('subscribe.pending')}
+    data-message-error={translate('subscribe.error')}
+  >
+    <label>
+      {translate('subscribe.email_label')}
+      <input
+        type="email"
+        name="email"
+        autocomplete="email"
+        maxlength="254"
+        required
+        placeholder={translate('subscribe.email_placeholder')}
+      />
+    </label>
+    <button class="button button-primary" type="submit">{translate('subscribe.email_button')}</button>
+  </form>
+  <p class="status" role="status" data-subscription-status>
+    {!configured ? translate('subscribe.local_note') : ''}
+  </p>
+</section>
+<script src="../scripts/subscription-form.ts"></script>

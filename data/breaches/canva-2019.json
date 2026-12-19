@@ -1,0 +1,63 @@
+{
+  "id": "13dceab4-7546-4326-8535-86400d51b4c4",
+  "slug": "canva-2019",
+  "service_name": "Canva",
+  "vendor": "Canva",
+  "category": "software",
+  "date_discovered": "2019-05-24",
+  "date_occurred": "2019-05-24",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "password_hash",
+    "name",
+    "other"
+  ],
+  "affected_users_estimate": 137272116,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Canva Security Incident FAQs",
+      "source_url": "https://www.canva.com/help/incident-may24/",
+      "source_type": "vendor",
+      "confirmed_at": "2019-05-24"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/Canva",
+      "source_type": "independent",
+      "confirmed_at": "2019-08-09"
+    },
+    {
+      "source_name": "ZDNet",
+      "source_url": "https://www.zdnet.com/article/australian-tech-unicorn-canva-suffers-security-breach/",
+      "source_type": "independent",
+      "confirmed_at": "2019-05-24"
+    }
+  ],
+  "source_urls": [
+    "https://www.canva.com/help/incident-may24/",
+    "https://haveibeenpwned.com/Breach/Canva",
+    "https://www.zdnet.com/article/australian-tech-unicorn-canva-suffers-security-breach/"
+  ],
+  "recommended_action": {
+    "action_key": "change_password",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "password_change",
+  "summary_key": "breaches.canva-2019.summary",
+  "details_key": "breaches.canva-2019.details",
+  "criticality_score": 71,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.credentials",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.large_exposure",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00Z",
+  "last_updated": "2026-12-19T00:00:00Z"
+}

@@ -1,0 +1,57 @@
+# Contributing to Leakfolio
+
+Thank you for helping improve public breach awareness without compromising privacy. By participating, you agree to the [Code of Conduct](CODE_OF_CONDUCT.md) and the purpose limits in `docs/GOVERNANCE.md`.
+
+## Development checks
+
+Use Node.js 22.23.4 or newer and npm 9.6.5 or newer. Optional native build bindings are required by Astro; do not use `npm ci --omit=optional`.
+
+```sh
+npm ci
+npm test
+npm run check
+npx tsc --noEmit
+npm run license:validate
+npm run governance:validate
+npm audit --audit-level=high
+npm run build
+npm run license:validate -- --published-output
+```
+
+For frontend changes, also run:
+
+```sh
+npx playwright install chromium
+npm run audit:frontend
+```
+
+Keep direct dependencies exactly pinned and license-compatible. Unknown licenses fail closed; every exception needs a reviewed entry in `scripts/license-policy.json`. Do not add analytics, advertising, tracking, accounts, new personal-data collection, or production secrets.
+
+## Pull requests and reviews
+
+Use `.github/PULL_REQUEST_TEMPLATE.md` and link the relevant issue or RFC. Code and CI changes require a core maintainer. Appointments and repository enforcement are tracked in `docs/GOVERNANCE.md`; an empty roster means review is still required, not waived.
+
+## Breach-data contributions
+
+1. Keep fetched, unreviewed output in `data/candidates/`; it is ignored by Git.
+2. Propose published records as JSON files in `data/breaches/` with direct HTTPS source URLs.
+3. Include at least one vendor confirmation and two distinct non-vendor sources for `verified` records.
+4. Ensure sources support the service, timeline, exposed data classes, and affected-account estimate.
+5. Run `npm run data:score` and `npm run data:validate` and explain uncertainty or discrepancies.
+6. Obtain approval from a second qualified curator who did not author the change.
+
+Disputed records are labeled rather than silently removed. Corrections and retractions preserve history and must not remain labeled verified. Do not use paid HIBP endpoints, scraping, or access-control bypasses. See `data/breaches/README.md` and `data/sources/README.md`.
+
+## Translation contributions
+
+Launch DE/FR/ES strings are machine-translated and pending community review. Follow `docs/TRANSLATION_GUIDE.md` and `locales/README.md`. Preserve every key and `{{placeholder}}`, keep service/vendor names untranslated, and use a calm non-alarmist tone.
+
+A designated locale reviewer must approve the change; translators cannot be sole reviewers of their own work. Update `locales/reviewers.json` and `locales/status.json` together after approval. CI rejects reviewed status with an empty reviewer roster.
+
+## Criticality and governance changes
+
+Scoring, verification, privacy, and governance policy changes require the public process in `docs/RFC/README.md`. Include user impact, alternatives, abuse considerations, regression tests, and documentation. Core maintainers review the RFC and may veto with a written user-protection rationale.
+
+## Security reports
+
+Follow `.github/SECURITY.md`. Private advisory reporting is not yet enabled and `security@leakfolio.org` is reserved but unmonitored; do not send sensitive reports to that address or open a public issue. Good-faith research is welcome once a private channel is configured; do not test against user data, send unsolicited email, disrupt the service, or bypass source controls.

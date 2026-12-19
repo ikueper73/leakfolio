@@ -1,0 +1,19 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["node"]
+  },
+  "include": [
+    ".astro/types.d.ts",
+    "astro.config.mjs",
+    "vitest.config.ts",
+    "src/**/*",
+    "scripts/**/*",
+    "workers/**/*",
+    "tests/**/*"
+  ],
+  "exclude": ["dist", "node_modules"]
+}

@@ -1,0 +1,90 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { ClientRouter } from 'astro:transitions';
+import { getTranslator, localeNames, locales, type Locale } from '../lib/i18n';
+import { contentSecurityPolicy } from '../lib/security';
+import '../styles/global.css';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  routeKey?: string;
+}
+
+const { locale, title, description, routeKey = '/' } = Astro.props;
+const translate = await getTranslator(locale);
+---
+
+<!doctype html>
+<html lang={locale} dir="ltr" data-locale={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    {import.meta.env.PROD && (
+      <meta
+        http-equiv="Content-Security-Policy"
+        content={contentSecurityPolicy}
+      />
+    )}
+    <ClientRouter fallback="swap" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <title>{title}</title>
+    {locales.map((code) => (
+      <link rel="alternate" hreflang={code} href={getRelativeLocaleUrl(code, routeKey)} />
+    ))}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{translate('nav.skip')}</a>
+    <header class="site-header">
+      <a class="brand" href={getRelativeLocaleUrl(locale, '/')}>
+        <picture>
+          <source srcset="/images/logo-dark.svg" media="(prefers-color-scheme: dark)" />
+          <img src="/images/logo.svg" alt={translate('nav.brand')} width="169" height="51" />
+        </picture>
+      </a>
+      <nav class="site-nav">
+        <a href={getRelativeLocaleUrl(locale, '/')}>{translate('nav.overview')}</a>
+        <a href={getRelativeLocaleUrl(locale, '/archive/')}>{translate('nav.archive')}</a>
+        <a href={getRelativeLocaleUrl(locale, '/about/')}>{translate('nav.about')}</a>
+        <a href={getRelativeLocaleUrl(locale, '/privacy/')}>{translate('nav.privacy')}</a>
+        <details class="language-switcher">
+          <summary aria-label={`${translate('nav.language')}: ${localeNames[locale]}`}>{localeNames[locale]}</summary>
+          <ul>
+            {locales.map((code) => (
+              <li>
+                <a
+                  href={getRelativeLocaleUrl(code, routeKey)}
+                  hreflang={code}
+                  lang={code}
+                  data-locale-link={code}
+                  aria-current={code === locale ? 'true' : undefined}
+                >
+                  {localeNames[code]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </nav>
+    </header>
+    <main id="main-content">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>{translate('footer.purpose')}</p>
+      <div class="feed-links">
+        <a href={`https://haveibeenpwned.com/`} rel="noopener noreferrer">{translate('footer.attribution')}</a>
+        <a href={`/feeds/${locale}/all.rss.xml`}>{translate('feeds.rss')}</a>
+        <a href={`/feeds/${locale}/all.atom.xml`}>{translate('feeds.atom')}</a>
+      </div>
+    </footer>
+    <script src="../scripts/language-preference.ts"></script>
+    <slot name="scripts" />
+  </body>
+</html>

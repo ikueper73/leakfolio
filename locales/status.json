@@ -1,0 +1,10 @@
+{
+  "review_status": "machine-translated-pending-community-review",
+  "locales": {
+    "en": "source",
+    "de": "machine-translated-pending-community-review",
+    "fr": "machine-translated-pending-community-review",
+    "es": "machine-translated-pending-community-review"
+  },
+  "note": "Launch translations must complete community review before the Phase 1 acceptance criterion is marked complete."
+}

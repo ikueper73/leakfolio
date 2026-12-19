@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "Leakfolio — Verified breach alerts",
+    "description": "A calm, privacy-first overview of verified public data breaches, with clear actions and optional alerts.",
+    "overview_title": "Verified breaches — Leakfolio",
+    "archive_title": "Breach archive — Leakfolio",
+    "breach_title": "{{service}} breach — Leakfolio"
+  },
+  "nav": {
+    "brand": "Leakfolio",
+    "overview": "Overview",
+    "archive": "Archive",
+    "about": "About",
+    "privacy": "Privacy",
+    "skip": "Skip to main content",
+    "language": "Language",
+    "open_menu": "Open navigation"
+  },
+  "home": {
+    "eyebrow": "Verified public breaches",
+    "title": "Know what needs your attention",
+    "intro": "Clear, verified information about breaches affecting services you use. No account, no tracking, and no alarmism.",
+    "archive_eyebrow": "Older verified breaches",
+    "archive_title": "Breach archive",
+    "archive_intro": "Verified breaches discovered more than 12 months ago remain available here as source-backed historical records.",
+    "archive_empty": "No archived breaches are currently published.",
+    "count": "{{count}} verified breaches",
+    "updated": "Updated {{date}}",
+    "empty": "No verified breaches are currently published. New records appear after vendor confirmation and independent cross-checking.",
+    "filters_title": "Filter breaches",
+    "result_count": "{{count}} shown"
+  },
+  "filters": {
+    "search": "Search",
+    "search_placeholder": "Service or vendor",
+    "category": "Category",
+    "all_categories": "All categories",
+    "criticality": "Criticality",
+    "all_criticalities": "All criticalities",
+    "mine_only": "Only services I follow",
+    "dismissed": "Show dismissed"
+  },
+  "criticality": {
+    "label": "Criticality",
+    "score": "{{score}}/100",
+    "low": "Low",
+    "moderate": "Moderate",
+    "high": "High",
+    "critical": "Critical",
+    "explanation": "Rated {{label}} ({{score}}/100).",
+    "reason": {
+      "sensitive_data": "Sensitive data was exposed.",
+      "credentials": "Login credentials were involved.",
+      "vendor_confirmed": "The vendor confirmed the incident.",
+      "regulator_confirmed": "A regulator confirmed the incident.",
+      "large_exposure": "A large number of accounts was affected.",
+      "recent": "The incident was discovered recently.",
+      "action_available": "You can take action to reduce your risk.",
+      "limited_impact": "The available information suggests limited immediate impact."
+    }
+  },
+  "categories": {
+    "software": "Software",
+    "hardware": "Hardware",
+    "iot": "IoT and connected devices",
+    "financial": "Financial services",
+    "health": "Health and fitness",
+    "social": "Social media",
+    "gaming": "Gaming",
+    "retail": "Retail and shopping",
+    "other": "Other services"
+  },
+  "data_classes": {
+    "email": "Email addresses",
+    "password_hash": "Hashed passwords",
+    "password_plaintext": "Plain-text passwords",
+    "name": "Names",
+    "address": "Addresses",
+    "phone": "Phone numbers",
+    "financial": "Financial information",
+    "health": "Health information",
+    "government_id": "Government IDs",
+    "other": "Other personal data"
+  },
+  "breach": {
+    "verified": "Verified breach",
+    "affected": "Estimated affected accounts",
+    "affected_unknown": "Number affected not confirmed",
+    "discovered": "Discovered",
+    "occurred": "Occurred",
+    "occurred_unknown": "Date not confirmed",
+    "vendor": "Vendor",
+    "category": "Category",
+    "data_exposed": "Data exposed",
+    "summary": "Summary",
+    "details": "What happened",
+    "action": "Recommended action",
+    "reasons": "Why this rating",
+    "sources": "Sources",
+    "source_type_vendor": "Vendor statement",
+    "source_type_regulator": "Regulator",
+    "source_type_independent": "Independent report",
+    "back": "Back to overview",
+    "details_link": "View details",
+    "dismiss": "Dismiss",
+    "dismissed": "Dismissed",
+    "follow": "Follow",
+    "following": "Following"
+  },
+  "actions": {
+    "change_password": "Change your password on this service and anywhere else you reused it.",
+    "check_affected": "Check the vendor's guidance to see whether you were affected.",
+    "review_vendor_guidance": "Review the vendor's security guidance and install any available update.",
+    "be_alert_phishing": "Be cautious with unexpected emails, calls or texts that use your real personal or order details. Open the service through its official app or website instead of following message links.",
+    "protect_health_identity": "Read the vendor's notice and follow its identity-protection steps. If health-insurance or government ID details were exposed, contact the relevant insurer or authority if you suspect misuse.",
+    "monitor_financial_identity": "Follow the vendor's guidance, monitor your bank and online accounts, and contact your bank or the relevant identity authority about suspicious activity. Be alert to phishing."
+  },
+  "subscribe": {
+    "title": "Follow services without an account",
+    "intro": "Your service and category choices stay in this browser.",
+    "email_label": "Email address",
+    "email_placeholder": "you@example.com",
+    "email_button": "Email me alerts",
+    "local_note": "Email delivery is not configured in this development build. Nothing was sent or saved on a server.",
+    "invalid_email": "Enter a valid email address.",
+    "pending": "Check your email to confirm your subscription.",
+    "confirmed": "Subscription confirmed.",
+    "error": "The subscription request could not be completed."
+  },
+  "email": {
+    "confirmation_subject": "Confirm your Leakfolio breach alerts",
+    "confirmation_text": "Hello,\n\nConfirm your Leakfolio breach alerts within 24 hours:\n{{confirmation_url}}\n\nYou can delete this subscription at any time:\n{{unsubscribe_url}}\n\nIf you did not request this, you can ignore this message.\n\nLeakfolio"
+  },
+  "subscription_result": {
+    "confirm_title": "Confirm your subscription",
+    "confirm_body": "Select the button below to confirm your email address and alert preferences.",
+    "confirm_button": "Confirm subscription",
+    "confirmed_title": "Subscription confirmed",
+    "confirmed_body": "Your alert preferences are saved. You can unsubscribe using the link in your confirmation email.",
+    "invalid_title": "This link is invalid or has expired",
+    "invalid_body": "Return to the overview and request a new confirmation link.",
+    "unsubscribe_title": "Delete your subscription",
+    "unsubscribe_body": "Select the button below to delete your email address and alert preferences.",
+    "unsubscribe_button": "Delete subscription",
+    "unsubscribed_title": "Subscription deleted",
+    "unsubscribed_body": "Your email address and alert preferences have been deleted.",
+    "back_overview": "Back to the overview"
+  },
+  "feeds": {
+    "title": "Feeds",
+    "rss": "RSS",
+    "atom": "Atom",
+    "all": "All verified breaches",
+    "category": "{{category}} feed",
+    "description": "Verified public breaches from Leakfolio. Breach data includes Have I Been Pwned (CC BY 4.0): https://haveibeenpwned.com/.",
+    "item_title": "{{service}} — {{label}}"
+  },
+  "about": {
+    "title": "About Leakfolio",
+    "heading": "Security information without the noise",
+    "body1": "Leakfolio collects verified public information about data breaches affecting consumer products and services. It explains what happened, how serious it is, and what you can do next in plain language.",
+    "body2": "The service is open source and built for a global audience. It does not monitor the dark web, scan your devices, or sell remediation services.",
+    "principles_title": "Our principles",
+    "principle1": "Data minimization: no account is required and preferences stay in your browser by default.",
+    "principle2": "Purpose limitation: the project exists only to improve security for end users.",
+    "principle3": "Verification: vendor confirmation and independent cross-checking come before publication.",
+    "attribution": "Breach data includes Have I Been Pwned, licensed under CC BY 4.0. CISA KEV data is dedicated to the public domain under CC0 1.0; third-party sources retain their own terms."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "heading": "Privacy by design",
+    "intro": "Leakfolio is designed to collect as little personal data as possible.",
+    "data_title": "Data we handle",
+    "data1": "Service, category, language, and dismissed-breach preferences are stored only in your browser unless you choose to export them.",
+    "data2": "If you subscribe by email, we process your email address, chosen service IDs, and language solely to deliver and manage alerts.",
+    "data3": "We do not use advertising, analytics, tracking pixels, or data brokers.",
+    "retention_title": "Retention",
+    "retention": "Email subscription data is deleted when you unsubscribe and after 90 days of inactivity. Public breach records remain as source-backed historical records.",
+    "contact_title": "Contact",
+    "contact": "Privacy contact: not yet appointed. Do not send requests until a monitored contact is published.",
+    "review_note": "This initial policy requires legal review before launch."
+  },
+  "footer": {
+    "purpose": "No ads. No tracking. No accounts required.",
+    "attribution": "Data: Have I Been Pwned (CC BY 4.0).",
+    "feed_label": "Subscribe via feed"
+  },
+  "root": {
+    "loading": "Choosing your language…",
+    "noscript": "Continue to the English overview"
+  },
+  "breaches": {
+    "canva-2019": {
+      "summary": "Canva confirmed a security incident involving usernames, email addresses, names, locations, and bcrypt-hashed passwords.",
+      "details": "Canva became aware of the incident on 24 May 2019. Independent reports and the HIBP catalogue document the exposed data classes and the large number of affected accounts. Canva advised affected users to change their passwords."
+    },
+    "myfitnesspal-2018": {
+      "summary": "Under Armour confirmed unauthorized access to MyFitnessPal account data, including usernames, email addresses, and hashed passwords.",
+      "details": "The MyFitnessPal team became aware of the incident on 25 March 2018 after data associated with user accounts was acquired in late February. Under Armour asked users to change their passwords and warned about possible phishing attempts."
+    },
+    "vimeo": {
+      "summary": "Vimeo confirmed that a breach at its analytics provider Anodot exposed some customer email addresses and, in some cases, names.",
+      "details": "Vimeo said the incident did not expose video content, valid login credentials, or payment card information. HIBP added the incident on 5 May 2026 and records 119,167 unique email addresses; that figure is not a vendor-confirmed count of affected people. The occurrence date shown is HIBP's 28 April 2026 breach date."
+    },
+    "manchester-airports-group": {
+      "summary": "Manchester Airports Group confirmed unauthorized access to customer contact and booking data connected to Manchester, Stansted and East Midlands airports.",
+      "details": "MAG said payment details were not involved and that passenger safety and aviation security were not compromised. HIBP added the incident on 2 September 2026 and records 8,849,657 unique email addresses; this is not a vendor-confirmed victim total. The occurrence date shown is HIBP's 27 August 2026 breach date. Reports also describe parking, Fast Track and lounge booking data; the broad 'other personal data' label covers those additional fields."
+    },
+    "mc-kesson": {
+      "summary": "McKesson confirmed unauthorized access to third-party applications and data exfiltration affecting subsets of its Oncology & Multispecialty and Medical-Surgical businesses.",
+      "details": "McKesson's SEC filing says it discovered the incident on 25 August 2026 and filed its report on 28 August; HIBP uses 21 August as the breach date and added the incident on 10 September. HIBP records 6,404,340 unique email addresses and health-related data, which is not a vendor-confirmed victim total. An attacker's much larger claim was not verified and is not used here."
+    },
+    "denta-quest": {
+      "summary": "DentaQuest confirmed a cybersecurity incident involving health-plan member data, including contact details and, for some people, government IDs and health-insurance information.",
+      "details": "The vendor notice filed with the Massachusetts Attorney General describes unauthorized access from 17 to 20 May 2026 and discovery on 20 May; HIBP instead records 23 May as the breach date and added the incident on 3 June. HIBP counts 2,553,599 unique email addresses, while vendor notices cover at least 15 million people; these measure different things and are not directly comparable. The figure shown is HIBP's unique-email count, not a vendor-confirmed total."
+    },
+    "exact-sciences": {
+      "summary": "Abbott confirmed a cyber incident in Exact Sciences' cancer-diagnostics business and said some impacted files contained personal or health information.",
+      "details": "Abbott says the intrusion occurred around 19 June 2026 and was discovered on 8 July; HIBP uses 15 July as the breach date and added the incident on 7 August. HIBP records 10,869,543 unique email addresses, while regulatory reports describe about 14.46 million people; these are different measures. The figure shown is HIBP's unique-email count, not a vendor-confirmed victim total."
+    },
+    "carnival": {
+      "summary": "Carnival Corporation confirmed that social engineering involving an employee account exposed personal information, including contact details, birth dates and government-issued ID numbers.",
+      "details": "Carnival says it identified unauthorized activity on 14 April 2026 and began notifications on 27 May, offering two years of credit monitoring. HIBP uses 18 April as the breach date, added the incident on 24 April, and counts 7,531,359 unique email addresses. Vendor notifications report 5,995,277 affected people; these figures measure different things, and the number shown is HIBP's unique-email count. HIBP's loyalty-program fields and the vendor's address, phone and government-ID fields are combined in the data-class list."
+    },
+    "odido": {
+      "summary": "Odido confirmed a breach exposing customer contact details and, for some customers, bank account numbers, birth dates and identification document numbers.",
+      "details": "Odido says Mijn Odido passwords and ID scans were not exposed. The company reports about 6.39 million affected people; HIBP added the incident on 26 February 2026 and counts 6,077,025 unique email addresses. Those figures measure different things, and the number shown is HIBP's unique-email count rather than Odido's people total. HIBP's 12 February breach date is shown as the occurrence date."
+    },
+    "arte": {
+      "summary": "ARTE confirmed a cyberattack that leaked first names, surnames and email addresses from several video-on-demand, distribution and education services.",
+      "details": "ARTE says the main arte.tv platform was not affected and that no passwords were identified in the disclosed data. It was informed of the incident on 12 November 2026; HIBP uses 11 November as the breach date and added the record on 2 December. HIBP counts 576,724 unique email addresses, while other reported totals describe records or attacker claims rather than deduplicated emails. The figure shown is HIBP's unique-email count, not a vendor-confirmed total of affected people."
+    },
+    "bromcom": {
+      "summary": "Bromcom confirmed that a legacy single sign-on registration component exposed school staff and pupil email addresses and registration reference numbers.",
+      "details": "Bromcom says no passwords or authentication tokens were exposed and that the incident did not enable access to Microsoft or Google accounts or its school management system. It first identified the incident on 6 September 2026; HIBP uses that date and added the record on 23 November. HIBP counts 355,051 unique email addresses, which is not a vendor-confirmed total of affected people. Bromcom removed the legacy component and added authorization checks and logging."
+    },
+    "betterment": {
+      "summary": "Betterment confirmed that social engineering against third-party platforms exposed customer contact information and, for a subset, birth dates.",
+      "details": "Betterment says customer accounts, passwords and login information were not compromised. Its timeline distinguishes a fraudulent crypto message on 9 January 2026 from social-engineering access on 12 January; HIBP uses 9 January as the breach date and added the incident on 5 February. HIBP counts 1,435,174 unique email addresses, while Betterment did not publish a victim total. HIBP also lists device, employer, location and job-title data beyond the vendor-confirmed subset; the figure shown is HIBP's unique-email count."
+    }
+  }
+}

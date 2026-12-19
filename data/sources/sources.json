@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hibp-catalogue",
+    "name": "Have I Been Pwned breach catalogue",
+    "endpoint": "https://haveibeenpwned.com/api/v3/breaches",
+    "enabled": true,
+    "output": "pending-candidates",
+    "license_status": "CC BY 4.0; official terms: https://haveibeenpwned.com/API/v3#License",
+    "attribution_required": true
+  },
+  {
+    "id": "cisa-kev",
+    "name": "CISA Known Exploited Vulnerabilities",
+    "endpoint": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "enabled": true,
+    "output": "pending-candidates",
+    "license_status": "CC0 1.0; official license: https://www.cisa.gov/sites/default/files/licenses/kev/license.txt",
+    "attribution_required": false
+  }
+]

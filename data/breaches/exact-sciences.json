@@ -1,0 +1,78 @@
+{
+  "id": "d85c5a1b-5023-5069-ae35-d6d88b6e3b89",
+  "slug": "exact-sciences",
+  "service_name": "Exact Sciences",
+  "vendor": "Exact Sciences (Abbott Laboratories)",
+  "category": "health",
+  "date_discovered": "2026-08-07",
+  "date_occurred": "2026-07-15",
+  "severity": null,
+  "data_classes_exposed": [
+    "email",
+    "name",
+    "address",
+    "phone",
+    "health",
+    "other"
+  ],
+  "affected_users_estimate": 10869543,
+  "verified_status": "verified",
+  "verification_sources": [
+    {
+      "source_name": "Abbott — statement on the Exact Sciences cyber incident",
+      "source_url": "https://www.abbott.com/en-us/corpnewsroom/diagnostics-testing/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business",
+      "source_type": "vendor",
+      "confirmed_at": "2026-08-07"
+    },
+    {
+      "source_name": "Have I Been Pwned",
+      "source_url": "https://haveibeenpwned.com/Breach/ExactSciences",
+      "source_type": "independent",
+      "confirmed_at": "2026-08-07"
+    },
+    {
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/cyber-crime/2026/08/07/shinyhunters-called-cancer-diagnostics-biz-and-tricked-staffers-into-giving-them-access-now-theyve-dumped-109m-email-addresses/5284857",
+      "source_type": "independent",
+      "confirmed_at": "2026-08-07"
+    },
+    {
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/abbott-laboratories-probes-two-cyber-incidents-amid-extortion-claims/",
+      "source_type": "independent",
+      "confirmed_at": "2026-12-19"
+    },
+    {
+      "source_name": "California Attorney General breach report",
+      "source_url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188",
+      "source_type": "regulator",
+      "confirmed_at": "2026-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://www.abbott.com/en-us/corpnewsroom/diagnostics-testing/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business",
+    "https://haveibeenpwned.com/Breach/ExactSciences",
+    "https://www.theregister.com/cyber-crime/2026/08/07/shinyhunters-called-cancer-diagnostics-biz-and-tricked-staffers-into-giving-them-access-now-theyve-dumped-109m-email-addresses/5284857",
+    "https://www.bleepingcomputer.com/news/security/abbott-laboratories-probes-two-cyber-incidents-amid-extortion-claims/",
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+  ],
+  "recommended_action": {
+    "action_key": "protect_health_identity",
+    "severity_level": "recommended"
+  },
+  "mitigation_status": "other",
+  "summary_key": "breaches.exact-sciences.summary",
+  "details_key": "breaches.exact-sciences.details",
+  "criticality_score": 58,
+  "criticality_explanation": {
+    "template_key": "criticality.explanation",
+    "reason_keys": [
+      "criticality.reason.sensitive_data",
+      "criticality.reason.vendor_confirmed",
+      "criticality.reason.large_exposure",
+      "criticality.reason.action_available"
+    ]
+  },
+  "ingested_at": "2026-12-19T00:00:00.000Z",
+  "last_updated": "2026-12-19T00:00:00.000Z"
+}

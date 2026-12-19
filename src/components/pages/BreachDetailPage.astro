@@ -1,0 +1,129 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import Subscribe from '../Subscribe.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { criticalityLabel } from '../../lib/criticality';
+import { formatDate, formatNumber } from '../../lib/format';
+import { getTranslator, type Locale } from '../../lib/i18n';
+import type { BreachEvent } from '../../lib/schema';
+
+interface Props {
+  locale: Locale;
+  breach: BreachEvent;
+}
+
+const { locale, breach } = Astro.props;
+const translate = await getTranslator(locale);
+const label = criticalityLabel(breach.criticality_score);
+const localizedLabel = translate(`criticality.${label}`);
+---
+
+<BaseLayout
+  locale={locale}
+  title={translate('meta.breach_title', { service: breach.service_name })}
+  description={translate(breach.summary_key)}
+  routeKey={`/breaches/${breach.slug}/`}
+>
+  <article class="prose">
+    <p><a href={getRelativeLocaleUrl(locale, '/')}>{translate('breach.back')}</a></p>
+    <p class="eyebrow">{translate('breach.verified')}</p>
+    <div class="card-header">
+      <div>
+        <h1>{breach.service_name}</h1>
+        <p class="muted">{breach.vendor}</p>
+      </div>
+      <span class={`badge criticality-${label}`}>{localizedLabel}</span>
+    </div>
+
+    <p>{translate(breach.summary_key)}</p>
+
+    <dl class="detail-grid">
+      <div>
+        <dt>{translate('criticality.label')}</dt>
+        <dd>{translate('criticality.score', { score: breach.criticality_score })}</dd>
+      </div>
+      <div>
+        <dt>{translate('breach.affected')}</dt>
+        <dd>{breach.affected_users_estimate === null ? translate('breach.affected_unknown') : formatNumber(breach.affected_users_estimate, locale)}</dd>
+      </div>
+      <div>
+        <dt>{translate('breach.discovered')}</dt>
+        <dd>{formatDate(breach.date_discovered, locale)}</dd>
+      </div>
+      <div>
+        <dt>{translate('breach.occurred')}</dt>
+        <dd>{breach.date_occurred ? formatDate(breach.date_occurred, locale) : translate('breach.occurred_unknown')}</dd>
+      </div>
+      <div>
+        <dt>{translate('breach.category')}</dt>
+        <dd>{translate(`categories.${breach.category}`)}</dd>
+      </div>
+    </dl>
+
+    <section>
+      <h2>{translate('breach.reasons')}</h2>
+      <p>{translate(breach.criticality_explanation.template_key, { label: localizedLabel, score: breach.criticality_score })}</p>
+      <ul>
+        {breach.criticality_explanation.reason_keys.map((key) => <li>{translate(key)}</li>)}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{translate('breach.data_exposed')}</h2>
+      <ul>
+        {breach.data_classes_exposed.map((dataClass) => <li>{translate(`data_classes.${dataClass}`)}</li>)}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{translate('breach.details')}</h2>
+      <p>{translate(breach.details_key)}</p>
+    </section>
+
+    <section>
+      <h2>{translate('breach.action')}</h2>
+      <p>{translate(`actions.${breach.recommended_action.action_key}`)}</p>
+      <div class="card-actions">
+        <button
+          class="button"
+          type="button"
+          data-follow-service={breach.slug}
+          data-label-follow={translate('breach.follow')}
+          data-label-following={translate('breach.following')}
+          aria-pressed="false"
+        >
+          {translate('breach.follow')}
+        </button>
+        <button
+          class="button"
+          type="button"
+          data-dismiss-breach={breach.slug}
+          data-label-dismiss={translate('breach.dismiss')}
+          data-label-dismissed={translate('breach.dismissed')}
+          aria-pressed="false"
+        >
+          {translate('breach.dismiss')}
+        </button>
+      </div>
+    </section>
+
+    <section>
+      <h2>{translate('breach.sources')}</h2>
+      <ul class="source-list">
+        {breach.verification_sources.map((source) => (
+          <li>
+            <a href={source.source_url} rel="noopener noreferrer">{source.source_name}</a>
+            <div class="meta">
+              <span>{translate(`breach.source_type_${source.source_type}`)}</span>
+              <span>{formatDate(source.confirmed_at, locale)}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </article>
+  <Subscribe locale={locale} />
+  <Fragment slot="scripts">
+    <script src="../../scripts/preferences.ts"></script>
+  </Fragment>
+</BaseLayout>

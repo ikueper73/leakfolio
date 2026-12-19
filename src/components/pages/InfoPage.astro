@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getTranslator, type Locale } from '../../lib/i18n';
+
+interface Props {
+  locale: Locale;
+  page: 'about' | 'privacy';
+}
+
+const { locale, page } = Astro.props;
+const translate = await getTranslator(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  title={`${translate(`${page}.title`)} — Leakfolio`}
+  description={translate('meta.description')}
+  routeKey={`/${page}/`}
+>
+  <article class="prose">
+    <h1>{translate(`${page}.heading`)}</h1>
+    {page === 'about' ? (
+      <>
+        <p>{translate('about.body1')}</p>
+        <p>{translate('about.body2')}</p>
+        <h2>{translate('about.principles_title')}</h2>
+        <ul>
+          <li>{translate('about.principle1')}</li>
+          <li>{translate('about.principle2')}</li>
+          <li>{translate('about.principle3')}</li>
+        </ul>
+        <p class="muted">{translate('about.attribution')}</p>
+      </>
+    ) : (
+      <>
+        <p>{translate('privacy.intro')}</p>
+        <h2>{translate('privacy.data_title')}</h2>
+        <ul>
+          <li>{translate('privacy.data1')}</li>
+          <li>{translate('privacy.data2')}</li>
+          <li>{translate('privacy.data3')}</li>
+        </ul>
+        <h2>{translate('privacy.retention_title')}</h2>
+        <p>{translate('privacy.retention')}</p>
+        <h2>{translate('privacy.contact_title')}</h2>
+        <p>{translate('privacy.contact')}</p>
+        <p class="muted">{translate('privacy.review_note')}</p>
+      </>
+    )}
+  </article>
+</BaseLayout>

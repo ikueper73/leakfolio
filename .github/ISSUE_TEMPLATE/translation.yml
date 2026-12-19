@@ -1,0 +1,35 @@
+name: Translation contribution
+description: Propose a new locale or translation improvement
+title: "[Translation]: "
+labels: [translation, needs-reviewer]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: ISO 639-1 locale
+      placeholder: de
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Keys and terminology changed
+      description: Link the pull request and explain difficult terminology or uncertainty.
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Designated reviewer GitHub username
+      description: Required before approval; leave empty if no reviewer has been appointed.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Translation checks
+      options:
+        - label: I preserved every key and {{placeholder}} and followed the calm style guide.
+          required: true
+        - label: I kept service and vendor names untranslated.
+          required: true
+        - label: I will not be the sole reviewer of my own translation.
+          required: true
