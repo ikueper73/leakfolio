@@ -36,7 +36,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "@types/node": "24.19.5",
+    "@types/node": "26.6.12",
     "chrome-launcher": "1.2.3",
     "fast-xml-parser": "5.12.1",
     "fast-xml-validator": "1.4.4",
