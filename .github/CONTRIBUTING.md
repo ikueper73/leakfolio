@@ -29,7 +29,7 @@ Keep direct dependencies exactly pinned and license-compatible. Unknown licenses
 
 ## Pull requests and reviews
 
-Use `.github/PULL_REQUEST_TEMPLATE.md` and link the relevant issue or RFC. Code and CI changes require a core maintainer. Appointments and repository enforcement are tracked in `docs/GOVERNANCE.md`; an empty roster means review is still required, not waived.
+Use `.github/PULL_REQUEST_TEMPLATE.md` and link the relevant issue or RFC. Code and CI changes require core-maintainer review; `ikueper73` is the sole current maintainer. Appointments and repository enforcement are tracked in `docs/GOVERNANCE.md`; an empty roster means review is still required, not waived.
 
 ## Breach-data contributions
 
@@ -44,7 +44,7 @@ Disputed records are labeled rather than silently removed. Corrections and retra
 
 ## Translation contributions
 
-Launch DE/FR/ES strings completed community review by designated reviewer `ikueper73`. Follow `docs/TRANSLATION_GUIDE.md` and `locales/README.md` for future updates. Preserve every key and `{{placeholder}}`, keep service/vendor names untranslated, and use a calm non-alarmist tone.
+Launch DE/FR/ES strings completed community review by designated reviewer `ikueper73`, who is the sole current reviewer for EN/DE/FR/ES; English remains the source locale. Follow `docs/TRANSLATION_GUIDE.md` and `locales/README.md` for future updates. Preserve every key and `{{placeholder}}`, keep service/vendor names untranslated, and use a calm non-alarmist tone.
 
 A designated locale reviewer must approve the change; translators cannot be sole reviewers of their own work. Update `locales/reviewers.json` and `locales/status.json` together after approval. CI rejects reviewed status with an empty reviewer roster.
 
