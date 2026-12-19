@@ -29,7 +29,7 @@ Keep direct dependencies exactly pinned and license-compatible. Unknown licenses
 
 ## Pull requests and reviews
 
-Use `.github/PULL_REQUEST_TEMPLATE.md` and link the relevant issue or RFC. Code and CI changes require core-maintainer review; `ikueper73` is the sole current maintainer. Appointments and repository enforcement are tracked in `docs/GOVERNANCE.md`; an empty roster means review is still required, not waived.
+Use `.github/PULL_REQUEST_TEMPLATE.md` and link the relevant issue or RFC. Code and CI changes require core-maintainer review; `ikueper73` is the sole current maintainer. Appointments and repository enforcement are tracked in `docs/GOVERNANCE.md`; an empty roster means review is still required, not waived. While `ikueper73` is the only maintainer, they may review and merge their own changes; see the sole-maintainer period in `docs/GOVERNANCE.md`.
 
 ## Breach-data contributions
 
@@ -38,7 +38,7 @@ Use `.github/PULL_REQUEST_TEMPLATE.md` and link the relevant issue or RFC. Code 
 3. Include at least one vendor confirmation and two distinct non-vendor sources for `verified` records.
 4. Ensure sources support the service, timeline, exposed data classes, and affected-account estimate.
 5. Run `npm run data:score` and `npm run data:validate` and explain uncertainty or discrepancies.
-6. Obtain approval from a second qualified curator who did not author the change.
+6. Obtain curator approval. Once a second curator is appointed, approval must come from a curator who did not author the change; see the sole-maintainer period in `docs/GOVERNANCE.md`.
 
 Disputed records are labeled rather than silently removed. Corrections and retractions preserve history and must not remain labeled verified. Do not use paid HIBP endpoints, scraping, or access-control bypasses. See `data/breaches/README.md` and `data/sources/README.md`.
 
@@ -46,7 +46,7 @@ Disputed records are labeled rather than silently removed. Corrections and retra
 
 Launch DE/FR/ES strings completed community review by designated reviewer `ikueper73`, who is the sole current reviewer for EN/DE/FR/ES; English remains the source locale. Follow `docs/TRANSLATION_GUIDE.md` and `locales/README.md` for future updates. Preserve every key and `{{placeholder}}`, keep service/vendor names untranslated, and use a calm non-alarmist tone.
 
-A designated locale reviewer must approve the change; translators cannot be sole reviewers of their own work. Update `locales/reviewers.json` and `locales/status.json` together after approval. CI rejects reviewed status with an empty reviewer roster.
+A designated locale reviewer must approve the change; translators cannot be sole reviewers of their own work, except `ikueper73` during the sole-maintainer period (see `docs/GOVERNANCE.md`). Update `locales/reviewers.json` and `locales/status.json` together after approval. CI rejects reviewed status with an empty reviewer roster.
 
 ## Criticality and governance changes
 

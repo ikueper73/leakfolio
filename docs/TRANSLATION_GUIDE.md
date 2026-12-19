@@ -12,7 +12,7 @@ Use calm, clear, non-alarmist language for readers who may not be security speci
 2. Translate values only. Preserve keys, placeholders, punctuation needed for interpolation, and the calm tone.
 3. Check the result with `npm test` and `npm run data:validate` when a local environment is available. GitHub web editing is sufficient for the contribution itself.
 4. Open a pull request using the translation template. Explain terminology choices and anything uncertain.
-5. A designated reviewer for that locale reviews the diff. Translators cannot be the sole reviewer of their own work.
+5. A designated reviewer for that locale reviews the diff. Translators cannot be the sole reviewer of their own work, except `ikueper73` during the sole-maintainer period in `docs/GOVERNANCE.md`.
 6. After approval, update `locales/reviewers.json` and `locales/status.json` together. CI rejects a reviewed status with an empty reviewer roster.
 
 No application code change is required to add a language’s strings. Routing and locale lists still require a maintainer-reviewed code change before a new locale can be published.

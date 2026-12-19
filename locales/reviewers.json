@@ -5,5 +5,5 @@
     "fr": ["ikueper73"],
     "es": ["ikueper73"]
   },
-  "note": "ikueper73 is the sole current reviewer for EN/DE/FR/ES. Launch DE/FR/ES review was completed by ikueper73; English remains the source locale. Future locales are unassigned until appointed, future translation updates require designated review, and translators cannot be sole reviewers of their own work."
+  "note": "ikueper73 is the sole current reviewer for EN/DE/FR/ES. Launch DE/FR/ES review was completed by ikueper73; English remains the source locale. Future locales are unassigned until appointed. During the sole-maintainer period (docs/GOVERNANCE.md) ikueper73 may review their own translations; otherwise translators cannot be sole reviewers of their own work."
 }

@@ -2,5 +2,5 @@
   "coreMaintainers": ["ikueper73"],
   "breachCurators": ["ikueper73"],
   "securityResponders": ["ikueper73"],
-  "note": "ikueper73 is the sole current maintainer, curator, security responder, and reviewer. This does not waive independent-review rules: breach-data changes still require a second qualified curator who did not author the change, and translators cannot be sole reviewers of their own work. Add backup reviewers and configure repository permissions before relying on reviewed contributions."
+  "note": "ikueper73 is the sole current maintainer, curator, security responder, and reviewer. During the sole-maintainer period (docs/GOVERNANCE.md) ikueper73 may review and merge their own changes; the two-person rules return once a second maintainer or curator is appointed. Configure repository permissions before relying on reviewed contributions."
 }
