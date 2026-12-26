@@ -41,7 +41,7 @@
     "fast-xml-parser": "5.12.1",
     "fast-xml-validator": "1.4.4",
     "lighthouse": "13.9.1",
-    "miniflare": "5.20261216.0",
+    "miniflare": "5.20261217.1",
     "parse5": "8.1.1",
     "playwright": "1.66.1",
     "tsx": "4.23.16",
